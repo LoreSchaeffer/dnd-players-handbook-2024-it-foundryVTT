@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+
+# Proprietary English PHB source dumps — NEVER commit
+_extracted/
+
+# Local reference repository — NEVER commit
+example/
+
+# Scratch / temporary files
+tmp/
+.tmp/
+*.tmp
+
+# Release build output
+dist/
+*.zip
+
+# Environment / secrets
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

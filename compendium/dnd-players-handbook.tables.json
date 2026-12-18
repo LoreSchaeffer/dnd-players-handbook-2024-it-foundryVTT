@@ -1,0 +1,945 @@
+{
+  "label": "Tabelle Casuali",
+  "mapping": {
+    "description": "description",
+    "results": {
+      "path": "results",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    }
+  },
+  "folders": {
+    "Chapter 2": "Capitolo 2",
+    "Chapter 3": "Capitolo 3",
+    "Chapter 7": "Capitolo 7",
+    "Descriptions by Ability Score": "Descrizioni per Punteggio di Caratteristica",
+    "Personality Traits by Alignment": "Tratti Caratteriali per Allineamento",
+    "Reincarnated Lineages": "Lignaggi Reincarnati"
+  },
+  "entries": {
+    "phbChaoticTraits": {
+      "name": "Tratti Caotici",
+      "results": {
+        "vbxR0RtP7iH28FER": {
+          "description": "Spavaldo"
+        },
+        "jgeZtQTXub7pLGDW": {
+          "description": "Impulsivo"
+        },
+        "3p84lOv2rI5Ifxnq": {
+          "description": "Ribelle"
+        },
+        "xTbruVMnWzW4jNvK": {
+          "description": "Egocentrico"
+        }
+      }
+    },
+    "phbCharismaDescr": {
+      "name": "Carisma",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "lYQO2FYwsrrv0Xjx": {
+          "description": "<strong>Alto:</strong> Affascinante. <strong>Basso:</strong> Pedante."
+        },
+        "RYulbZL4BwdSMaep": {
+          "description": "<strong>Alto:</strong> Autorevole. <strong>Basso:</strong> Privo di umorismo."
+        },
+        "xsxQy1ck9Meo59k5": {
+          "description": "<strong>Alto:</strong> Esilarante. <strong>Basso:</strong> Riservato."
+        },
+        "w5NrO43eyKu4gOU6": {
+          "description": "<strong>Alto:</strong> Ispiratore. <strong>Basso:</strong> Privo di tatto."
+        }
+      }
+    },
+    "phbConstitutionD": {
+      "name": "Costituzione",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "hGgkwJSfz8NfVrx6": {
+          "description": "<strong>Alto:</strong> Energico. <strong>Basso:</strong> Gracile."
+        },
+        "JBSouZYKuGvXJebO": {
+          "description": "<strong>Alto:</strong> Robusto. <strong>Basso:</strong> Schizzinoso."
+        },
+        "xDNr02NkYWW6SfLC": {
+          "description": "<strong>Alto:</strong> Vigoroso. <strong>Basso:</strong> Letargico."
+        },
+        "G5HaF3HcFCfAS2n0": {
+          "description": "<strong>Alto:</strong> Saldo. <strong>Basso:</strong> Fragile."
+        }
+      }
+    },
+    "phbDexterityDesc": {
+      "name": "Destrezza",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "gokgv2E9hihSHCrf": {
+          "description": "<strong>Alto:</strong> Agile. <strong>Basso:</strong> Nervoso."
+        },
+        "5L5SUMEpY9HLYNAL": {
+          "description": "<strong>Alto:</strong> Dinamico. <strong>Basso:</strong> Goffo."
+        },
+        "NB88AcSQ3iIW8jXE": {
+          "description": "<strong>Alto:</strong> Irrequieto. <strong>Basso:</strong> Esitante."
+        },
+        "KtBa1wiYzwF7fYlo": {
+          "description": "<strong>Alto:</strong> Equilibrato. <strong>Basso:</strong> Instabile."
+        }
+      }
+    },
+    "phbElvenLineage0": {
+      "name": "Lignaggio Elfico",
+      "description": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali.</p>",
+      "results": {
+        "BnLtNGVLIwk3q6Hf": {
+          "name": "Elfo, Drow"
+        },
+        "fRp61b2M2UirSn1B": {
+          "name": "Elfo, Elfo Alto"
+        },
+        "A4xbZelWo8bO7tfV": {
+          "name": "Elfo, Elfo dei Boschi"
+        }
+      }
+    },
+    "phbEvilTraits000": {
+      "name": "Tratti Malvagi",
+      "results": {
+        "odHmKdIBOxARUoDQ": {
+          "description": "Disonesto"
+        },
+        "NZ72JRISdOZWm5Ik": {
+          "description": "Vendicativo"
+        },
+        "xJdVoehniU7eQP6V": {
+          "description": "Crudele"
+        },
+        "Gjh670k1s87Nhz9w": {
+          "description": "Avido"
+        }
+      }
+    },
+    "phbFeywildGifts0": {
+      "name": "Doni della Selva Fatata",
+      "results": {
+        "TqXP9Dlvut14Lum3": {
+          "description": "Farfalle illusorie svolazzano intorno a te mentre effettui un Riposo Breve o un Riposo Lungo."
+        },
+        "yApcdYbXT2osz4ti": {
+          "description": "Dei fiori sbocciano tra i tuoi capelli a ogni alba."
+        },
+        "GIWR3QmIqswjjSF2": {
+          "description": "Emani un lieve profumo di cannella, lavanda, noce moscata o un’altra erba o spezia gradevole."
+        },
+        "AzX8Y4cc9BPLfRv5": {
+          "description": "La tua ombra danza quando nessuno la guarda direttamente."
+        },
+        "E2o5uvomBiuGKDJ0": {
+          "description": "Corna o palchi spuntano dalla tua testa."
+        },
+        "BTeKY9daYLzUHXmA": {
+          "description": "La tua pelle e i tuoi capelli cambiano colore a ogni alba."
+        }
+      }
+    },
+    "phbFiendishLegac": {
+      "name": "Retaggio Immondo",
+      "description": "<p>Sei il destinatario di un retaggio che ti conferisce capacità soprannaturali.</p>",
+      "results": {
+        "BDTDezjTIxlDKI0W": {
+          "name": "Tiefling, Abissale"
+        },
+        "az5LLssMmXKwVuVN": {
+          "name": "Tiefling, Ctonio"
+        },
+        "rgmgNUmrPVv1e7Dz": {
+          "name": "Tiefling, Infernale"
+        }
+      }
+    },
+    "phbGnomishLineag": {
+      "name": "Lignaggio Gnomesco",
+      "description": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali.</p>",
+      "results": {
+        "AIWT6lRqac4IYvnv": {
+          "name": "Gnomo, Gnomo delle Foreste"
+        },
+        "tErs3uTFNYKl3gAu": {
+          "name": "Gnomo, Gnomo delle Rocce"
+        }
+      }
+    },
+    "phbGoodTraits000": {
+      "name": "Tratti Buoni",
+      "results": {
+        "qEQerPXs9a0dH9pe": {
+          "description": "Compassionevole"
+        },
+        "djCDvcBqgU9SaC0X": {
+          "description": "Disponibile"
+        },
+        "hPAFez3M2SD67ReJ": {
+          "description": "Onesto"
+        },
+        "ps2Exz1TNuwqhbrx": {
+          "description": "Gentile"
+        }
+      }
+    },
+    "phbIntelligenceD": {
+      "name": "Intelligenza",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "6oKmNpNTlC6JSbvO": {
+          "description": "<strong>Alto:</strong> Deciso. <strong>Basso:</strong> Sprovveduto."
+        },
+        "h5aL3ClP4QZv36Da": {
+          "description": "<strong>Alto:</strong> Logico. <strong>Basso:</strong> Illogico."
+        },
+        "2PIIgUvU1jpAgvu1": {
+          "description": "<strong>Alto:</strong> Istruito. <strong>Basso:</strong> Disinformato."
+        },
+        "QFuzEQD9wISbadXZ": {
+          "description": "<strong>Alto:</strong> Curioso. <strong>Basso:</strong> Frivolo."
+        }
+      }
+    },
+    "phbLawfulTraits0": {
+      "name": "Tratti Legali",
+      "results": {
+        "CApzKsqAnwn3Sqn3": {
+          "description": "Collaborativo"
+        },
+        "MtTv9TsK3nQtDjmL": {
+          "description": "Leale"
+        },
+        "CEt8BSsjuvG5tpty": {
+          "description": "Severo"
+        },
+        "XpG5S35SYz9PxnS4": {
+          "description": "Metodico"
+        }
+      }
+    },
+    "phbManifestation": {
+      "name": "Manifestazioni dell’Ordine",
+      "results": {
+        "eXixDmzNcrgIKUuo": {
+          "description": "Ingranaggi spettrali fluttuano dietro di te."
+        },
+        "n0Ca78FAc8y3ZWJg": {
+          "description": "Le lancette di un orologio ruotano nei tuoi occhi."
+        },
+        "W1eFgui77sHghTZZ": {
+          "description": "La tua pelle risplende di un lucore color ottone."
+        },
+        "oCbas5BWdQ1vIyM8": {
+          "description": "Equazioni fluttuanti e figure geometriche si sovrappongono al tuo corpo."
+        },
+        "nHVMHwbNyTPpSynM": {
+          "description": "Il tuo Focus da incantatore assume temporaneamente la forma di un Minuscolo meccanismo a orologeria."
+        },
+        "pzfUxlnRrHLdCMQh": {
+          "description": "Il ticchettio di ingranaggi o il rintocco di un orologio può essere udito da te e da chiunque subisca gli effetti della tua magia."
+        }
+      }
+    },
+    "phbNeutralTraits": {
+      "name": "Tratti Neutrali",
+      "results": {
+        "T9YuWzRd3PcrJFiG": {
+          "description": "Egoista"
+        },
+        "NGFdXd75oMf51KPo": {
+          "description": "Disinteressato"
+        },
+        "dUDra1Dj3Vb3HQYW": {
+          "description": "Laconico"
+        },
+        "X0qoW0eOJbpP3dTM": {
+          "description": "Pragmatico"
+        }
+      }
+    },
+    "phbPrismaticLaye": {
+      "name": "Strati Prismatici",
+      "results": {
+        "t0CrtbVhYtW3a7Lt": {
+          "description": "<p><strong>Rosso.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"fire\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da fuoco</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni. <em>Effetti Aggiuntivi</em>: Gli attacchi a distanza non magici non possono attraversare questo strato, che viene distrutto se subisce almeno 25 danni da freddo.</p>"
+        },
+        "jAjDgUISYpf5GnE5": {
+          "description": "<p><strong>Arancione.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"acid\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da acido</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni. <em>Effetti Aggiuntivi:</em> Gli attacchi a distanza magici non possono attraversare questo strato, che viene distrutto da un forte vento (come quello creato da <em>Folata di vento</em>).</p>"
+        },
+        "6ofDupJRAkCwQL5d": {
+          "description": "<p><strong>Giallo.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"lightning\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da fulmine</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni. <em>Effetti Aggiuntivi:</em> Lo strato viene distrutto se subisce almeno 60 danni da forza.</p>"
+        },
+        "uA69bAczU0ATdEt4": {
+          "description": "<p><strong>Verde.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"poison\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da veleno</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni. <em>Effetti Aggiuntivi:</em> Un incantesimo <em>Passapareti</em>, o un altro incantesimo di livello pari o superiore in grado di aprire un portale su una superficie solida, distrugge questo strato.</p>"
+        },
+        "0UVk1kE4Nz7qMSlj": {
+          "description": "<p><strong>Blu.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"cold\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da freddo</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni. <em>Effetti Aggiuntivi:</em> Lo strato viene distrutto se subisce almeno 25 danni da fuoco.</p>"
+        },
+        "b1ryx7FwWLGwgQiQ": {
+          "description": "<p><strong>Indaco.</strong><em> Tiro Salvezza Fallito:</em> Il bersaglio subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.cSVcyZyNe2iG1fIc\" data-id=\"cSVcyZyNe2iG1fIc\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Trattenuto</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"restrained\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> ed effettua un tiro salvezza su <span class=\"roll-link\" data-type=\"save\" data-ability=\"con\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>Costituzione</a><a class=\"enricher-action\" data-action=\"request\" data-tooltip=\"EDITOR.DND5E.Inline.RequestRoll\" aria-label=\"Request Roll\"><i class=\"fa-solid fa-comment-dots\"></i></a></span> alla fine di ciascuno dei suoi turni. Se supera il tiro salvezza tre volte, la condizione termina. Se fallisce tre volte, subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.xaNDaW6NwQTgHSmi\" data-id=\"xaNDaW6NwQTgHSmi\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Pietrificato</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"petrified\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> finché non viene liberato da un effetto come l’incantesimo <em>Ristorare superiore</em>. I successi e i fallimenti non devono essere consecutivi; tieni traccia di entrambi finché il bersaglio non ne accumula tre dello stesso tipo. <em>Effetti Aggiuntivi:</em> Non è possibile lanciare incantesimi attraverso questo strato, che viene distrutto dalla Luce intensa diffusa dall’incantesimo <em>Luce diurna</em>.</p>"
+        },
+        "cbfHzGC7oLI48i1F": {
+          "description": "<p><strong>Viola.</strong><em> Tiro Salvezza Fallito:</em> Il bersaglio subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.0b8N4FymGGfbZGpJ\" data-id=\"0b8N4FymGGfbZGpJ\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Accecato</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"blinded\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> ed effettua un tiro salvezza su <span class=\"roll-link\" data-type=\"save\" data-ability=\"wis\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>Saggezza</a><a class=\"enricher-action\" data-action=\"request\" data-tooltip=\"EDITOR.DND5E.Inline.RequestRoll\" aria-label=\"Request Roll\"><i class=\"fa-solid fa-comment-dots\"></i></a></span> all’inizio del tuo turno successivo. Se supera il tiro salvezza, la condizione termina. Se lo fallisce, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM). <em>Effetti Aggiuntivi:</em> Questo strato viene distrutto da <em>Dissolvi magie</em>.</p>"
+        }
+      }
+    },
+    "phbPrismaticRays": {
+      "name": "Raggi Prismatici",
+      "results": {
+        "Yh9bG6idhWWwUmdS": {
+          "description": "<p><strong>Rosso.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"fire\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da fuoco</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni.</p>"
+        },
+        "WtYqe4zm1DJyXmI5": {
+          "description": "<p><strong>Arancione.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"acid\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da acido</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni.</p>"
+        },
+        "DYdvoPQwjzkQAmOz": {
+          "description": "<p><strong>Giallo.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"lightning\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da fulmine</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni.</p>"
+        },
+        "VJ0WNUsuWtNqlr7M": {
+          "description": "<p><strong>Verde.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"poison\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da veleno</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni.</p>"
+        },
+        "xZgEE34Oi8lV3z8S": {
+          "description": "<p><strong>Blu.</strong><em> Tiro Salvezza Fallito:</em> <span><span class=\"roll-link\" data-type=\"damage\" data-formula=\"12d6\" data-damage-type=\"cold\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>12d6</a></span> danni da freddo</span>. <em>Tiro Salvezza Riuscito:</em> La metà dei danni.</p>"
+        },
+        "9roEeqKHIauLWYsP": {
+          "description": "<p><strong>Indaco.</strong><em> Tiro Salvezza Fallito:</em> Il bersaglio subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.cSVcyZyNe2iG1fIc\" data-id=\"cSVcyZyNe2iG1fIc\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Trattenuto</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"restrained\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> ed effettua un tiro salvezza su <span class=\"roll-link\" data-type=\"save\" data-ability=\"con\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>Costituzione</a><a class=\"enricher-action\" data-action=\"request\" data-tooltip=\"EDITOR.DND5E.Inline.RequestRoll\" aria-label=\"Request Roll\"><i class=\"fa-solid fa-comment-dots\"></i></a></span> alla fine di ciascuno dei suoi turni. Se supera il tiro salvezza tre volte, la condizione termina. Se fallisce tre volte, subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.xaNDaW6NwQTgHSmi\" data-id=\"xaNDaW6NwQTgHSmi\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Pietrificato</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"petrified\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> finché non viene liberato da un effetto come l’incantesimo <em>Ristorare superiore</em>. I successi e i fallimenti non devono essere consecutivi; tieni traccia di entrambi finché il bersaglio non ne accumula tre dello stesso tipo.</p>"
+        },
+        "YRy23VFeS34ZU0kN": {
+          "description": "<p><strong>Viola.</strong><em> Tiro Salvezza Fallito:</em> Il bersaglio subisce la condizione <span class=\"reference-link\"><a class=\"content-link\" draggable=\"true\" data-link data-uuid=\"Compendium.dnd5e.rules.JournalEntry.w7eitkpD7QQTB6j0.JournalEntryPage.0b8N4FymGGfbZGpJ\" data-id=\"0b8N4FymGGfbZGpJ\" data-type=\"JournalEntryPage\" data-pack=\"dnd5e.rules\" data-tooltip=\"Rule Page\"><i class=\"fas fa-book-open\"></i>Accecato</a><a class=\"enricher-action\" data-action=\"apply\" data-status=\"blinded\" data-tooltip=\"EDITOR.DND5E.Inline.ApplyStatus\" aria-label=\"Apply Status to Selected Tokens\"><i class=\"fas fa-fw fa-reply-all fa-flip-horizontal\"></i></a></span> ed effettua un tiro salvezza su <span class=\"roll-link\" data-type=\"save\" data-ability=\"wis\"><a data-action=\"roll\"><i class=\"fa-solid fa-dice-d20\"></i>Saggezza</a><a class=\"enricher-action\" data-action=\"request\" data-tooltip=\"EDITOR.DND5E.Inline.RequestRoll\" aria-label=\"Request Roll\"><i class=\"fa-solid fa-comment-dots\"></i></a></span> all’inizio del tuo turno successivo. Se supera il tiro salvezza, la condizione termina. Se lo fallisce, la condizione termina e la creatura si teletrasporta su un altro piano di esistenza (a scelta del DM).</p>"
+        },
+        "w7WNMlR1c0Bmsj1l": {
+          "description": "<p><strong>Speciale.</strong> Il bersaglio viene colpito da due raggi. Tira due volte, ripetendo ogni 8.</p>"
+        }
+      }
+    },
+    "phbStandardLangu": {
+      "name": "Linguaggi Standard",
+      "results": {
+        "rViHFEn5WjhRbElK": {
+          "description": "<strong>Linguaggio:</strong> Comune. <strong>Origine:</strong> Sigil."
+        },
+        "pzL0RD1tg43fqDTo": {
+          "name": "Tabella dei Sottolinguaggi"
+        },
+        "JpUuNwaf83gmUwV4": {
+          "name": "Tabella dei Sottolinguaggi"
+        }
+      }
+    },
+    "phbStarMapForms0": {
+      "name": "Forme della Mappa Stellare",
+      "results": {
+        "ZRBsw6n8mGNwLpJt": {
+          "description": "Una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapScroll]{pergamena} recante raffigurazioni di costellazioni"
+        },
+        "1e85goxH6XmgVAdj": {
+          "description": "Una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapStoneT]{tavoletta di pietra} attraversata da forellini sottili"
+        },
+        "eXetoF5I0dBYsAvA": {
+          "description": "Una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapOwlbea]{pelle di orsogufo} lavorata con simboli stellari"
+        },
+        "aado9cmpRwu14GS3": {
+          "description": "Una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapBoundI]{raccolta di mappe} rilegata con una copertina d’ebano"
+        },
+        "65OqsrLnZLnxBefD": {
+          "description": "Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapCrysta]{cristallo} inciso con motivi stellari"
+        },
+        "ZUV7FeQvZGGAC5uO": {
+          "description": "Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbStarMapGlassD]{disco di vetro} inciso con costellazioni"
+        }
+      }
+    },
+    "phbStartingTrink": {
+      "name": "Cianfrusaglie",
+      "results": {
+        "1UB86NcSDUIBykNm": {
+          "description": "Una mano di goblin mummificata"
+        },
+        "M1IWLp8ChJcJvuO6": {
+          "description": "Un cristallo che brilla debolmente al chiaro di luna"
+        },
+        "XRqEMbHsMsA7J9VH": {
+          "description": "Una moneta d’oro coniata in una terra sconosciuta"
+        },
+        "VlXxfsGYaBWe8lmv": {
+          "description": "Un diario scritto in un linguaggio che non conosci"
+        },
+        "w5us6YeOVVr5CTzu": {
+          "description": "Un anello d’ottone che non si ossida mai"
+        },
+        "zawsPbsknbRsAruh": {
+          "description": "Un vecchio pezzo degli scacchi fatto di vetro"
+        },
+        "0Z5jMrvmiZ8HK8xd": {
+          "description": "Un paio di dadi d’osso, ciascuno con il simbolo di un teschio sulla faccia che normalmente mostrerebbe sei punti"
+        },
+        "doz8Ggqs6mdGLHHM": {
+          "description": "Un piccolo idolo raffigurante una creatura da incubo che ti provoca sogni inquietanti quando dormi vicino a esso"
+        },
+        "bMI91XR4KMvo4tjI": {
+          "description": "Una ciocca di capelli di qualcuno"
+        },
+        "u8DhaWBstONiXblV": {
+          "description": "L’atto di proprietà di un appezzamento di terreno in un regno a te sconosciuto"
+        },
+        "C2uOPhK0TUu8dTXN": {
+          "description": "Un blocco da 30 grammi fatto di un materiale sconosciuto"
+        },
+        "OYKb6uraFnjRkgmd": {
+          "description": "Una piccola bambola di stoffa trafitta da spilli"
+        },
+        "ln8C5RrIfteVeu3B": {
+          "description": "Un dente di una bestia sconosciuta"
+        },
+        "SSpTgkp4wvU8lHWp": {
+          "description": "Una scaglia enorme, forse appartenuta a un drago"
+        },
+        "uh2ybtxRs8M3VjmX": {
+          "description": "Una piuma verde brillante"
+        },
+        "wjOwLB6kmGbWP2qD": {
+          "description": "Una vecchia carta da divinazione con le tue sembianze"
+        },
+        "EY007jl51tPPREYT": {
+          "description": "Una sfera di vetro piena di fumo in movimento"
+        },
+        "IDGi7ijU97dtydoh": {
+          "description": "Un uovo da 0,5 kg con un guscio rosso brillante"
+        },
+        "LvAMmmHYYZQu95th": {
+          "description": "Una pipa che soffia bolle"
+        },
+        "ntkr8bH7QTevl9jA": {
+          "description": "Un barattolo di vetro contenente un pezzo di carne che galleggia in un liquido da salamoia"
+        },
+        "SFJefOoyTvSYf2DW": {
+          "description": "Un carillon di fattura gnomesca che suona una melodia che ricordi vagamente dalla tua infanzia"
+        },
+        "0j3emj0PU8amfwS3": {
+          "description": "Una statuetta di legno di un halfling compiaciuto"
+        },
+        "3LTEcTwsUr9m5mGV": {
+          "description": "Una sfera d’ottone incisa con strane rune"
+        },
+        "4Mrq1XRbsUJjKceK": {
+          "description": "Un disco di pietra multicolore"
+        },
+        "kcyLpCJmO7UFWW2H": {
+          "description": "Un’icona d’argento raffigurante un corvo"
+        },
+        "twUx2e03YCRFeN1f": {
+          "description": "Un sacchetto contenente quarantasette denti, uno dei quali è marcio"
+        },
+        "McuVqsG6pSeSN7S6": {
+          "description": "Una scheggia di ossidiana che risulta sempre calda al tatto"
+        },
+        "l1PHw7hxFHIJ6tUh": {
+          "description": "Un artiglio di drago infilato in una collana di cuoio"
+        },
+        "o7vFqKnuUZ2sV10C": {
+          "description": "Un paio di vecchi calzini"
+        },
+        "nMWe5i4J7zB89CWq": {
+          "description": "Un libro vuoto le cui pagine rifiutano di trattenere inchiostro, gesso, grafite o qualsiasi altro segno"
+        },
+        "mUigbGOt583dBuX4": {
+          "description": "Un distintivo d’argento a forma di stella a cinque punte"
+        },
+        "K8IUYfsaAz2sdFwM": {
+          "description": "Un coltello appartenuto a un parente"
+        },
+        "VBZ5z1IzyOMxWjh3": {
+          "description": "Una fiala di vetro piena di ritagli di unghie"
+        },
+        "n1SWfDr140Czy7Dk": {
+          "description": "Un dispositivo rettangolare di metallo con due minuscole coppette metalliche a un’estremità che emette scintille quando si bagna"
+        },
+        "vv4Ogu0Sc5byy86S": {
+          "description": "Un guanto bianco con paillettes della misura di un umano"
+        },
+        "G1WR64ROhRxe4SlZ": {
+          "description": "Un panciotto con cento minuscole tasche"
+        },
+        "xl1zdaiiFf991Iqt": {
+          "description": "Una pietra priva di peso"
+        },
+        "G8H06tR6Rv6YweY1": {
+          "description": "Uno schizzo di un goblin"
+        },
+        "QAjgAqeSpPQOAxbv": {
+          "description": "Una fiala di vetro vuota che odora di profumo"
+        },
+        "K1CvAxT4EQIa1KqT": {
+          "description": "Una gemma che sembra un pezzo di carbone quando viene esaminata da chiunque tranne te"
+        },
+        "WJN8tK4NZWbXPu6B": {
+          "description": "Un brandello di stoffa di un vecchio stendardo"
+        },
+        "VV9aOlIjb6Eeijk0": {
+          "description": "Un’insegna di grado di un legionario scomparso"
+        },
+        "tCjByq1RqPKTMByr": {
+          "description": "Una campanella d’argento senza batacchio"
+        },
+        "nKavwZYOnFrOHkG3": {
+          "description": "Un canarino meccanico dentro una lampada"
+        },
+        "p4KCpZunRqNmEC9F": {
+          "description": "Uno scrigno in miniatura intagliato in modo da sembrare dotato di numerosi piedini sul fondo"
+        },
+        "iQYOjVF2WdcGGgxR": {
+          "description": "Uno spiritello morto dentro una bottiglia di vetro trasparente"
+        },
+        "7JFlRuHhcNgFBQCL": {
+          "description": "Un barattolo di metallo privo di aperture che, scosso, suona come se fosse pieno di liquido, sabbia, ragni o vetro rotto (a tua scelta)"
+        },
+        "JJewPitLKW29w7us": {
+          "description": "Una sfera di vetro piena d’acqua, in cui nuota un pesce rosso a orologeria"
+        },
+        "sFUjvmAhIHtUIAwn": {
+          "description": "Un cucchiaio d’argento con una M incisa sul manico"
+        },
+        "agFIuW6qay5wyhR3": {
+          "description": "Un fischietto fatto di legno color oro"
+        },
+        "CYeyOuA30ohcfPgd": {
+          "description": "Uno scarabeo morto grande quanto la tua mano"
+        },
+        "XyePtfYIngJ5suzP": {
+          "description": "Due soldatini giocattolo, uno dei quali senza testa"
+        },
+        "YqT3ro2COewxvBQK": {
+          "description": "Una scatolina piena di bottoni di varie dimensioni"
+        },
+        "6GFmEhglG9rjrj2G": {
+          "description": "Una candela che non può essere accesa"
+        },
+        "BJ9OaK1OeRxCLcsm": {
+          "description": "Una gabbietta in miniatura senza sportello"
+        },
+        "uDyEGNdkNoZflKJG": {
+          "description": "Una vecchia chiave"
+        },
+        "wCHlXVeLGW0nvsPp": {
+          "description": "Una mappa del tesoro indecifrabile"
+        },
+        "C2EdF8CZHmvexHDX": {
+          "description": "L’elsa di una spada spezzata"
+        },
+        "BoJHLiKzZPvCmkIf": {
+          "description": "Una zampa di coniglio"
+        },
+        "xhmkotcrYgtDq0jQ": {
+          "description": "Un occhio di vetro"
+        },
+        "NMkW290csrmB9JGQ": {
+          "description": "Un cammeo raffigurante una persona orrenda"
+        },
+        "H16sxzL3mY0ab0SD": {
+          "description": "Un teschio d’argento grande quanto una moneta"
+        },
+        "9kaaUYVwfMkFfsjo": {
+          "description": "Una maschera di alabastro"
+        },
+        "yrZzanhn0D1p9Nyb": {
+          "description": "Un cono di incenso nero appiccicoso che puzza"
+        },
+        "G2KxS5pdZuxtDf4D": {
+          "description": "Un berretto da notte che ti regala sogni piacevoli quando lo indossi"
+        },
+        "zYFlKKsvc4HPr7Ub": {
+          "description": "Un singolo tribolo fatto d’osso"
+        },
+        "RMfr9DqzeXVEYAtv": {
+          "description": "Una montatura d’oro per monocolo senza lente"
+        },
+        "uTzd9hG7fVG1nBZB": {
+          "description": "Un cubo con lato di 2,5 cm, con ogni faccia di un colore diverso"
+        },
+        "xsWDSHfrSy9hQmk8": {
+          "description": "Un pomello di cristallo"
+        },
+        "OpI3dqeFnDcvRr75": {
+          "description": "Un sacchettino pieno di polvere rosa"
+        },
+        "TREYOVgNQppBKl9c": {
+          "description": "Un frammento di una splendida canzone, scritto in note musicali su due fogli di pergamena"
+        },
+        "rlRDpniFUS5xuWhG": {
+          "description": "Un orecchino d’argento a forma di lacrima contenente una vera lacrima"
+        },
+        "W0dQHJTZDRf2UAwp": {
+          "description": "Un guscio d’uovo dipinto con scene di miseria nei minimi e inquietanti dettagli"
+        },
+        "K0MYrwt4UTvNMiP3": {
+          "description": "Un ventaglio che, una volta aperto, mostra un gatto assonnato"
+        },
+        "qYB6PvEKrZYEV3Pw": {
+          "description": "Un flauto di Pan d’osso"
+        },
+        "QRxf4NB36YiWnfJ4": {
+          "description": "Un quadrifoglio essiccato tra le pagine di un libro sulle buone maniere e il galateo"
+        },
+        "gUs56tkBL7gnr0Wa": {
+          "description": "Un foglio di pergamena su cui è disegnato un congegno meccanico"
+        },
+        "DSfbe9YWWPwPT99n": {
+          "description": "Un fodero decorato che non si adatta a nessuna lama che tu abbia mai trovato"
+        },
+        "GZbSniAp67RYeulU": {
+          "description": "Un invito a una festa durante la quale è avvenuto un omicidio"
+        },
+        "37vysK5qfyjHWBWm": {
+          "description": "Un pentacolo di bronzo con l’incisione della testa di un ratto al centro"
+        },
+        "r7gWpB24Slndb3wJ": {
+          "description": "Un fazzoletto viola su cui è ricamato il nome di un arcimago"
+        },
+        "yEot4MFFCGmRRTST": {
+          "description": "Metà della planimetria di un tempio, un castello o un’altra struttura"
+        },
+        "vfO9PhxUuVH3Leb4": {
+          "description": "Un pezzo di stoffa piegato che, una volta aperto, diventa un berretto elegante"
+        },
+        "RzQeJWipC6ESuUrn": {
+          "description": "Una ricevuta di deposito presso una banca di una città lontana"
+        },
+        "H625UbkdnmJ64aw9": {
+          "description": "Un diario a cui mancano sette pagine"
+        },
+        "I0exL9dzZg0wthMa": {
+          "description": "Una tabacchiera d’argento vuota con l’incisione «sogni» sul coperchio"
+        },
+        "z0tFDFVY2u9jXO68": {
+          "description": "Un simbolo sacro di ferro dedicato a una divinità sconosciuta"
+        },
+        "rReB5FdOho5GjkDt": {
+          "description": "Un libro sull’ascesa e la caduta di un eroe leggendario, privo dell’ultimo capitolo"
+        },
+        "axl0VE5AthESWIkd": {
+          "description": "Una fiala di sangue di drago"
+        },
+        "x48dbt5uqwW7yvjG": {
+          "description": "Un’antica freccia di fattura elfica"
+        },
+        "Hpp4hV1sKIoFqzIf": {
+          "description": "Un ago che non si piega mai"
+        },
+        "Oa6sAjObddYMlClx": {
+          "description": "Una spilla decorata di fattura nanica"
+        },
+        "lyVvx6NPjT1Emz7v": {
+          "description": "Una bottiglia di vino vuota che reca una graziosa etichetta con scritto: «Azienda Vinicola del Mago dei Vini, Pigiatura del Drago Rosso, 331422-W»"
+        },
+        "jzjeBPYKZviXaGE9": {
+          "description": "Una tessera di mosaico dalla superficie smaltata multicolore"
+        },
+        "fWWyjtohJHtz6NpV": {
+          "description": "Un topo pietrificato"
+        },
+        "tJILEUhHQJgZd3h7": {
+          "description": "Una bandiera pirata nera ornata con il teschio e le ossa incrociate di un drago"
+        },
+        "nlYHh9O5My9VbXb5": {
+          "description": "Un minuscolo granchio o ragno meccanico che si muove in giro quando non viene osservato"
+        },
+        "x3XWO1tRDDjc0Dyt": {
+          "description": "Un barattolo di vetro contenente strutto con un’etichetta che recita: «Grasso di Grifone»"
+        },
+        "99Zmqkbbj1YyO4Cm": {
+          "description": "Una scatola di legno con il fondo in ceramica che contiene un verme vivo con una testa a ciascuna estremità del corpo"
+        },
+        "BjTpLIR1DSNUQA7E": {
+          "description": "Un’urna di metallo contenente le ceneri di un eroe"
+        }
+      }
+    },
+    "phbStrengthDescr": {
+      "name": "Forza",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "WPYEso4sWBUSQvOq": {
+          "description": "<strong>Alto:</strong> Muscoloso. <strong>Basso:</strong> Debole."
+        },
+        "itpZKjhBdgnKajNe": {
+          "description": "<strong>Alto:</strong> Nerboruto. <strong>Basso:</strong> Esile."
+        },
+        "gpwlsLCmwpLSUv0b": {
+          "description": "<strong>Alto:</strong> Protettivo. <strong>Basso:</strong> Insicuro."
+        },
+        "EU3ea5OEEhlg22ru": {
+          "description": "<strong>Alto:</strong> Diretto. <strong>Basso:</strong> Indiretto."
+        }
+      }
+    },
+    "phbSublanguageTa": {
+      "name": "Tabella dei Sottolinguaggi",
+      "results": {
+        "pyVRbUOfHAgtAvnf": {
+          "description": "<strong>Linguaggio:</strong> Linguaggio dei Segni Comune. <strong>Origine:</strong> Sigil."
+        },
+        "LoCbKgBhdONPEPVB": {
+          "description": "<strong>Linguaggio:</strong> Draconico. <strong>Origine:</strong> Draghi."
+        },
+        "0uKZmKF7znJNVuzU": {
+          "description": "<strong>Linguaggio:</strong> Nanico. <strong>Origine:</strong> Nani."
+        },
+        "llH2J2NFDJ7eTCim": {
+          "description": "<strong>Linguaggio:</strong> Elfico. <strong>Origine:</strong> Elfi."
+        },
+        "ldceHBQUUr4q4wxq": {
+          "description": "<strong>Linguaggio:</strong> Gigante. <strong>Origine:</strong> Giganti."
+        },
+        "K6WzOtBKakv6WBWo": {
+          "description": "<strong>Linguaggio:</strong> Gnomesco. <strong>Origine:</strong> Gnomi."
+        },
+        "8jwF2ojzhkWpRtUw": {
+          "description": "<strong>Linguaggio:</strong> Goblin. <strong>Origine:</strong> Goblinoidi."
+        },
+        "b0CKmtsTQ7J2GBz0": {
+          "description": "<strong>Linguaggio:</strong> Halfling. <strong>Origine:</strong> Halfling."
+        },
+        "0ax92ObMEQPSC2fm": {
+          "description": "<strong>Linguaggio:</strong> Orchesco. <strong>Origine:</strong> Orchi."
+        }
+      }
+    },
+    "phbWildMagicSurg": {
+      "name": "Impulso di Magia Selvaggia",
+      "results": {
+        "IcK4t15GbK2HSh8R": {
+          "description": "Tira su questa tabella all’inizio di ciascuno dei tuoi turni per il minuto successivo, ignorando questo risultato ai tiri successivi."
+        },
+        "YkwnSFxrMOkXaHYM": {
+          "description": "Una creatura con atteggiamento Amichevole verso di te appare in uno spazio libero casuale entro 18 metri da te. La creatura è sotto il controllo del DM e scompare 1 minuto dopo. Tira [[/r 1d4]] per determinare la creatura: con 1 appare un Modron Duodrone; con 2 appare un Flumph; con 3 appare un Modron Monodrone; con 4 appare un Unicorno. Consulta il Manuale dei Mostri per il blocco delle statistiche della creatura."
+        },
+        "tM3cYTdF8xl5Z3QU": {
+          "description": "Per il minuto successivo, recuperi 5 Punti Ferita all’inizio di ciascuno dei tuoi turni."
+        },
+        "Ag50SwBaku5lCAkB": {
+          "description": "Le creature subiscono Svantaggio ai tiri salvezza contro il prossimo incantesimo che lanci entro il minuto successivo che preveda un tiro salvezza."
+        },
+        "Nkmle92xyQeIO5wq": {
+          "description": "Subisci un effetto che dura 1 minuto, salvo diversa indicazione nella sua descrizione. Tira [[/r 1d8]] per determinare l’effetto: con 1 sei circondato da una lieve musica eterea udibile solo da te e dalle creature entro 1,5 metri da te; con 2 la tua taglia aumenta di una categoria di taglia; con 3 ti cresce una lunga barba di piume che rimane finché non starnutisci, momento in cui le piume esplodono dal tuo volto e svaniscono; con 4 devi urlare quando parli; con 5 farfalle illusorie svolazzano nell’aria entro 3 metri da te; con 6 ti appare un occhio sulla fronte, conferendoti Vantaggio alle prove di Saggezza (Percezione); con 7 bolle rosa fluttuano fuori dalla tua bocca ogni volta che parli; con 8 la tua pelle assume una vivace tonalità di blu per 24 ore o finché l’effetto non termina tramite l’incantesimo Rimuovi maledizione."
+        },
+        "jd0POA14Xum3SeB8": {
+          "description": "Per il minuto successivo, tutti i tuoi incantesimi con tempo di lancio pari a un’azione hanno un tempo di lancio pari a un’Azione Bonus."
+        },
+        "f2jCEbNfnTnrpFwj": {
+          "description": "Vieni trasportato sul Piano Astrale fino alla fine del tuo turno successivo. Poi ritorni nello spazio che occupavi in precedenza o nello spazio libero più vicino se quello spazio è occupato."
+        },
+        "vQsx4DWNuzIpbk1z": {
+          "description": "La prossima volta che lanci un incantesimo che infligge danni entro il minuto successivo, non tirare i dadi di danno dell’incantesimo. Usa invece il numero più alto possibile per ciascun dado di danno."
+        },
+        "3h9eiKSmszhELSAb": {
+          "description": "Ottieni Resistenza a tutti i danni per il minuto successivo."
+        },
+        "HSbNtkb3XFTvda0q": {
+          "description": "Ti trasformi in una pianta in vaso fino all’inizio del tuo turno successivo. Mentre sei una pianta, subisci la condizione &amp;Reference[Incapacitated] e hai Vulnerabilità a tutti i danni. Se scendi a 0 Punti Ferita, il tuo vaso si rompe e riprendi la tua forma."
+        },
+        "Ow2VYpqhO8kH6mrp": {
+          "description": "Per il minuto successivo, puoi teletrasportarti fino a 6 metri come Azione Bonus in ciascuno dei tuoi turni."
+        },
+        "yCjMQtkhwbm1Hz0o": {
+          "description": "Tu e fino a tre creature a tua scelta entro 9 metri da te ottenete la condizione Invisibile per 1 minuto. Questa invisibilità termina su una creatura subito dopo che effettua un tiro per colpire, infligge danni o lancia un incantesimo."
+        },
+        "zHdxmitNoPPVKAK2": {
+          "description": "Uno scudo spettrale fluttua vicino a te per il minuto successivo, conferendoti un bonus di +2 alla CA e immunità a Dardo incantato."
+        },
+        "CcoRr6YLJ3283cFl": {
+          "description": "Puoi compiere un’azione extra in questo turno."
+        },
+        "Nm2XzcukMCkSNzDv": {
+          "description": "Lanci un incantesimo casuale. Se l’incantesimo richiede normalmente Concentrazione, in questo caso non richiede Concentrazione e dura per la sua intera durata. Tira [[/r 1d10]] per determinare l’incantesimo: con 1, Confusione; con 2, Palla di fuoco; con 3, Nube di nebbia; con 4, Volare (lanciato su una creatura casuale entro 18 metri da te); con 5, Unto; con 6, Levitazione (lanciato su te stesso); con 7, Dardo incantato (lanciato come incantesimo di 5° livello); con 8, Immagine speculare; con 9, Metamorfosi (lanciato su te stesso) e, se fallisci il tiro salvezza, ti trasformi in una Capra (vedi appendice B); con 10, Vedere invisibilità."
+        },
+        "VCk19RIMhPGqrYXL": {
+          "description": "Per il minuto successivo, qualsiasi oggetto infiammabile e non magico che tocchi e che non sia indossato o trasportato da un’altra creatura prende fuoco, subisce 1d4 danni da fuoco ed è in fiamme."
+        },
+        "pHE4h98GeX7d9guc": {
+          "description": "Se muori entro l’ora successiva, torni immediatamente in vita come per effetto dell’incantesimo Reincarnazione."
+        },
+        "Mc6j9kCS7dSiJm6L": {
+          "description": "Subisci la condizione &amp;Reference[Frightened] fino alla fine del tuo turno successivo. Il DM determina la fonte della tua paura."
+        },
+        "V5If86DM2oyQE5Qm": {
+          "description": "Ti teletrasporti fino a 18 metri in uno spazio libero che puoi vedere."
+        },
+        "aLcTc8jkrKXyt9VI": {
+          "description": "Una creatura casuale entro 18 metri da te subisce la condizione Avvelenato per [[/r 1d4]] ore."
+        },
+        "ezDlDVysCI4dPSE6": {
+          "description": "Emani Luce intensa in un raggio di 9 metri per il minuto successivo. Qualsiasi creatura che termini il proprio turno entro 1,5 metri da te subisce la condizione Accecato fino alla fine del suo turno successivo."
+        },
+        "xpL6ORlQGSHA1roO": {
+          "description": "Fino a tre creature a tua scelta che puoi vedere entro 9 metri da te subiscono [[/damage 1d10 type=necrotic]] danni. Recuperi un ammontare di Punti Ferita pari alla somma dei danni necrotici inflitti."
+        },
+        "FAFipyNPV1TCVz42": {
+          "description": "Fino a tre creature a tua scelta che puoi vedere entro 9 metri da te subiscono [[/damage 4d10 type=lightning]] danni."
+        },
+        "aCnFIMm99BRylDF8": {
+          "description": "Tu e tutte le creature entro 9 metri da te avete Vulnerabilità ai danni perforanti per il minuto successivo."
+        },
+        "ggDXMvmM94uFsMSd": {
+          "description": "Tira [[/r 1d6]]: con 1 recuperi [[/healing 2d10]]{2d10} Punti Ferita; con 2 un alleato a tua scelta entro 90 metri da te recupera [[/healing 2d10]]{2d10} Punti Ferita; con 3 recuperi il tuo slot incantesimo speso di livello più basso; con 4 un alleato a tua scelta entro 90 metri da te recupera il proprio slot incantesimo speso di livello più basso; con 5 recuperi tutti i tuoi Punti Stregoneria spesi; con 6 tutti gli effetti della riga 17–20 hanno effetto su di te simultaneamente."
+        }
+      }
+    },
+    "phbWisdomDescrip": {
+      "name": "Saggezza",
+      "description": "<p>Questa tabella fornisce quattro descrittori che possono essere usati per il tuo personaggio a seconda che il suo punteggio di caratteristica sia <strong>alto</strong> o <strong>basso</strong>.</p>",
+      "results": {
+        "PUNQf8JjqyJSTLPr": {
+          "description": "<strong>Alto:</strong> Sereno. <strong>Basso:</strong> Avventato."
+        },
+        "lViJl8oVbTjw0c7p": {
+          "description": "<strong>Alto:</strong> Premuroso. <strong>Basso:</strong> Distratto."
+        },
+        "VXbgRwEfQG8Co8yh": {
+          "description": "<strong>Alto:</strong> Attento. <strong>Basso:</strong> Inconsapevole."
+        },
+        "BdSVueLnUHsic2vY": {
+          "description": "<strong>Alto:</strong> Cauto. <strong>Basso:</strong> Ingenuo."
+        }
+      }
+    },
+    "phbgenCardinalDi": {
+      "name": "Punti Cardinali",
+      "results": {
+        "DNSpGtmvbcTFYI70": {
+          "description": "Nord"
+        },
+        "tKlkAqCz2QJZMRaB": {
+          "description": "Est"
+        },
+        "OkQWirC6VKB68BXa": {
+          "description": "Sud"
+        },
+        "CyJrrodLJ2WzWGqT": {
+          "description": "Ovest"
+        }
+      }
+    },
+    "phbsplConfusionB": {
+      "name": "Comportamento da Confusione",
+      "description": "<p>Comportamento durante il turno</p>",
+      "results": {
+        "wOokSBLpTsUWBccD": {
+          "description": "Il bersaglio non compie alcuna azione e usa tutto il proprio movimento per spostarsi. Tira [[/r 1d4]] per la direzione: 1, nord; 2, est; 3, sud; oppure 4, ovest."
+        },
+        "VTOEaomsUWS6eaCb": {
+          "description": "Il bersaglio non si muove e non compie azioni."
+        },
+        "usPRYhAMow3voSIj": {
+          "description": "Il bersaglio non si muove e compie l’azione di Attacco per effettuare un attacco in mischia contro una creatura casuale entro portata. Se non ce n’è alcuna entro portata, il bersaglio non compie alcuna azione."
+        },
+        "Vk9ifvOs3jxCZhvd": {
+          "description": "Il bersaglio sceglie il proprio comportamento."
+        },
+        "8oHL5jQ0fXbXGpuf": {
+          "name": "Punti Cardinali"
+        }
+      }
+    },
+    "phbsplReincarnat": {
+      "name": "Specie Reincarnata",
+      "description": "<p>Tira [[/r 1d10]] e consulta la tabella seguente per determinare la specie del corpo, oppure il DM sceglie un’altra specie giocabile.</p>",
+      "results": {
+        "DLKTRYgF1vpG4ons": {
+          "name": "Aasimar"
+        },
+        "lCG2E5mLJL43oGk4": {
+          "name": "Dragonide"
+        },
+        "Ym4LPQm1DMZ3iUBH": {
+          "name": "Nano"
+        },
+        "9FtTDJCOwnD97SOu": {
+          "name": "Goliath"
+        },
+        "RI73kNpd5iAababR": {
+          "name": "Halfling"
+        },
+        "6L3KbE75ugKNdbhg": {
+          "name": "Umano"
+        },
+        "xNcsrma8ucsEEgz3": {
+          "name": "Orco"
+        },
+        "8g4dm4vqB60zPWw5": {
+          "name": "Lignaggio Elfico"
+        },
+        "PkXN8vlW5cXx8vbB": {
+          "name": "Retaggio Immondo"
+        },
+        "ncs8GLvSuavCJAqf": {
+          "name": "Lignaggio Gnomesco"
+        }
+      }
+    },
+    "phbsplTeleportMi": {
+      "name": "Incidente di Teletrasporto",
+      "description": "<p><strong>Danni da errore:</strong> [[/damage 3d10 type=force]]</p><p><strong>Distanza fuori bersaglio:</strong> [[/r 2d12#Miles]]{2d12 × 1,5 km} [[/r 1d8#Direction]]{Direzione}</p>",
+      "results": {
+        "RaCnOnLRcJPv11Vf": {
+          "description": "<strong>Cerchio permanente:</strong> Sul bersaglio"
+        },
+        "4W9YPHqIIDyt3WbV": {
+          "description": "<strong>Oggetto collegato:</strong> Sul bersaglio"
+        },
+        "MgxjepFoJzZqVf1M": {
+          "description": "<strong>Molto familiare:</strong> Errore"
+        },
+        "BtifMFAP26aAcDOx": {
+          "description": "<strong>Molto familiare:</strong> Area simile"
+        },
+        "K6jZpSdlRXI1Wg9Q": {
+          "description": "<strong>Molto familiare:</strong> Fuori bersaglio"
+        },
+        "ZPWjjJxSnyLENM8O": {
+          "description": "<strong>Molto familiare:</strong> Sul bersaglio"
+        },
+        "niANcATD48MDIE5s": {
+          "description": "<strong>Visto occasionalmente:</strong> Errore"
+        },
+        "rPgQoygHRRWRRmIK": {
+          "description": "<strong>Visto occasionalmente:</strong> Area simile"
+        },
+        "5hV5vL7SYu53EPvb": {
+          "description": "<strong>Visto occasionalmente:</strong> Fuori bersaglio"
+        },
+        "KShVQqILsbEKwNQ1": {
+          "description": "<strong>Visto occasionalmente:</strong> Fuori bersaglio"
+        },
+        "n7LhrgNZV6rYGYBv": {
+          "description": "<strong>Visto una volta o descritto:</strong> Errore"
+        },
+        "S3FXuqVgRazP23RK": {
+          "description": "<strong>Visto una volta o descritto:</strong> Area simile"
+        },
+        "LWWefv3FEwkukueE": {
+          "description": "<strong>Visto una volta o descritto:</strong> Fuori bersaglio"
+        },
+        "K3Uun9ZfyGTdLNJl": {
+          "description": "<strong>Visto una volta o descritto:</strong> Sul bersaglio"
+        },
+        "UH8N3zGLSGiLPObv": {
+          "description": "<strong>Falsa destinazione:</strong> Errore"
+        },
+        "yJ4FhyyZvenG7AJl": {
+          "description": "<strong>Falsa destinazione:</strong> Area simile"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "entries": [
+    {
+      "code": "unchanged-english",
+      "value": "Aasimar",
+      "reason": "Official Italian PHB 2024 species name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Goliath",
+      "reason": "Official Italian PHB 2024 species name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Halfling",
+      "reason": "Official Italian PHB 2024 species name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Tiefling",
+      "reason": "Official Italian PHB 2024 species name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Trance",
+      "reason": "Official Italian PHB 2024 trait name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Drow",
+      "reason": "Official Italian PHB 2024 Elven lineage name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Versatile",
+      "reason": "Official Italian PHB 2024 trait name identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Costume",
+      "reason": "Italian noun 'Costume' is identical to English 'Costume'"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Yugoloth",
+      "reason": "Official Italian D&D creature subtype name 'Yugoloth' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Clone",
+      "reason": "Official Italian PHB 2024 spell name 'Clone' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Tsunami",
+      "reason": "Official Italian PHB 2024 spell name 'Tsunami' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Ranger",
+      "reason": "Official Italian PHB 2024 class name 'Ranger' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Warlock",
+      "reason": "Official Italian PHB 2024 class name 'Warlock' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Imp",
+      "reason": "Official Italian PHB 2024 creature name 'Imp' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Pony",
+      "reason": "Official Italian PHB 2024 creature name 'Pony' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Quasit",
+      "reason": "Official Italian PHB 2024 creature name 'Quasit' is identical to English"
+    },
+    {
+      "code": "unchanged-english",
+      "value": "Agile",
+      "reason": "Italian adjective 'Agile' (Rat trait) is identical to English 'Agile'"
+    },
+    {
+      "pack": "content",
+      "id": "phbChangelog0000",
+      "fieldPath": "pages.X4MrKbD8f4PUnX37.text",
+      "code": "english-residual",
+      "reason": "Changelog technical Foundry data paths 'spell.mod.dc' and 'spell.mod' must remain untranslated"
+    },
+    {
+      "pack": "content",
+      "id": "phbChangelog0000",
+      "fieldPath": "pages.LjjWRnY7YlSdSy8J.text",
+      "code": "english-residual",
+      "reason": "Changelog technical Foundry data path 'system.damage.types' must remain untranslated"
+    },
+    {
+      "pack": "content",
+      "id": "phbCredits000000",
+      "fieldPath": "pages.hX2cMPh7dAMlJEYc.text",
+      "code": "english-residual",
+      "reason": "Legal license notice retains trademarked proper names 'Wizards of the Coast' and 'The World's Greatest Roleplaying Game'"
+    },
+    {
+      "pack": "content",
+      "id": "phbCredits000000",
+      "fieldPath": "pages.VpoUc0Eu4wWKZrJS.name",
+      "code": "english-residual",
+      "reason": "Page title 'Crediti di Wizards of the Coast' retains publisher proper name 'Wizards of the Coast'"
+    },
+    {
+      "pack": "content",
+      "id": "phbCredits000000",
+      "fieldPath": "pages.dtqA6TTb2PAbwRpm.text",
+      "code": "english-residual",
+      "reason": "Foundry conversion credits retain publisher proper name 'Wizards of the Coast'"
+    },
+    {
+      "pack": "content",
+      "id": "phbMagicItems000",
+      "fieldPath": "pages.WBKZhIrHuXCQJThk.text",
+      "code": "imperial-unit",
+      "reason": "Literal anatomical body part ('a un piede' — wearing a boot on one foot), not an imperial unit"
+    }
+  ]
+}

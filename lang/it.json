@@ -1,0 +1,26 @@
+{
+  "PHB": {
+    "Title": "Manuale del Giocatore",
+    "JOURNAL": {
+      "Label": "Diario del Manuale del Giocatore",
+      "Previous": "Precedente",
+      "Up": "Su",
+      "Next": "Successivo"
+    },
+    "SETTING": {
+      "VERSION": {
+        "name": "Ultima Versione",
+        "hint": "L'ultima versione verificata per determinare se mostrare il registro delle modifiche."
+      }
+    }
+  },
+  "SOURCE.BOOK.PHB2024": "Manuale del Giocatore (2024)",
+  "PHB_IT": {
+    "SETTING": {
+      "CONVERT_METRIC": {
+        "name": "Conversione Metrica Automatica",
+        "hint": "Converte automaticamente misure, distanze e pesi dal sistema imperiale a quello metrico per il Manuale del Giocatore."
+      }
+    }
+  }
+}

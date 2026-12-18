@@ -1,0 +1,69 @@
+{
+  "id": "dnd-players-handbook-it",
+  "title": "D&D Manuale del Giocatore (2024) — Traduzione Italiana",
+  "description": "Traduzione italiana non ufficiale del modulo Dungeons &amp; Dragons Player's Handbook (2024) per Foundry VTT, con conversione automatica al sistema metrico. Richiede il modulo ufficiale dnd-players-handbook.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "LoreSchaeffer",
+      "url": "https://github.com/LoreSchaeffer",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "6.1.0"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "babele",
+        "type": "module",
+        "compatibility": {
+          "minimum": "2.9.1"
+        }
+      },
+      {
+        "id": "dnd-players-handbook",
+        "type": "module",
+        "compatibility": {
+          "minimum": "3.0.0"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "dnd5e-it-translation",
+        "type": "module",
+        "compatibility": {
+          "minimum": "3.1.0"
+        },
+        "reason": "Fornisce la traduzione italiana del sistema D&D 5e, la terminologia condivisa e le impostazioni globali di conversione al sistema metrico."
+      }
+    ]
+  },
+  "url": "https://github.com/LoreSchaeffer/dnd-players-handbook-2024-it-foundryVTT",
+  "manifest": "https://github.com/LoreSchaeffer/dnd-players-handbook-2024-it-foundryVTT/releases/latest/download/module.json",
+  "download": "https://github.com/LoreSchaeffer/dnd-players-handbook-2024-it-foundryVTT/releases/download/v1.0.0/module.zip",
+  "flags": {}
+}

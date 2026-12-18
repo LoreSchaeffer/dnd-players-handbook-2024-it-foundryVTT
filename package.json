@@ -1,0 +1,22 @@
+{
+  "name": "dnd-players-handbook-it",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Italian translation module and pipeline for D&D Player's Handbook (2024) on Foundry VTT",
+  "scripts": {
+    "unpack": "node scripts/unpack.mjs",
+    "generate": "node scripts/generate-babele.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:json": "node scripts/check-json.mjs",
+    "ci:check": "npm test && npm run check:json",
+    "build:release": "node scripts/build-release.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "classic-level": "^2.0.0"
+  }
+}

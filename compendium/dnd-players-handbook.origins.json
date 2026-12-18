@@ -1,0 +1,1128 @@
+{
+  "label": "Origini",
+  "mapping": {
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor",
+        "description": {
+          "path": "description",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "value": "value",
+            "chatFlavor": "chatFlavor"
+          }
+        },
+        "roll": {
+          "path": "roll",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "name": "name"
+          }
+        },
+        "profiles": {
+          "path": "profiles",
+          "converter": "structured",
+          "cardinality": "many",
+          "container": "array",
+          "key": "_id",
+          "mapping": {
+            "name": "name"
+          }
+        }
+      }
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    },
+    "requirements": "system.requirements",
+    "advancement": {
+      "path": "system.advancement",
+      "converter": "phbItAdvancement"
+    }
+  },
+  "folders": {
+    "Aasimar": "Aasimar",
+    "Backgrounds": "Background",
+    "Dragonborn": "Dragonide",
+    "Dwarf": "Nano",
+    "Elf": "Elfo",
+    "Gnome": "Gnomo",
+    "Goliath": "Goliath",
+    "Halfling": "Halfling",
+    "Human": "Umano",
+    "Orc": "Orco",
+    "Species": "Specie",
+    "Tiefling": "Tiefling",
+    "Traits": "Tratti"
+  },
+  "entries": {
+    "phbbgAcolyte0000": {
+      "name": "Accolito",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Intelligenza, Saggezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMagicInitia]{Iniziato alla Magia} (Chierico)</p><p><strong>Competenze nelle Abilità:</strong> Intuizione e Religione</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{Libro} (preghiere), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolySymbolV]{Simbolo sacro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena} (10 fogli), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{Veste}, 8 MO; oppure (B) 50 MO</p><p>Ti sei dedicato al servizio in un tempio, incastonato in una cittadina o isolato in un boschetto sacro. Lì hai celebrato riti in onore di una divinità o di un pantheon. Hai servito sotto un sacerdote e hai studiato la religione. Grazie agli insegnamenti del tuo sacerdote e alla tua devozione, hai anche imparato a incanalare una piccola parte di potere divino al servizio del tuo luogo di culto e delle persone che vi pregavano.</p>",
+      "advancement": {
+        "kDI6zoUamHzFTvHG": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Intelligenza, Saggezza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "Lk1ScjOCqRDtX2Tg": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Intuizione e Religione. Ti conferisce inoltre competenza negli Strumenti da calligrafo."
+        },
+        "ygyW1bVUTnCnjxY2": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Iniziato alla Magia (Chierico)."
+        },
+        "McRHkSL3WnG2Po7g": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgArtisan0000": {
+      "name": "Artigiano",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Destrezza, Intelligenza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftCrafter0000]{Artigiano Esperto}</p><p><strong>Competenze nelle Abilità:</strong> Indagare e Persuasione</p><p><strong>Competenza negli Strumenti:</strong> <em>Scegli un tipo di</em> <em>Strumenti da Artigiano</em> (vedi capitolo 6)</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) Strumenti da Artigiano (gli stessi scelti sopra), 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacche}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggio}, 32 MO; oppure (B) 50 MO</p><p>Hai iniziato a lavare pavimenti e pulire banconi nella bottega di un artigiano per poche monete di rame al giorno non appena sei stato abbastanza forte da trasportare un secchio. Quando hai raggiunto l'età per fare da apprendista, hai imparato a realizzare da solo manufatti di base e a blandire l'occasionale cliente esigente. Il tuo mestiere ti ha inoltre donato un occhio attento ai dettagli.</p>",
+      "advancement": {
+        "sB8CeTRZcjZReVFW": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Indagare e Persuasione. Ti conferisce inoltre competenza in un tipo di Strumenti da Artigiano."
+        },
+        "yepxK82qt9QhQB7F": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Artigiano Esperto."
+        },
+        "gP0ydAl6jcUpDlBI": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Destrezza e Intelligenza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "56kbaxXJOHLN7UZS": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgCharlatan00": {
+      "name": "Ciarlatano",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Destrezza, Costituzione, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile}</p><p><strong>Competenze nelle Abilità:</strong> Inganno e Rapidità di Mano</p><p><strong>Competenza negli Strumenti:</strong> Kit da falsario</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulForgeryKit]{Kit da falsario}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{Costume}, @UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{Abiti eleganti}, 15 MO; oppure (B) 50 MO</p><p>Appena sei stato abbastanza grande da ordinare una birra, avevi già uno sgabello preferito in ogni taverna entro 15 chilometri da dove sei nato. Girando di locanda in osteria, hai imparato a raggirare gli sventurati in cerca di una bugia consolatoria o due — magari una pozione fasulla o documenti genealogici contraffatti.</p>",
+      "advancement": {
+        "ozyZYuICa8mqTjA0": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Costituzione e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "O7OAEMhJm2ecXudR": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Inganno e Rapidità di Mano. Ti conferisce inoltre competenza nel Kit da falsario."
+        },
+        "lTp2YYNaBEwG774d": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Abile."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgCriminal000": {
+      "name": "Criminale",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Destrezza, Costituzione, Intelligenza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftAlert000000]{Allerta}</p><p><strong>Competenze nelle Abilità:</strong> Rapidità di Mano e Furtività</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da scasso</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000]{Pugnali}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulThievesToo]{Strumenti da scasso}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{Piede di porco}, 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacche}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggio}, 16 MO; oppure (B) 50 MO</p><p>Ti sei guadagnato da vivere nei vicoli bui, tagliando borse o svaligiando botteghe. Forse facevi parte di una piccola banda di malfattori affini che si guardavano le spalle a vicenda. O magari eri un lupo solitario, costretto a cavartela da solo contro la gilda dei ladri locale e fuorilegge ancora più temibili.</p>",
+      "advancement": {
+        "8gFHAigaFboVUSgH": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Costituzione e Intelligenza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "WJA48TLxfqlc3ygz": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Allerta."
+        },
+        "CdiCt0Cr9bP9FQNO": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Rapidità di Mano e Furtività. Ti conferisce inoltre competenza negli Strumenti da scasso."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgEntertainer": {
+      "name": "Intrattenitore",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Destrezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMusician000]{Musicista}</p><p><strong>Competenze nelle Abilità:</strong> Acrobazia e Intrattenere</p><p><strong>Competenza negli Strumenti:</strong> <em>Scegli un tipo di</em> <em>Strumento Musicale</em></p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) Strumento Musicale (lo stesso scelto sopra), 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{Costumi}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{Specchio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{Profumo}, @UUID[Compendium.dnd5e.items.Item.SsAmWV6YBqeOFihT]{Abiti da viaggio}, 11 MO; oppure (B) 50 MO</p><p>Hai trascorso gran parte della tua giovinezza al seguito di fiere e circhi itineranti, svolgendo lavoretti per musicisti e acrobati in cambio di lezioni. Potresti aver imparato a camminare su una corda tesa, a suonare il liuto con uno stile inconfondibile o a recitare poesie con una dizione impeccabile. Ancora oggi vivi per gli applausi e brami il palcoscenico.</p>",
+      "advancement": {
+        "lgsZzKxjrlSEme2f": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Destrezza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "wpHdxiqzPgeXut00": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Acrobazia e Intrattenere. Ti conferisce inoltre competenza in un tipo di Strumento Musicale."
+        },
+        "XOsAbJyhH8CmAnPd": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Musicista."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgFarmer00000": {
+      "name": "Contadino",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Costituzione, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftTough000000]{Robusto}</p><p><strong>Competenze nelle Abilità:</strong> Addestrare Animali e Natura</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da carpentiere</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepSickle0000]{Falcetto}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCarpenters]{Strumenti da carpentiere}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHealersKit0]{Kit del guaritore}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPotIron0000]{Pentola di ferro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{Pala}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 30 MO; oppure (B) 50 MO</p><p>Sei cresciuto a stretto contatto con la terra. Anni trascorsi a badare agli animali e a coltivare i campi ti hanno ricompensato con pazienza e buona salute. Nutri un profondo apprezzamento per la generosità della natura, unito a un sano rispetto per la sua furia.</p>",
+      "advancement": {
+        "YMZ2gm3MPCDybzaU": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Costituzione e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "iNdPe4J54ObUq4w6": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Addestrare Animali e Natura. Ti conferisce inoltre competenza negli Strumenti da carpentiere."
+        },
+        "khsLl8BCDlFMmhDL": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Robusto."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgGuard000000": {
+      "name": "Guardia",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Intelligenza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftAlert000000]{Allerta}</p><p><strong>Competenze nelle Abilità:</strong> Atletica e Percezione</p><p><strong>Competenza negli Strumenti:</strong> <em>Scegli un tipo di</em> <em>Set da Gioco</em></p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepSpear00000]{Lancia}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepLightCross]{Balestra leggera}, 20 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBolts00000]{Quadrelli}, Set da Gioco (lo stesso scelto sopra), @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{Lanterna con cappuccio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagManacles000]{Manette}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaseCrossbo]{Astuccio per quadrelli}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 12 MO; oppure (B) 50 MO</p><p>Ti dolgono i piedi al ricordo delle innumerevoli ore trascorse di guardia sulla torre. Sei stato addestrato a tenere un occhio fuori dalle mura, vigilando sui predoni che calavano dalla foresta vicina, e l'altro all'interno delle mura, a caccia di tagliaborse e piantagrane.</p>",
+      "advancement": {
+        "RJ8NgOEyBNN8UHK6": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Intelligenza e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "XfBGn6GdoqV3nyX0": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Atletica e Percezione. Ti conferisce inoltre competenza in un Set da Gioco."
+        },
+        "nsFrYL3pFMdqsiWq": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Allerta."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgGuide000000": {
+      "name": "Guida",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Destrezza, Costituzione, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMagicInitia]{Iniziato alla Magia} (Druido)</p><p><strong>Competenze nelle Abilità:</strong> Furtività e Sopravvivenza</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da cartografo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepShortbow00]{Arco corto}, 20 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoArrows0000]{Frecce}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCartograph]{Strumenti da cartografo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{Faretra}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{Tenda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 3 MO; oppure (B) 50 MO</p><p>Sei cresciuto all'aria aperta, lontano dalle terre abitate. La tua casa era ovunque decidessi di stendere il tuo sacco a pelo. Ci sono meraviglie nelle terre selvagge — mostri bizzarri, foreste e torrenti incontaminati, rovine invase dalla vegetazione di grandi sale un tempo calpestate dai giganti — e hai imparato a cavartela da solo esplorandole. Di tanto in tanto hai guidato amichevoli sacerdoti della natura che ti hanno istruito nei fondamenti per incanalare la magia selvaggia.</p>",
+      "advancement": {
+        "s2d6FUn4Il4M370J": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Costituzione e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "hps4ZLfSFXh8bg97": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Furtività e Sopravvivenza. Ti conferisce inoltre competenza negli Strumenti da cartografo."
+        },
+        "21n9fCiONKWfqRrE": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Iniziato alla Magia (Druido)."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgHermit00000": {
+      "name": "Eremita",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Costituzione, Saggezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftHealer00000]{Guaritore}</p><p><strong>Competenze nelle Abilità:</strong> Medicina e Religione</p><p><strong>Competenza negli Strumenti:</strong> Kit da erborista</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulHerbalismK]{Kit da erborista}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{Libro} (filosofia), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} (3 fiasche), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 16 MO; oppure (B) 50 MO</p><p>Hai trascorso i tuoi primi anni ritirato in una capanna o in un monastero situato ben oltre i confini dell'insediamento più vicino. In quei giorni i tuoi unici compagni erano le creature della foresta e coloro che ogni tanto venivano a portarti notizie dal mondo esterno e provviste. La solitudine ti ha permesso di dedicare molte ore a meditare sui misteri della creazione.</p>",
+      "advancement": {
+        "4DwebxysLWQxITr5": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Costituzione, Saggezza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "ElBFkQ7dYrLQ0l9l": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Medicina e Religione. Ti conferisce inoltre competenza nel Kit da erborista."
+        },
+        "TOKSk87QSgyggHCn": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Guaritore."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgMerchant000": {
+      "name": "Mercante",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Costituzione, Intelligenza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftLucky000000]{Fortunato}</p><p><strong>Competenze nelle Abilità:</strong> Addestrare Animali e Persuasione</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da navigatore</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulNavigators]{Strumenti da navigatore}, 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 22 MO; oppure (B) 50 MO</p><p>Hai fatto da apprendista a un commerciante, a un capo carovana o a un bottegaio, imparando i fondamenti del commercio. Hai viaggiato in lungo e in largo, guadagnandoti da vivere comprando e vendendo le materie prime di cui gli artigiani hanno bisogno per il loro mestiere oppure i loro manufatti finiti. Potresti aver trasportato merci da un luogo all'altro (via nave, carro o carovana) o averle acquistate da mercanti itineranti per rivenderle nella tua bottega.</p>",
+      "advancement": {
+        "2JPnuOGpgLFd6xLX": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Costituzione, Intelligenza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "J0Q0xlAkNMb2MUrP": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Addestrare Animali e Persuasione. Ti conferisce inoltre competenza negli Strumenti da navigatore."
+        },
+        "FcRbbMcvK5eWlsgG": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Fortunato."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgNoble000000": {
+      "name": "Nobile",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Intelligenza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile}</p><p><strong>Competenze nelle Abilità:</strong> Storia e Persuasione</p><p><strong>Competenza negli Strumenti:</strong> <em>Scegli un tipo di</em> <em>Set da Gioco</em> (vedi @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capitolo 6})</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) Set da Gioco (lo stesso scelto sopra), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesFine]{Abiti eleganti}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{Profumo}, 29 MO; oppure (B) 50 MO</p><p>Sei cresciuto in un castello, circondato da ricchezza, potere e privilegi. La tua famiglia di piccoli aristocratici si è assicurata che tu ricevessi un'istruzione di prim'ordine, in parte apprezzata e in parte mal sopportata. Il tempo trascorso al castello, soprattutto le molte ore passate a osservare la tua famiglia a corte, ti ha inoltre insegnato molto sull'arte del comando.</p>",
+      "advancement": {
+        "dDN9riz0oic0lmUE": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Intelligenza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "CXbbKtPLueZdycXQ": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Storia e Persuasione. Ti conferisce inoltre competenza in un tipo di Set da Gioco."
+        },
+        "vCe6YNpwh45sK0wR": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Abile."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgSage0000000": {
+      "name": "Sapiente",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Costituzione, Intelligenza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftMagicInitia]{Iniziato alla Magia} (Mago)</p><p><strong>Competenze nelle Abilità:</strong> Arcano e Storia</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{Libro} (storia), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena} (8 fogli), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{Veste}, 8 MO; oppure (B) 50 MO</p><p>Hai trascorso gli anni della tua formazione viaggiando tra manieri e monasteri, svolgendo vari lavoretti e servizi in cambio dell'accesso alle loro biblioteche. Hai passato molte lunghe serate a studiare libri e pergamene, apprendendo le conoscenze del multiverso — persino i rudimenti della magia — e la tua mente brama di saperne ancora di più.</p>",
+      "advancement": {
+        "3O61L5uTy5jRCqJb": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Costituzione, Intelligenza e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "DMd8rikwPlZdpP1l": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Arcano e Storia. Ti conferisce inoltre competenza negli Strumenti da calligrafo."
+        },
+        "kKt7VMmZUuRr35dP": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Iniziato alla Magia (Mago)."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgSailor00000": {
+      "name": "Marinaio",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Destrezza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftTavernBrawl]{Lottatore da Taverna}</p><p><strong>Competenze nelle Abilità:</strong> Acrobazia e Percezione</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da navigatore</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000]{Pugnale}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulNavigators]{Strumenti da navigatore}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 20 MO; oppure (B) 50 MO</p><p>Hai vissuto come uomo di mare, con il vento alle spalle e i ponti che ondeggiavano sotto i tuoi piedi. Ti sei seduto sugli sgabelli di più porti di quanti riesca a ricordare, hai affrontato tempeste possenti e hai scambiato storie con gente che vive sotto le onde.</p>",
+      "advancement": {
+        "wAR0X8QxjqKrsxgG": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Destrezza e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "ROkIVsDigXSFdJkm": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Acrobazia e Percezione. Ti conferisce inoltre competenza negli Strumenti da navigatore."
+        },
+        "6jf2ylkDlxJ1L1iy": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Lottatore da Taverna."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgScribe00000": {
+      "name": "Scriba",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Destrezza, Intelligenza, Saggezza</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile}</p><p><strong>Competenze nelle Abilità:</strong> Indagare e Percezione</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da calligrafo</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCalligraph]{Strumenti da calligrafo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesFine]{Abiti eleganti}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} (3 fiasche), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena} (12 fogli), 23 MO; oppure (B) 50 MO</p><p>Hai trascorso gli anni della tua formazione in uno scriptorium, in un monastero dedicato alla conservazione del sapere o in un ufficio governativo, dove hai imparato a scrivere con grafia chiara e a produrre testi finemente redatti. Forse hai trascritto documenti ufficiali o copiato tomi di letteratura. Potresti avere una certa abilità come autore di poesie, narrativa o ricerche erudite. Soprattutto, possiedi una scrupolosa attenzione ai dettagli che ti aiuta a evitare di introdurre errori nei documenti che copi e redigi.</p>",
+      "advancement": {
+        "ihi9jqhIMh3y3uaU": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Intelligenza e Saggezza; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "uwnus2OqHl8XwTbO": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Indagare e Percezione. Ti conferisce inoltre competenza negli Strumenti da calligrafo."
+        },
+        "BNzeq8VcPbRzjlmh": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Abile."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgSoldier0000": {
+      "name": "Soldato",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Forza, Destrezza, Costituzione</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSavageAttac]{Aggressore Selvaggio}</p><p><strong>Competenze nelle Abilità:</strong> Atletica e Intimidire</p><p><strong>Competenza negli Strumenti:</strong> <em>Scegli un tipo di</em> <em>Set da Gioco</em> (vedi @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbEquipment0000.JournalEntryPage.GCvg8n7Q7ltSPRxe#gaming-set-(varies)]{capitolo 6})</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepSpear00000]{Lancia}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepShortbow00]{Arco corto}, 20 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoArrows0000]{Frecce}, Set da Gioco (lo stesso scelto sopra), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHealersKit0]{Kit del guaritore}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{Faretra}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 14 MO; oppure (B) 50 MO</p><p>Hai iniziato ad addestrarti per la guerra appena raggiunta l'età adulta e conservi ben pochi ricordi della vita prima di imbracciare le armi. La battaglia ti scorre nel sangue. A volte ti sorprendi a eseguire d'istinto i primi esercizi di combattimento di base che hai imparato. Alla fine hai messo quell'addestramento al servizio del campo di battaglia, proteggendo il reame combattendo in guerra.</p>",
+      "advancement": {
+        "5hLHlmqxzoAta0uf": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Forza, Destrezza e Costituzione; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "y4FZ4I6wU0F8DEjO": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Atletica e Intimidire. Ti conferisce inoltre competenza in un qualsiasi Set da Gioco."
+        },
+        "tk8CFgIW7fXL0mlu": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Aggressore Selvaggio."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbbgWayfarer000": {
+      "name": "Viandante",
+      "description": "<p><strong>Punteggi di Caratteristica:</strong> Destrezza, Saggezza, Carisma</p><p><strong>Talento:</strong> @UUID[Compendium.dnd-players-handbook.feats.Item.phbftLucky000000]{Fortunato}</p><p><strong>Competenze nelle Abilità:</strong> Intuizione e Furtività</p><p><strong>Competenza negli Strumenti:</strong> Strumenti da scasso</p><p><strong>Equipaggiamento:</strong> <em>Scegli A o B:</em> (A) 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepDagger0000]{Pugnali}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulThievesToo]{Strumenti da scasso}, Set da Gioco (qualsiasi), @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, 2 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacche}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}, 16 MO; oppure (B) 50 MO</p><p>Sei cresciuto per strada, circondato da reietti ugualmente sfortunati, alcuni amici e altri rivali. Dormivi dove potevi e facevi lavoretti saltuari per mangiare. A volte, quando la fame diventava insopportabile, ricorrevi al furto. Eppure non hai mai perso il tuo orgoglio né hai mai abbandonato la speranza. Il destino non ha ancora finito con te.</p>",
+      "advancement": {
+        "veFf7iFXIxfye41w": {
+          "title": "Aumento dei Punteggi di Caratteristica del Background",
+          "hint": "Il tuo background ti permette di aumentare i punteggi di Destrezza, Saggezza e Carisma; aumenta uno di questi punteggi di 2 e un altro diverso di 1, oppure aumenta tutti e tre di 1. Nessuno di questi aumenti può portare un punteggio oltre 20."
+        },
+        "FaRZUhzv2BHTCXBG": {
+          "title": "Competenze del Background",
+          "hint": "Il tuo background ti conferisce competenza in Intuizione e Furtività. Ti conferisce inoltre competenza negli Strumenti da scasso."
+        },
+        "8eRg0htLwA7np7UW": {
+          "title": "Talento del Background",
+          "hint": "Il tuo background ti conferisce il talento Fortunato."
+        },
+        "pLGiyOjTP7nwuwTl": {
+          "title": "Scegli i Linguaggi",
+          "hint": "Il tuo personaggio conosce almeno tre linguaggi: il Comune più due linguaggi che tiri o scegli dalla tabella dei Linguaggi Standard."
+        }
+      }
+    },
+    "phbspAasimar0000": {
+      "name": "Aasimar",
+      "description": "<p>Gli aasimar sono mortali che portano una scintilla dei Piani Superiori nella propria anima. Che discendano da un essere angelico o siano stati infusi di potere celestiale, possono alimentare quella scintilla per portare luce, guarigione e furia celeste.</p><p>Gli aasimar possono nascere in qualsiasi popolazione di mortali. Somigliano ai loro genitori, ma vivono fino a 160 anni e presentano tratti che lasciano intuire il loro retaggio celestiale, come lentiggini metalliche, occhi luminosi, un'aureola o il colore della pelle di un angelo (argento, verde opalescente o rosso ramato). Questi tratti iniziano in modo discreto e diventano evidenti quando l'aasimar impara a rivelare la propria piena natura celestiale.</p><h3 data-anchor=\"aasimar-traits\">Tratti dell'Aasimar</h3><p class=\"phb-meta\"><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), scelta quando selezioni questa specie<br><strong>Velocità:</strong> 9 metri</p><p>Come Aasimar, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptResistance caption=false cite=false nameStyle=inline]</p><p><strong>Scurovisione.</strong> Possiedi Scurovisione con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptHealingHan caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptLightBeare caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptCelestialR caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "1P6xFzbXPoDqJUwf": {
+          "hint": "<p>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), scelta quando selezioni questa specie</p>"
+        },
+        "B7jCbkEdf3zoFrDK": {
+          "name": "Tratti dell'Aasimar"
+        },
+        "Tr6LRsr28KaxnVD2": {
+          "name": "Tratti dell'Aasimar"
+        }
+      }
+    },
+    "phbspDragonborn0": {
+      "name": "Dragonide",
+      "description": "<p>Gli antenati dei dragonidi si schiusero dalle uova di draghi cromatici e metallici. Una storia narra che queste uova furono benedette dalle divinità draconiche Bahamut e Tiamat, desiderose di popolare il multiverso con creature plasmate a loro immagine. Un'altra storia sostiene che i draghi abbiano creato i primi dragonidi senza la benedizione degli dèi. Qualunque sia la loro origine, i dragonidi hanno trovato la propria dimora sul Piano Materiale.</p><p>I dragonidi somigliano a draghi bipedi privi di ali — scagliosi, dagli occhi vivaci, di ossatura robusta e con corna sul capo — e la loro colorazione e gli altri tratti richiamano i loro antenati draconici.</p><h3 data-anchor=\"dragonborn-traits\">Tratti del Dragonide</h3><p><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,5–2,1 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Dragonide, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptDraconiAnc caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptBreathWeap caption=false cite=false nameStyle=inline]</p><p><em><strong>Resistenza ai Danni.</strong></em> Possiedi &amp;Reference[Resistance] al tipo di danno determinato dal tuo tratto Discendenza Draconica.</p><p><em><strong>Scurovisione.</strong></em> Possiedi &amp;Reference[Darkvision] con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptDraconicFl caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "65BqBxGcj6z4S803": {
+          "hint": "Media (circa 1,5–2,1 metri di altezza)"
+        },
+        "jOGAWKkPIAbshOpo": {
+          "name": "Tratti del Dragonide"
+        },
+        "zD6p5SeE58pa4tGi": {
+          "name": "Tratti del Dragonide"
+        }
+      }
+    },
+    "phbspDwarf000000": {
+      "name": "Nano",
+      "description": "<p>I nani furono plasmati dalla terra nei tempi antichi da una divinità della forgia. Invocata con nomi diversi sui vari mondi — Moradin, Reorx e altri — quella divinità donò ai nani un'affinità per la pietra, il metallo e la vita nel sottosuolo. Li rese inoltre resistenti come le montagne, con un'aspettativa di vita di circa 350 anni.</p><p>Tarchiati e spesso barbuti, i nani originari scavarono città e roccaforti nei fianchi delle montagne e sotto la terra. Le loro leggende più antiche narrano di scontri con i mostri delle vette e dell'Underdark, che si trattasse di giganti torreggianti o di orrori sotterranei. Ispirati da quei racconti, i nani di ogni cultura cantano spesso di imprese valorose — specialmente di quando i piccoli prevalgono sui possenti.</p><p>Su alcuni mondi del multiverso, i primi insediamenti nanici furono costruiti sulle colline o sulle montagne, e le famiglie che fanno risalire la propria discendenza a quegli insediamenti si definiscono rispettivamente nani delle colline o nani delle montagne. Le ambientazioni di Greyhawk e Dragonlance ospitano comunità simili.</p><h3 data-anchor=\"dwarf-traits\">Tratti del Nano</h3><p><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,2–1,5 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Nano, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi &amp;Reference[Darkvision] con un raggio di 36 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptDwarvenRes caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptDwarvenTou caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptStonecunni caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "6HdONjMD4UozXSfC": {
+          "hint": "Media (circa 1,2–1,5 metri di altezza)"
+        },
+        "PphNMhWLl5mEgAZf": {
+          "name": "Tratti del Nano"
+        }
+      }
+    },
+    "phbspElf00000000": {
+      "name": "Elfo",
+      "description": "<p>Creati dal dio Corellon, i primi elfi potevano mutare forma a volontà. Persero questa capacità quando Corellon li maledisse per aver complottato con la divinità Lolth, che tentò senza successo di usurpare il dominio di Corellon. Quando Lolth fu scagliata nell'Abisso, la maggior parte degli elfi la rinnegò e ottenne il perdono di Corellon, ma ciò che il dio aveva sottratto loro fu perduto per sempre.</p><p>Non più in grado di mutare forma a volontà, gli elfi si ritirarono nella Selva Fatata, dove il loro dolore fu acuito dall'influenza di quel piano. Nel corso del tempo, la curiosità spinse molti di loro a esplorare altri piani di esistenza, inclusi i mondi del Piano Materiale.</p><p>Gli elfi hanno orecchie a punta e sono privi di barba e peli sul corpo. Vivono circa 750 anni e non dormono, ma entrano in uno stato di trance quando hanno bisogno di riposare. In tale stato rimangono consapevoli di ciò che li circonda mentre si immergono in ricordi e meditazioni.</p><p>Un ambiente trasforma sottilmente gli elfi dopo che vi hanno abitato per un millennio o più, conferendo loro determinati tipi di magia. I drow, gli elfi alti e gli elfi dei boschi sono esempi di elfi trasformati in questo modo.</p><h3>Drow</h3><p>I drow dimorano tipicamente nell'Underdark e ne sono stati plasmati. Alcuni individui e società drow evitano del tutto l'Underdark, pur conservandone la magia. Nell'ambientazione di Eberron, ad esempio, i drow vivono nelle foreste pluviali e nelle rovine ciclopiche del continente di Xen'drik.</p><h3>Elfi Alti</h3><p>Gli elfi alti sono stati infusi della magia dei varchi tra la Selva Fatata e il Piano Materiale. Su alcuni mondi gli elfi alti si chiamano con altri nomi: per esempio si definiscono elfi del sole o della luna nell'ambientazione dei Forgotten Realms, Silvanesti e Qualinesti nell'ambientazione di Dragonlance, e Aereni nell'ambientazione di Eberron.</p><h3>Elfi dei Boschi</h3><p>Gli elfi dei boschi portano dentro di sé la magia delle foreste primordiali. Sono conosciuti con molti altri nomi, tra cui elfi selvaggi, elfi verdi ed elfi delle foreste. I Grugach sono elfi dei boschi solitari dell'ambientazione di Greyhawk, mentre i Kagonesti e i Tairnadal sono elfi dei boschi rispettivamente delle ambientazioni di Dragonlance ed Eberron.</p><h3 data-anchor=\"elf-traits\">Tratti dell'Elfo</h3><p><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,5–1,8 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Elfo, possiedi questi tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi Scurovisione con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptElvenLinea caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptFeyAncestr caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptKeenSenses caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptTrance0000 caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "5w2FaHXRKiN7v1rE": {
+          "hint": "<p>Media (circa 1,5–1,8 metri di altezza)</p>"
+        },
+        "boHzoT53gYPvJ9o2": {
+          "name": "Tratti dell'Elfo"
+        }
+      }
+    },
+    "phbspGnome000000": {
+      "name": "Gnomo",
+      "description": "<p>Gli gnomi sono un popolo magico creato da divinità dell'invenzione, delle illusioni e della vita sotterranea. I primi gnomi venivano visti raramente dagli altri popoli a causa della loro natura riservata e della propensione a vivere nelle foreste e in tane sotterranee. Ciò che mancava loro in statura lo compensavano in astuzia, confondendo i predatori con trappole e gallerie labirintiche. Appresero inoltre la magia da divinità come Garl Glittergold, Baervan Wildwanderer e Baravar Cloakshadow, che li visitavano sotto mentite spoglie. Quella magia diede infine origine ai lignaggi degli gnomi delle foreste e degli gnomi delle rocce.</p><p>Gli gnomi sono persone minute, con grandi occhi e orecchie a punta, che vivono circa 425 anni. Molti gnomi amano avere un tetto sopra la testa, anche se quel «tetto» non è altro che un cappello.</p><h3 data-anchor=\"gnome-traits\">Tratti dello Gnomo</h3><p><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Piccola (circa 0,9–1,2 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Gnomo, possiedi questi tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi Scurovisione con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptGnomishCun caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptGnomishLin caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "O7gYRGMSW3atQ2Yc": {
+          "hint": "<p>Piccola (circa 0,9–1,2 metri di altezza)</p>"
+        },
+        "LcGnqnqKYFw0PcE9": {
+          "name": "Tratti dello Gnomo"
+        }
+      }
+    },
+    "phbspGoliath0000": {
+      "name": "Goliath",
+      "description": "<p>Torreggiando sulla maggior parte delle altre genti, i goliath sono lontani discendenti dei giganti. Ogni goliath porta in sé i favori dei primi giganti — favori che si manifestano in vari doni soprannaturali, tra cui la capacità di crescere rapidamente e avvicinarsi temporaneamente alla statura dei loro giganteschi congiunti.</p><p>I goliath presentano tratti fisici che ricordano i giganti della loro linea familiare. Ad esempio, alcuni goliath assomigliano ai giganti delle pietre, mentre altri ricordano i giganti del fuoco. Qualunque siano i giganti che annoverano tra i loro antenati, i goliath hanno forgiato il proprio cammino nel multiverso — liberi dai conflitti intestini che affliggono la stirpe dei giganti da ere — e puntano a vette più alte di quelle raggiunte dai loro avi.</p><h3 data-anchor=\"goliath-traits\">Tratti del Goliath</h3><p><strong>Tipo di Creatura: </strong>Umanoide<br><strong>Taglia:</strong> Media (circa 2,1–2,4 metri di altezza)<br><strong>Velocità:</strong> 10,5 metri</p><p>Come Goliath, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptGiantAnces caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptLargeForm0 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptPowerfulBu caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "LETPMtBLvmzWUUb0": {
+          "hint": "Media (circa 2,1–2,4 metri di altezza)"
+        },
+        "PZxMcT5tVtvvf62P": {
+          "name": "Tratti del Goliath"
+        },
+        "9cKoMls1KVDsdD4A": {
+          "name": "Tratti del Goliath"
+        }
+      }
+    },
+    "phbspHalfling000": {
+      "name": "Halfling",
+      "description": "<p>Amati e guidati da divinità che tengono in gran conto la vita, la casa e il focolare, gli halfling gravitano verso rifugi bucolici dove la famiglia e la comunità contribuiscono a plasmare le loro vite. Detto ciò, molti halfling possiedono uno spirito coraggioso e avventuroso che li conduce in viaggi di scoperta, offrendo loro l'occasione di esplorare un mondo più vasto e stringere nuove amicizie lungo il cammino. La loro taglia — simile a quella di un bambino umano — li aiuta a passare inosservati tra la folla e a sgusciare in spazi angusti.</p><p>Chiunque abbia trascorso del tempo con gli halfling, specialmente con avventurieri halfling, ha probabilmente assistito all'opera della leggendaria «fortuna degli halfling». Quando un halfling si trova in pericolo mortale, una forza invisibile sembra intervenire in suo favore. Molti halfling credono nel potere della fortuna e attribuiscono questo dono insolito a una o più delle loro divinità benevole, tra cui Yondalla, Brandobaris e Charmalaine. Lo stesso dono potrebbe contribuire alla loro notevole longevità (circa 150 anni).</p><p>Le comunità halfling esistono in ogni varietà. Per ogni contea appartata nascosta in un angolo incontaminato del mondo, esiste un'organizzazione criminale come il Clan Boromar nell'ambientazione di Eberron o una banda territoriale di halfling come quelle dell'ambientazione di Dark Sun.</p><p>Gli halfling che preferiscono vivere sottoterra vengono talvolta chiamati halfling cuoreforte o tozzi. Gli halfling nomadi, così come quelli che vivono tra gli umani e altre genti alte, sono talvolta chiamati halfling piedelesto o spilungoni.</p><h3 data-anchor=\"halfling-traits\">Tratti dell'Halfling</h3><p><strong>Tipo di Creatura: </strong>Umanoide<br><strong>Taglia:</strong> Piccola (circa 0,6–0,9 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Halfling, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptBrave00000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptHalflingNi caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptLuck000000 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptNaturallyS caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "GYp1vi82hSEoe3mO": {
+          "hint": "Piccola (circa 0,6–0,9 metri di altezza)"
+        },
+        "GFHErdA52SfUBvB5": {
+          "name": "Tratti dell'Halfling"
+        }
+      }
+    },
+    "phbspHuman000000": {
+      "name": "Umano",
+      "description": "<p>Presenti in tutto il multiverso, gli umani sono tanto vari quanto numerosi e si sforzano di realizzare quanto più possibile negli anni che sono loro concessi. La loro ambizione e la loro intraprendenza sono lodate, rispettate e temute su molti mondi.</p><p>Gli umani hanno un aspetto vario quanto i popoli della Terra e venerano molte divinità. Gli studiosi dibattono sull'origine dell'umanità, ma si dice che uno dei primi raduni umani conosciuti sia avvenuto a Sigil, la città a forma di toroide al centro del multiverso e il luogo in cui nacque la lingua Comune. Da lì, gli umani potrebbero essersi diffusi in ogni angolo del multiverso, portando con sé il cosmopolitismo della Città delle Porte.</p><h3 data-anchor=\"human-traits\">Tratti dell'Umano</h3><p><strong>Tipo di Creatura: </strong>Umanoide<br><strong>Taglia:</strong> Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), scelta quando selezioni questa specie<br><strong>Velocità: </strong>9 metri</p><p>Come Umano, possiedi questi tratti speciali.</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptResourcefu caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptSkillful00 caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptVersatile0 caption=false cite=false nameStyle=inline]</p></div>",
+      "advancement": {
+        "dLxv96vt2B2KOEe2": {
+          "hint": "<p>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,6–1,2 metri di altezza), scelta quando selezioni questa specie</p>"
+        },
+        "2H3yQa0PfjBgXw2W": {
+          "name": "Tratti dell'Umano"
+        }
+      }
+    },
+    "phbspOrc00000000": {
+      "name": "Orco",
+      "description": "<p>Gli orchi fanno risalire la propria creazione a Gruumsh, un dio possente che vagava per le vaste distese del Piano Materiale. Gruumsh dotò i suoi figli di doni per aiutarli a percorrere grandi pianure, immense caverne e mari in tempesta, e ad affrontare i mostri che vi si annidano. Anche quando rivolgono la loro devozione ad altre divinità, gli orchi conservano i doni di Gruumsh: resistenza, determinazione e la capacità di vedere nell'oscurità.</p><p>In media gli orchi sono alti e massicci. Hanno la pelle grigia, orecchie nettamente a punta e canini inferiori sporgenti che ricordano piccole zanne. Su alcuni mondi ai giovani orchi vengono narrati i grandi viaggi e le prove affrontate dai loro antenati. Ispirati da quei racconti, molti di questi orchi si chiedono quando Gruumsh li chiamerà a eguagliare le gesta eroiche di un tempo e se si dimostreranno degni del suo favore. Altri orchi sono invece lieti di lasciarsi alle spalle le vecchie storie e trovare la propria strada.</p><h3 data-anchor=\"orc-traits\">Tratti dell'Orco</h3><p><strong>Tipo di Creatura:</strong> Umanoide<br><strong>Taglia: </strong>Media (circa 1,8–2,1 metri di altezza)<br><strong>Velocità:</strong> 9 metri</p><p>Come Orco, possiedi questi tratti speciali.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptAdrenaline caption=false cite=false nameStyle=inline]</p><p><em><strong>Scurovisione.</strong></em> Possiedi &amp;Reference[Darkvision] con un raggio di 36 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptRelentless caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "B2sUOuY0KhoULqlX": {
+          "hint": "<p>Media (circa 1,8–2,1 metri di altezza)</p>"
+        },
+        "C2ehwp5W2SMJ88Wy": {
+          "name": "Tratti dell'Orco"
+        }
+      }
+    },
+    "phbspTiefling000": {
+      "name": "Tiefling",
+      "description": "<p>I tiefling nascono nei Piani Inferiori o hanno antenati immondi originari di quei luoghi. Un tiefling è legato dal sangue a un diavolo, a un demone o a qualche altro Immondo. Questo legame con i Piani Inferiori costituisce il retaggio immondo del tiefling, che porta con sé la promessa di potere ma non ha alcun effetto sul suo orientamento morale.</p><p>Un tiefling sceglie se abbracciare o detestare il proprio retaggio immondo.</p><h3 data-anchor=\"abyssal\">Abissale</h3><p>L'entropia dell'Abisso, il caos del Pandemonio e la disperazione di Carceri richiamano i tiefling che possiedono il retaggio abissale. Corna, pelliccia, zanne e odori peculiari sono caratteristiche fisiche comuni tra questi tiefling, nella maggior parte dei quali scorre il sangue dei demoni.</p><h3 data-anchor=\"chthonic\">Ctonio</h3><p>I tiefling che possiedono il retaggio ctonio sentono non solo il richiamo di Carceri, ma anche l'avidità della Gehenna e il cupo grigiore dell'Ade. Alcuni di questi tiefling hanno un aspetto cadaverico. Altri possiedono la bellezza ultraterrena di una succube, oppure condividono tratti fisici con una megera notturna, uno yugoloth o qualche altro antenato immondo Neutrale Malvagio.</p><h3 data-anchor=\"infernal\">Infernale</h3><p>Il retaggio infernale collega i tiefling non solo alla Gehenna, ma anche ai Nove Inferi e ai campi di battaglia infuriati dell'Acheronte. Corna, spine, code, occhi dorati e un lieve odore di zolfo o fumo sono caratteristiche fisiche comuni tra questi tiefling, la maggior parte dei quali fa risalire la propria discendenza ai diavoli.</p><h3 data-anchor=\"tiefling-traits\">Tratti del Tiefling</h3><p><strong>Tipo di Creatura</strong>: Umanoide<br><strong>Taglia:</strong> Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,9–1,2 metri di altezza), scelta quando selezioni questa specie<br><strong>Velocità:</strong> 9 metri</p><p>Come Tiefling, possiedi i seguenti tratti speciali.</p><p><em><strong>Scurovisione.</strong></em><strong> </strong>Possiedi &amp;Reference[Darkvision] con un raggio di 18 metri.</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptFiendishLe caption=false cite=false nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptOtherworld caption=false cite=false nameStyle=inline]</p>",
+      "advancement": {
+        "lskxIeib6rIreZ1h": {
+          "hint": "<p>Media (circa 1,2–2,1 metri di altezza) o Piccola (circa 0,9–1,2 metri di altezza)</p>"
+        },
+        "T8T6H9TudTleafUL": {
+          "name": "Tratti del Tiefling"
+        }
+      }
+    },
+    "phbsptAbyssalLeg": {
+      "name": "Abissale",
+      "description": "<table><caption><p>Tratti del Retaggio Abissale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Possiedi &amp;Reference[Resistance] ai danni da veleno. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo Velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di Infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca Persone}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "V8h8fLg4XG1QGewy": {
+          "hint": "<p>Possiedi Resistenza ai danni da veleno.</p>"
+        },
+        "VhCiGFOLtG8H93jy": {
+          "name": "Tratti Abissali"
+        },
+        "KwcwntR3Ai0R5iPN": {
+          "name": "Tratti Abissali"
+        },
+        "9iZufhdzY3XN7Em3": {
+          "name": "Tratti Abissali"
+        }
+      }
+    },
+    "phbsptAdrenaline": {
+      "name": "Scarica di Adrenalina",
+      "description": "<p>Puoi effettuare l'azione di &amp;Reference[Dash]{Scatto} come Azione Bonus. Quando lo fai, ottieni un numero di Punti Ferita Temporanei pari al tuo Bonus di Competenza. Puoi usare questo tratto un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Breve o un Riposo Lungo.</p>",
+      "requirements": "Orco",
+      "activities": {
+        "jN5Zo6mDXll3c4Cz": {
+          "name": "Scarica di Adrenalina: Scatto"
+        }
+      }
+    },
+    "phbsptBrave00000": {
+      "name": "Coraggioso",
+      "description": "<p>Hai Vantaggio ai tiri salvezza che effettui per evitare o terminare la condizione &amp;Reference[Frightened apply=false].</p>",
+      "requirements": "Halfling"
+    },
+    "phbsptBreathWeap": {
+      "name": "Soffio",
+      "description": "<p>Quando effettui l'azione di Attacco nel tuo turno, puoi sostituire uno dei tuoi attacchi con un'esalazione di energia magica in un Cono di 4,5 metri oppure in una Linea lunga 9 metri e larga 1,5 metri (scegli la forma ogni volta).</p><p>Ogni creatura in quell'area deve effettuare un tiro salvezza su Destrezza (CD 8 più il tuo modificatore di Costituzione e il tuo Bonus di Competenza). Se fallisce il tiro salvezza, una creatura subisce 1d10 danni del tipo determinato dal tuo tratto Discendenza Draconica. Se lo supera, una creatura subisce metà dei danni.</p><p>Questi danni aumentano di 1d10 quando raggiungi il 5º livello del personaggio (2d10), l'11º livello (3d10) e il 17º livello (4d10). Puoi usare questo Soffio un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo.</p>",
+      "requirements": "Dragonide",
+      "activities": {
+        "4sH1AHKZndhRFTkD": {
+          "name": "Esalazione a Cono"
+        },
+        "aZ8ttfiUNwht6Xtz": {
+          "name": "Esalazione in Linea"
+        }
+      }
+    },
+    "phbsptCelestialR": {
+      "name": "Rivelazione Celestiale",
+      "description": "<p>Quando raggiungi il 3º livello del personaggio, puoi trasformarti con un'Azione Bonus usando una delle opzioni seguenti (scegli l'opzione ogni volta che ti trasformi). La trasformazione dura 1 minuto o finché non la termini (nessuna azione richiesta). Una volta effettuata la trasformazione, non puoi farlo di nuovo finché non completi un Riposo Lungo.</p><p>Una volta in ciascuno dei tuoi turni prima che la trasformazione termini, puoi infliggere danni extra a un bersaglio quando gli infliggi danni con un attacco o un incantesimo. I danni extra sono pari al tuo Bonus di Competenza e il loro tipo è necrotico per Manto Necrotico oppure radioso per Ali Celesti e Splendore Interiore.</p><p>Ecco le opzioni di trasformazione:</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptCelestialR.Activity.LP871kJdn8h4YNYZ caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptCelestialR.Activity.FRmhsQplIdcq6U0y caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptCelestialR.Activity.CbkwF9PTlPUvnv7Q caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p>",
+      "requirements": "Aasimar",
+      "activities": {
+        "LP871kJdn8h4YNYZ": {
+          "name": "Ali Celesti",
+          "description": {
+            "value": "<p>Due ali spettrali spuntano temporaneamente dalla tua schiena. Finché la trasformazione non termina, hai una Velocità di volo pari alla tua &amp;Reference[Speed].</p>"
+          }
+        },
+        "FRmhsQplIdcq6U0y": {
+          "name": "Splendore Interiore",
+          "description": {
+            "value": "<p>Una luce ardente si irradia temporaneamente dai tuoi occhi e dalla tua bocca. Per la durata dell'effetto, emetti &amp;Reference[Bright Light] in un raggio di 3 metri e &amp;Reference[Dim Light] per ulteriori 3 metri, e alla fine di ciascuno dei tuoi turni ogni creatura entro 3 metri da te subisce danni radiosi pari al tuo Bonus di Competenza.</p>"
+          }
+        },
+        "CbkwF9PTlPUvnv7Q": {
+          "name": "Manto Necrotico",
+          "description": {
+            "value": "<p>I tuoi occhi diventano brevemente pozze di oscurità e dalla tua schiena spuntano temporaneamente ali incapaci di volare. Le creature diverse dai tuoi alleati entro 3 metri da te devono superare un tiro salvezza su Carisma (CD 8 più il tuo modificatore di Carisma e il tuo Bonus di Competenza) oppure subire la condizione &amp;Reference[Frightened apply=false] fino alla fine del tuo turno successivo.</p>"
+          }
+        }
+      },
+      "effects": {
+        "ImizUNJTv9cWt2bV": {
+          "name": "Ali Celesti"
+        },
+        "Knzg8v7eDNDBW4ud": {
+          "name": "Splendore Ardente"
+        },
+        "33dHubd4zYAkSAbE": {
+          "name": "Manto Necrotico"
+        }
+      }
+    },
+    "phbsptChthonicLe": {
+      "name": "Ctonio",
+      "description": "<table><caption><p>Tratti del Retaggio Ctonio</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Possiedi &amp;Reference[Resistance] ai danni necrotici. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco Gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita Falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di Affaticamento}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "O6M9VGAwHx9Kkfhj": {
+          "hint": "<p>Possiedi Resistenza ai danni necrotici.</p>"
+        },
+        "pIi692Cevlw7qZRe": {
+          "name": "Tratti Ctoni"
+        },
+        "DU7Y6D1IJSSgObJK": {
+          "name": "Tratti Ctoni"
+        },
+        "R0k1RmQximNOQw1R": {
+          "name": "Tratti Ctoni"
+        }
+      }
+    },
+    "phbsptCloudsJaun": {
+      "name": "Salto delle Nuvole (Gigante delle Nuvole)",
+      "description": "<p>Come Azione Bonus, ti teletrasporti magicamente fino a 9 metri in uno spazio libero che puoi vedere.</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "t4npBWLqABsnPZwL": {
+          "name": "Salto delle Nuvole"
+        }
+      }
+    },
+    "phbsptDraconiAnc": {
+      "name": "Discendenza Draconica",
+      "description": "<p>Il tuo lignaggio deriva da un progenitore draconico. Scegli il tipo di drago dalla tabella degli Antenati Draconici. La tua scelta influenza i tratti Soffio e Resistenza ai Danni, oltre al tuo aspetto.</p><table><caption><p>Antenati Draconici</p></caption><thead><tr><th><p>Drago</p></th><th><p>Tipo di Danno</p></th><th><p>Drago</p></th><th><p>Tipo di Danno</p></th></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncBlac]{Nero}</p></td><td><p>Acido</p></td><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncGold]{Oro}</p></td><td><p>Fuoco</p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncBlue]{Blu}</p></td><td><p>Fulmine</p></td><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncGree]{Verde}</p></td><td><p>Veleno</p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncBras]{Ottone}</p></td><td><p>Fuoco</p></td><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncRed0]{Rosso}</p></td><td><p>Fuoco</p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncBron]{Bronzo}</p></td><td><p>Fulmine</p></td><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncSilv]{Argento}</p></td><td><p>Freddo</p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncCopp]{Rame}</p></td><td><p>Acido</p></td><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrgAncWhit]{Bianco}</p></td><td><p>Freddo</p></td></tr></tbody></table>",
+      "advancement": {
+        "XFXxfGcc0Z3nB070": {
+          "name": "Scegli la Discendenza",
+          "hint": "<p>Il tuo lignaggio deriva da un progenitore draconico. Scegli il tipo di drago dalla tabella degli Antenati Draconici. La tua scelta influenza i tratti Soffio e Resistenza ai Danni, oltre al tuo aspetto.</p>"
+        }
+      }
+    },
+    "phbsptDraconicFl": {
+      "name": "Volo Draconico",
+      "description": "<p>Quando raggiungi il 5º livello del personaggio, puoi incanalare la magia draconica per ottenere un volo temporaneo. Come Azione Bonus, fai spuntare ali spettrali sulla schiena che durano per 10 minuti o finché non le ritrai (nessuna azione richiesta) o finché non hai la condizione Incapacitato. Durante quel periodo, hai una Velocità di volo pari alla tua Velocità. Le tue ali sembrano fatte della stessa energia del tuo Soffio. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>",
+      "activities": {
+        "FrsJbUcch66Cr7OZ": {
+          "name": "Volo Draconico"
+        }
+      },
+      "effects": {
+        "waI4oHqhpbKUem0M": {
+          "name": "Volo Draconico"
+        }
+      }
+    },
+    "phbsptDrgAncBlac": {
+      "name": "Antenato Drago Nero",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBlue": {
+      "name": "Antenato Drago Blu",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBras": {
+      "name": "Antenato Drago d'Ottone",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncBron": {
+      "name": "Antenato Drago di Bronzo",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncCopp": {
+      "name": "Antenato Drago di Rame",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncGold": {
+      "name": "Antenato Drago d'Oro",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncGree": {
+      "name": "Antenato Drago Verde",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncRed0": {
+      "name": "Antenato Drago Rosso",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncSilv": {
+      "name": "Antenato Drago d'Argento",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrgAncWhit": {
+      "name": "Antenato Drago Bianco",
+      "requirements": "Dragonide"
+    },
+    "phbsptDrowElfLin": {
+      "name": "Drow",
+      "description": "<table><caption><p>Privilegi del Lignaggio Drow</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Il raggio della tua &amp;Reference[Darkvision] aumenta a 36 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]{Luci Danzanti}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]{Luminescenza}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "LWGXpgeZc3PwUgTg": {
+          "name": "Tratti del Drow"
+        },
+        "hIn6cR8fRweVWhTp": {
+          "name": "Tratti del Drow"
+        },
+        "18x2qczDE0MerZfa": {
+          "name": "Tratti del Drow"
+        }
+      },
+      "effects": {
+        "QVBCW93YJcBqKBVW": {
+          "name": "Lignaggio Drow",
+          "description": "<p>Il raggio della tua &amp;Reference[Darkvision] aumenta a 36 metri.</p>"
+        }
+      }
+    },
+    "phbsptDwarvenRes": {
+      "name": "Resilienza Nanica",
+      "description": "<p>Possiedi &amp;Reference[Resistance] ai danni da veleno. Inoltre, hai Vantaggio ai tiri salvezza che effettui per evitare o terminare la condizione &amp;Reference[Poisoned apply=false].</p><section id=\"secret-EDaMIgklKLK2il2D\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>Ti viene assegnata automaticamente la Resistenza ai danni da veleno, ma non il Vantaggio ai tiri salvezza per evitare o terminare la condizione Avvelenato.</p></section>",
+      "requirements": "Nano",
+      "advancement": {
+        "S3kro3b0bq0Ks6Y8": {
+          "hint": "<p>Possiedi Resistenza ai danni da veleno.</p>"
+        }
+      }
+    },
+    "phbsptDwarvenTou": {
+      "name": "Robustezza Nanica",
+      "description": "<p>Il tuo massimo di Punti Ferita aumenta di 1 e aumenta di nuovo di 1 ogni volta che sali di livello.</p>",
+      "requirements": "Nano",
+      "effects": {
+        "Na7W3p67eT9YqW87": {
+          "name": "Robustezza Nanica"
+        }
+      }
+    },
+    "phbsptElvenLinea": {
+      "name": "Lignaggio Elfico",
+      "description": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali. Scegli un lignaggio dalla tabella Lignaggio Elfico. Ottieni il beneficio di 1º livello di quel lignaggio.</p><p>Quando raggiungi il 3º e il 5º livello del personaggio, impari un incantesimo di livello superiore, come mostrato nella tabella. Hai sempre quell'incantesimo preparato. Puoi lanciarlo una volta senza spendere uno slot incantesimo e recuperi la capacità di lanciarlo in questo modo quando completi un Riposo Lungo. Puoi anche lanciare l'incantesimo usando qualsiasi slot incantesimo di livello appropriato a tua disposizione. Intelligenza, Saggezza o Carisma è la tua caratteristica da incantatore per gli incantesimi che lanci con questo tratto (scegli la caratteristica quando selezioni il lignaggio).</p><table><caption><p>Lignaggio Elfico</p></caption><thead><tr><td><p>Lignaggio</p></td><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptDrowElfLin]{Drow}</p></td><td><p>Il raggio della tua Scurovisione aumenta a 36 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDancingLig]{Luci Danzanti}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFaerieFire]{Luminescenza}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptHighElfLin]{Elfo Alto}</p></td><td><p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Ogni volta che completi un Riposo Lungo, puoi sostituire quel trucchetto con un trucchetto diverso dalla lista degli incantesimi del Mago.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Individuazione del Magico}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo Velato}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptWoodElfLin]{Elfo dei Boschi}</p></td><td><p>La tua Velocità aumenta a 10,5 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Artificio Druidico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]{Passo Veloce}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]{Passare senza Tracce}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "UXq1v36a9kxrZFZC": {
+          "name": "Scegli il Lignaggio",
+          "hint": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali. Scegli un lignaggio dalla tabella Lignaggio Elfico.</p>"
+        }
+      }
+    },
+    "phbsptFeyAncestr": {
+      "name": "Retaggio Fatato",
+      "description": "<p>Hai Vantaggio ai tiri salvezza che effettui per evitare o terminare la condizione &amp;Reference[Charmed apply=false].</p>",
+      "requirements": "Elfo"
+    },
+    "phbsptFiendishLe": {
+      "name": "Retaggio Immondo",
+      "description": "<p>Sei il destinatario di un retaggio che ti conferisce capacità soprannaturali. Scegli un retaggio dalla tabella Retaggio Immondo. Ottieni il beneficio di 1º livello del retaggio scelto.</p><p>Quando raggiungi il 3º e il 5º livello del personaggio, impari un incantesimo di livello superiore, come mostrato nella tabella. Hai sempre quell'incantesimo preparato. Puoi lanciarlo una volta senza spendere uno slot incantesimo e recuperi la capacità di lanciarlo in questo modo quando completi un Riposo Lungo. Puoi anche lanciare l'incantesimo usando qualsiasi slot incantesimo di livello appropriato a tua disposizione. Intelligenza, Saggezza o Carisma è la tua caratteristica da incantatore per gli incantesimi che lanci con questo tratto (scegli la caratteristica quando selezioni il retaggio).</p><table><caption><p>Retaggio Immondo</p></caption><thead><tr><td><p>Lignaggio</p></td><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptAbyssalLeg]{Abissale}</p></td><td><p>Possiedi &amp;Reference[Resistance] ai danni da veleno. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPoisonSpra]{Spruzzo Velenoso}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofSickn]{Raggio di Infermità}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHoldPerson]{Blocca Persone}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptChthonicLe]{Ctonio}</p></td><td><p>Possiedi &amp;Reference[Resistance] ai danni necrotici. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplChillTouch]{Tocco Gelido}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFalseLife0]{Vita Falsata}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplRayofEnfee]{Raggio di Affaticamento}</em></p></td></tr><tr><td><p>@UUID[Compendium.dnd-players-handbook.origins.Item.phbsptInfernalLe]{Infernale}</p></td><td><p>Possiedi &amp;Reference[Resistance] ai danni da fuoco. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di Fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire Infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "rQL2Qm4vq3c3DBDk": {
+          "name": "Scegli il Retaggio",
+          "hint": "<p>Sei il destinatario di un retaggio che ti conferisce capacità soprannaturali. Scegli un retaggio dalla tabella Retaggio Immondo.</p>"
+        }
+      }
+    },
+    "phbsptFiresBurn0": {
+      "name": "Fuoco Bruciante (Gigante del Fuoco)",
+      "description": "<p>Quando colpisci un bersaglio con un tiro per colpire e gli infliggi danni, puoi anche infliggergli 1d10 danni da fuoco.</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "002cv19dj8WGzSl2": {
+          "name": "Bruciatura"
+        }
+      }
+    },
+    "phbsptForestGnom": {
+      "name": "Gnomo delle Foreste",
+      "description": "<p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMinorIllus]{Illusione Minore}</em>. Inoltre, hai sempre preparato l'incantesimo <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplSpeakwithA]{Parlare con gli Animali}</em>. Puoi lanciarlo senza uno slot incantesimo un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo. Puoi anche usare qualsiasi slot incantesimo a tua disposizione per lanciare l'incantesimo.</p>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "5ENIyYfAxcpuh426": {
+          "name": "Trucchetto"
+        },
+        "KIOe7GcuEGboouMQ": {
+          "name": "Incantesimo"
+        }
+      }
+    },
+    "phbsptFrostsChil": {
+      "name": "Brivido del Gelo (Gigante del Gelo)",
+      "description": "<p>Quando colpisci un bersaglio con un tiro per colpire e gli infliggi danni, puoi anche infliggergli 1d6 danni da freddo e ridurne la Velocità di 3 metri fino all'inizio del tuo turno successivo.</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "6goWQaWLexUqgig8": {
+          "name": "Brivido"
+        }
+      },
+      "effects": {
+        "YHKgdj2KIbQRBZWW": {
+          "name": "Raggelato"
+        }
+      }
+    },
+    "phbsptGiantAnces": {
+      "name": "Discendenza Gigantica",
+      "description": "<p>Discendi dai Giganti. Scegli uno dei seguenti benefici — un dono soprannaturale della tua discendenza; puoi usare il beneficio scelto un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo:</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptCloudsJaun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Salto delle Nuvole (Gigante delle Nuvole)}</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptFiresBurn0 caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Fuoco Bruciante (Gigante del Fuoco)}</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptFrostsChil caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Brivido del Gelo (Gigante del Gelo)}</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptHillsTumbl caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Crollo della Collina (Gigante delle Colline)}</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptStonesEndu caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Resistenza della Pietra (Gigante delle Pietre)}</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptStormsThun caption=false cite=false classes=\"subfeature\" nameStyle=inline]{Tuono della Tempesta (Gigante delle Tempeste)}</p>",
+      "requirements": "Goliath",
+      "advancement": {
+        "LrdYfRLrRlgsZrNn": {
+          "name": "Discendenza Gigantica",
+          "hint": "<p>Discendi dai Giganti. Scegli uno dei seguenti benefici — un dono soprannaturale della tua discendenza.</p>"
+        }
+      }
+    },
+    "phbsptGnomishCun": {
+      "name": "Astuzia Gnomesca",
+      "description": "<p>Hai Vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>",
+      "requirements": "Gnomo",
+      "effects": {
+        "KNWLGPsZSHtINp6L": {
+          "name": "Astuzia Gnomesca",
+          "description": "<p>Hai Vantaggio ai tiri salvezza su Intelligenza, Saggezza e Carisma.</p>"
+        }
+      }
+    },
+    "phbsptGnomishLin": {
+      "name": "Lignaggio Gnomesco",
+      "description": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali. Qualunque opzione scegli, Intelligenza, Saggezza o Carisma è la tua caratteristica da incantatore per gli incantesimi che lanci con questo tratto (scegli la caratteristica quando selezioni il lignaggio).</p><div class=\"hide-secrets\"><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptForestGnom caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p><p>@Embed[Compendium.dnd-players-handbook.origins.Item.phbsptRockGnomeL caption=false cite=false classes=\"subfeature\" nameStyle=inline]</p></div>",
+      "requirements": "Gnomo",
+      "advancement": {
+        "wC1sjM4Uf7Bc9Gg3": {
+          "name": "Scegli il Lignaggio",
+          "hint": "<p>Fai parte di un lignaggio che ti conferisce capacità soprannaturali.</p>"
+        }
+      }
+    },
+    "phbsptHalflingNi": {
+      "name": "Agilità Halfling",
+      "description": "<p>Puoi muoverti attraverso lo spazio di qualsiasi creatura che sia di una taglia più grande di te, ma non puoi fermarti nello stesso spazio.</p>",
+      "requirements": "Halfling",
+      "effects": {
+        "GQdaDsAEio14WFfG": {
+          "name": "Agilità Halfling"
+        }
+      }
+    },
+    "phbsptHealingHan": {
+      "name": "Mani Guaritrici",
+      "description": "<p>Con un'azione di &amp;Reference[Magic], tocchi una creatura e tiri un numero di d4 pari al tuo Bonus di Competenza. La creatura recupera un numero di Punti Ferita pari al totale ottenuto. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>",
+      "requirements": "Aasimar"
+    },
+    "phbsptHighElfLin": {
+      "name": "Elfo Alto",
+      "description": "<table><caption><p>Privilegi del Lignaggio Elfo Alto</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Ogni volta che completi un Riposo Lungo, puoi sostituire quel trucchetto con un trucchetto diverso dalla lista degli incantesimi del Mago.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectMagi]{Individuazione del Magico}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo Velato}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "hraql8YRB41ssDA6": {
+          "name": "Tratti dell'Elfo Alto"
+        },
+        "iztB4GPENKXiA72M": {
+          "name": "Tratti dell'Elfo Alto"
+        },
+        "1LZlC6uInez1oV7n": {
+          "name": "Tratti dell'Elfo Alto"
+        }
+      }
+    },
+    "phbsptHillsTumbl": {
+      "name": "Crollo della Collina (Gigante delle Colline)",
+      "description": "<p>Quando colpisci una creatura di taglia Grande o inferiore con un tiro per colpire e le infliggi danni, puoi infliggere a quel bersaglio la condizione &amp;Reference[Prone].</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "I2wKOUDxhIb5hHb7": {
+          "name": "Crollo della Collina"
+        }
+      }
+    },
+    "phbsptInfernalLe": {
+      "name": "Infernale",
+      "description": "<table><caption><p>Tratti del Retaggio Infernale</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>Possiedi &amp;Reference[Resistance] ai danni da fuoco. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplFireBolt00]{Dardo di Fuoco}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplHellishReb]{Intimorire Infernale}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDarkness00]{Oscurità}</em></p></td></tr></tbody></table>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "9V9xGP0Fsqh3NDsB": {
+          "hint": "<p>Possiedi Resistenza ai danni da fuoco.</p>"
+        },
+        "gMovXMwHeD9cCL99": {
+          "name": "Tratti Infernali"
+        },
+        "ol3SWLw2FTNEiXrb": {
+          "name": "Tratti Infernali"
+        },
+        "cj8h25IH0Zvdy3Bm": {
+          "name": "Tratti Infernali"
+        }
+      }
+    },
+    "phbsptKeenSenses": {
+      "name": "Sensi Acuti",
+      "description": "<p>Possiedi competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>",
+      "requirements": "Elfo",
+      "advancement": {
+        "nccRK77cXNtEHCHX": {
+          "hint": "<p>Possiedi competenza nell'abilità Intuizione, Percezione o Sopravvivenza.</p>"
+        }
+      }
+    },
+    "phbsptLargeForm0": {
+      "name": "Forma Grande",
+      "description": "<p>A partire dal 5º livello del personaggio, puoi cambiare la tua taglia in Grande come Azione Bonus se ti trovi in uno spazio abbastanza ampio. Questa trasformazione dura 10 minuti o finché non la termini (nessuna azione richiesta). Per tutta la durata, hai Vantaggio alle prove di Forza e la tua &amp;Reference[Speed] aumenta di 3 metri. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "5jJ0wfYo2b4k26Em": {
+          "name": "Ingrandire"
+        }
+      },
+      "effects": {
+        "QI7POclNlvX9a8VD": {
+          "name": "Forma Grande",
+          "description": "<p>Per tutta la durata, hai Vantaggio alle prove di Forza e la tua Velocità aumenta di 3 metri. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>"
+        }
+      }
+    },
+    "phbsptLightBeare": {
+      "name": "Portatore di Luce",
+      "description": "<p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLight00000]{Luce}</em>. Carisma è la tua caratteristica da incantatore per questo trucchetto.</p>",
+      "requirements": "Aasimar",
+      "advancement": {
+        "WVHYH9ArLefVlHJL": {
+          "hint": "<p>Conosci il trucchetto Luce. Carisma è la tua caratteristica da incantatore per questo trucchetto.</p>"
+        }
+      }
+    },
+    "phbsptLuck000000": {
+      "name": "Fortuna",
+      "description": "<p>Quando ottieni 1 sul d20 di un &amp;Reference[D20 Test]{Test del d20}, puoi ritirare il dado e devi usare il nuovo risultato.</p>",
+      "requirements": "Halfling",
+      "effects": {
+        "k1FDpZEBCHzRsFSA": {
+          "name": "Fortuna"
+        }
+      }
+    },
+    "phbsptNaturallyS": {
+      "name": "Furtività Innata",
+      "description": "<p>Puoi effettuare l'azione di &amp;Reference[Hide] anche quando sei oscurato solo da una creatura che sia più grande di te di almeno una taglia.</p>",
+      "requirements": "Halfling"
+    },
+    "phbsptOtherworld": {
+      "name": "Presenza Ultraterrena",
+      "description": "<p>Conosci il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplThaumaturg]{Taumaturgia}</em>. Quando lo lanci con questo tratto, l'incantesimo usa la stessa caratteristica da incantatore che usi per il tuo tratto Retaggio Immondo.</p>",
+      "requirements": "Tiefling",
+      "advancement": {
+        "YENpPevreTnGrRVK": {
+          "name": "Trucchetto"
+        }
+      }
+    },
+    "phbsptPowerfulBu": {
+      "name": "Corporatura Possente",
+      "description": "<p>Hai Vantaggio a qualsiasi prova di caratteristica che effettui per terminare la condizione &amp;Reference[Grappled apply=false]. Inoltre, conti come di una taglia superiore quando determini la tua capacità di trasporto.</p>",
+      "requirements": "Goliath",
+      "effects": {
+        "ge1u3EIFvsoj3jZu": {
+          "name": "Corporatura Possente"
+        }
+      }
+    },
+    "phbsptRelentless": {
+      "name": "Resistenza Implacabile",
+      "description": "<p>Quando vieni ridotto a 0 Punti Ferita ma non ucciso sul colpo, puoi invece scendere a 1 Punto Ferita. Una volta usato questo tratto, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p>",
+      "requirements": "Orco",
+      "activities": {
+        "DULUqgjDy0u99UKM": {
+          "name": "Resistere Implacabilmente"
+        }
+      }
+    },
+    "phbsptResistance": {
+      "name": "Resistenza Celestiale",
+      "description": "<p>Possiedi &amp;Reference[Resistance] ai danni necrotici e ai danni radiosi.</p>",
+      "requirements": "Aasimar",
+      "advancement": {
+        "9M3fOL4n0rogK6nR": {
+          "name": "Resistenza Celestiale"
+        }
+      }
+    },
+    "phbsptResourcefu": {
+      "name": "Intraprendente",
+      "description": "<p>Ottieni @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule.JournalEntryPage.AQ1oTG7jHy5kZuN9]{Ispirazione Eroica} ogni volta che completi un Riposo Lungo.</p><section id=\"secret-76Fxj5ArEsAJk2ZO\" class=\"secret\"><p><strong>Nota per Foundry</strong></p><p>L'utilizzo dell'attività di questo tratto non conferisce automaticamente Ispirazione Eroica.</p></section>",
+      "requirements": "Umano"
+    },
+    "phbsptRockGnomeL": {
+      "name": "Gnomo delle Rocce",
+      "description": "<p>Conosci i trucchetti <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMending000]{Riparare}</em> e <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPrestidigi]{Prestidigitazione}</em>. Inoltre, puoi impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crei il congegno, ne determini la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che tu o un'altra creatura usa un'Azione Bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, ne scegli una per il congegno quando lo crei. Per esempio, se scegli l'effetto di accensione-spegnimento dell'incantesimo, determini se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Puoi avere tre congegni di questo tipo esistenti contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando lo smantelli con un contatto come azione di &amp;Reference[Utilize].</p>",
+      "requirements": "Gnomo",
+      "activities": {
+        "lw35fEVbZZCAR086": {
+          "description": {
+            "value": "<p>Puoi impiegare 10 minuti lanciando <em>Prestidigitazione</em> per creare un congegno a orologeria di taglia Minuscola (CA 5, 1 PF), come un giocattolo, un accendifuoco o un carillon. Quando crei il congegno, ne determini la funzione scegliendo un effetto di <em>Prestidigitazione</em>; il congegno produce quell'effetto ogni volta che tu o un'altra creatura usa un'Azione Bonus per attivarlo con un contatto. Se l'effetto scelto presenta ulteriori opzioni, ne scegli una per il congegno quando lo crei. Per esempio, se scegli l'effetto di accensione-spegnimento dell'incantesimo, determini se il congegno accende o spegne il fuoco; il congegno non fa entrambe le cose. Puoi avere tre congegni di questo tipo esistenti contemporaneamente, e ciascuno si disfa 8 ore dopo la sua creazione o quando lo smantelli con un contatto come azione di &amp;Reference[Utilize].</p>"
+          }
+        }
+      },
+      "advancement": {
+        "RNvJhB97kaJrZTfU": {
+          "name": "Trucchetti"
+        }
+      }
+    },
+    "phbsptSkillful00": {
+      "name": "Pluriabilità",
+      "description": "<p>Ottieni competenza in un'abilità a tua scelta.</p>",
+      "requirements": "Umano",
+      "advancement": {
+        "xIdIaWtTj1cBERln": {
+          "name": "Pluriabilità",
+          "hint": "<p>Ottieni competenza in un'abilità a tua scelta.</p>"
+        }
+      }
+    },
+    "phbsptStonecunni": {
+      "name": "Esperto Minatore",
+      "description": "<p>Come Azione Bonus, ottieni &amp;Reference[Tremorsense] con un raggio di 18 metri per 10 minuti. Devi trovarti su una superficie di pietra o toccare una superficie di pietra per usare questa Percezione Tellurica. La pietra può essere naturale o lavorata. Puoi usare questa Azione Bonus un numero di volte pari al tuo Bonus di Competenza e recuperi tutti gli usi spesi quando completi un Riposo Lungo.</p>",
+      "requirements": "Nano",
+      "activities": {
+        "NTjnXm1AYqdOUJOB": {
+          "name": "Esperto Minatore"
+        }
+      },
+      "effects": {
+        "SAbuNo2AO3XXtkdv": {
+          "name": "Esperto Minatore"
+        }
+      }
+    },
+    "phbsptStonesEndu": {
+      "name": "Resistenza della Pietra (Gigante delle Pietre)",
+      "description": "<p>Quando subisci danni, puoi usare una Reazione per tirare 1d12. Somma il tuo modificatore di Costituzione al numero ottenuto e riduci i danni di quel totale.</p>",
+      "requirements": "Goliath"
+    },
+    "phbsptStormsThun": {
+      "name": "Tuono della Tempesta (Gigante delle Tempeste)",
+      "description": "<p>Quando subisci danni da una creatura entro 18 metri da te, puoi usare una Reazione per infliggere 1d8 danni da tuono a quella creatura.</p>",
+      "requirements": "Goliath",
+      "activities": {
+        "3eWfDnXfYJVJqT1z": {
+          "name": "Tuono della Tempesta"
+        }
+      }
+    },
+    "phbsptTrance0000": {
+      "name": "Trance",
+      "description": "<p>Non hai bisogno di dormire e la magia non può farti addormentare. Puoi completare un Riposo Lungo in 4 ore se trascorri quelle ore in una meditazione simile alla trance, durante la quale rimani cosciente.</p>",
+      "requirements": "Elfo"
+    },
+    "phbsptVersatile0": {
+      "name": "Versatile",
+      "description": "<p>Ottieni un @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbFeats00000000.JournalEntryPage.otAeQs0TLHYIBNuj]{Talento di Origine} a tua scelta. È consigliato @UUID[Compendium.dnd-players-handbook.feats.Item.phbftSkilled0000]{Abile}.</p>",
+      "requirements": "Umano",
+      "advancement": {
+        "KB8IQLwyuL6SOFnv": {
+          "name": "Versatile",
+          "hint": "<p>Ottieni un Talento di Origine a tua scelta. È consigliato Abile.</p>"
+        }
+      }
+    },
+    "phbsptWoodElfLin": {
+      "name": "Elfo dei Boschi",
+      "description": "<table><caption><p>Privilegi del Lignaggio Elfo dei Boschi</p></caption><thead><tr><td><p>Livello 1</p></td><td><p>Livello 3</p></td><td><p>Livello 5</p></td></tr></thead><tbody><tr><td><p>La tua Velocità aumenta a 10,5 metri. Conosci inoltre il trucchetto <em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDruidcraft]{Artificio Druidico}</em>.</p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplLongstride]{Passo Veloce}</em></p></td><td><p><em>@UUID[Compendium.dnd-players-handbook.spells.Item.phbsplPasswithou]{Passare senza Tracce}</em></p></td></tr></tbody></table>",
+      "requirements": "Elfo",
+      "advancement": {
+        "YFS9oEa9Iw1molNm": {
+          "name": "Tratti dell'Elfo dei Boschi"
+        },
+        "FRJszO7cYchbaGzt": {
+          "name": "Tratti dell'Elfo dei Boschi",
+          "hint": "Puoi scegliere Intelligenza, Saggezza o Carisma come tua caratteristica da incantatore."
+        },
+        "zFsEPXauTgmYxqiJ": {
+          "name": "Tratti dell'Elfo dei Boschi",
+          "hint": "Puoi scegliere Intelligenza, Saggezza o Carisma come tua caratteristica da incantatore."
+        }
+      },
+      "effects": {
+        "mvlJfduBL4fdWtAj": {
+          "name": "Lignaggio Elfo dei Boschi",
+          "description": "<p>La tua Velocità aumenta a 10,5 metri.</p>"
+        }
+      }
+    }
+  }
+}

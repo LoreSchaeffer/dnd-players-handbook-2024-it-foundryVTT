@@ -1,0 +1,7354 @@
+{
+  "generatedAt": "2026-12-18T00:22:13.569Z",
+  "sourceModuleVersion": "3.0.0",
+  "packs": {
+    "content": {
+      "counts": {
+        "done": 28,
+        "reused_exact": 0,
+        "reused_needs_review": 12,
+        "untranslated": 7
+      },
+      "entries": {
+        "phbActions000000": {
+          "name": "Actions",
+          "status": "done"
+        },
+        "phbAppArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbAppendixATheM": {
+          "name": "Appendix A: The Multiverse",
+          "status": "done"
+        },
+        "phbAppendixBCrea": {
+          "name": "Appendix B: Creature Stat Blocks",
+          "status": "done"
+        },
+        "phbAppendixCRule": {
+          "name": "Appendix C: Rules Glossary",
+          "status": "done"
+        },
+        "phbAppendixDRule": {
+          "name": "Appendix D: Rule References",
+          "status": "done"
+        },
+        "phbBackgroundDes": {
+          "name": "Background Descriptions",
+          "status": "done"
+        },
+        "phbBarbarian0000": {
+          "name": "Barbarian",
+          "status": "done"
+        },
+        "phbBard000000000": {
+          "name": "Bard",
+          "status": "done"
+        },
+        "phbCh1ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh2ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh3ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh4ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh5ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh6ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbCh7ArtHandout": {
+          "name": "Art Handouts",
+          "status": "done"
+        },
+        "phbChangelog0000": {
+          "name": "Player's Handbook Changelog",
+          "status": "done"
+        },
+        "phbCharacterClas": {
+          "name": "Character Classes",
+          "status": "done"
+        },
+        "phbCharacterOrig": {
+          "name": "Character Origins",
+          "status": "done"
+        },
+        "phbCleric0000000": {
+          "name": "Cleric",
+          "status": "done"
+        },
+        "phbCombat0000000": {
+          "name": "Combat",
+          "status": "done"
+        },
+        "phbConditions000": {
+          "name": "Conditions",
+          "status": "done"
+        },
+        "phbCraftingEquip": {
+          "name": "Crafting Equipment",
+          "status": "done"
+        },
+        "phbCreatingAChar": {
+          "name": "Creating a Character",
+          "status": "done"
+        },
+        "phbCredits000000": {
+          "name": "Credits",
+          "status": "done"
+        },
+        "phbD20Tests00000": {
+          "name": "D20 Tests",
+          "status": "done"
+        },
+        "phbDamageAndHeal": {
+          "name": "Damage and Healing",
+          "status": "done"
+        },
+        "phbDruid00000000": {
+          "name": "Druid",
+          "status": "done"
+        },
+        "phbEquipment0000": {
+          "name": "Equipment",
+          "status": "done"
+        },
+        "phbExploration00": {
+          "name": "Exploration",
+          "status": "done"
+        },
+        "phbFeats00000000": {
+          "name": "Feats",
+          "status": "done"
+        },
+        "phbFighter000000": {
+          "name": "Fighter",
+          "status": "done"
+        },
+        "phbMagicItems000": {
+          "name": "Magic Items",
+          "status": "done"
+        },
+        "phbMonk000000000": {
+          "name": "Monk",
+          "status": "done"
+        },
+        "phbMountsAndVehi": {
+          "name": "Mounts and Vehicles",
+          "status": "done"
+        },
+        "phbPaladin000000": {
+          "name": "Paladin",
+          "status": "done"
+        },
+        "phbPlayingTheGam": {
+          "name": "Playing the Game",
+          "status": "done"
+        },
+        "phbRanger0000000": {
+          "name": "Ranger",
+          "status": "done"
+        },
+        "phbRogue00000000": {
+          "name": "Rogue",
+          "status": "done"
+        },
+        "phbServices00000": {
+          "name": "Services",
+          "status": "done"
+        },
+        "phbSocialInterac": {
+          "name": "Social Interaction",
+          "status": "done"
+        },
+        "phbSorcerer00000": {
+          "name": "Sorcerer",
+          "status": "done"
+        },
+        "phbSpeciesDescri": {
+          "name": "Species Descriptions",
+          "status": "done"
+        },
+        "phbSpells0000000": {
+          "name": "Spells",
+          "status": "done"
+        },
+        "phbWarlock000000": {
+          "name": "Warlock",
+          "status": "done"
+        },
+        "phbWelcomeToAdve": {
+          "name": "Welcome to Adventure",
+          "status": "done"
+        },
+        "phbWizard0000000": {
+          "name": "Wizard",
+          "status": "done"
+        }
+      }
+    },
+    "classes": {
+      "counts": {
+        "done": 262,
+        "reused_exact": 27,
+        "reused_needs_review": 130,
+        "untranslated": 115
+      },
+      "entries": {
+        "n2qsI3p9HBVQIjeK": {
+          "name": "Hex (Powerful)",
+          "status": "done"
+        },
+        "phbClcPotentSpel": {
+          "name": "Blessed Strikes: Potent Spellcasting",
+          "status": "done"
+        },
+        "phbDivineOrderPr": {
+          "name": "Divine Order: Protector",
+          "status": "done"
+        },
+        "phbDivineOrderTh": {
+          "name": "Divine Order: Thaumaturge",
+          "status": "done"
+        },
+        "phbDivineStrike0": {
+          "name": "Blessed Strikes: Divine Strike",
+          "status": "done"
+        },
+        "phbFuryPotentSpe": {
+          "name": "Elemental Fury: Potent Spellcasting",
+          "status": "done"
+        },
+        "phbFuryPrimalStr": {
+          "name": "Elemental Fury: Primal Strike",
+          "status": "done"
+        },
+        "phbPrimalOrderMa": {
+          "name": "Primal Order: Magician",
+          "status": "done"
+        },
+        "phbPrimalOrderWa": {
+          "name": "Primal Order: Warden",
+          "status": "done"
+        },
+        "phbbrbAnimalSpea": {
+          "name": "Animal Speaker",
+          "status": "done"
+        },
+        "phbbrbAspectOfTh": {
+          "name": "Aspect of the Wilds",
+          "status": "done"
+        },
+        "phbbrbBarbarian0": {
+          "name": "Barbarian",
+          "status": "done"
+        },
+        "phbbrbBatteringR": {
+          "name": "Battering Roots",
+          "status": "done"
+        },
+        "phbbrbBerserker0": {
+          "name": "Path of the Berserker",
+          "status": "done"
+        },
+        "phbbrbBranchesOf": {
+          "name": "Branches of the Tree",
+          "status": "done"
+        },
+        "phbbrbBrutalStri": {
+          "name": "Brutal Strike",
+          "status": "done"
+        },
+        "phbbrbDangerSens": {
+          "name": "Danger Sense",
+          "status": "done"
+        },
+        "phbbrbDivineFury": {
+          "name": "Divine Fury",
+          "status": "done"
+        },
+        "phbbrbEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbbrbExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done"
+        },
+        "phbbrbFanaticalF": {
+          "name": "Fanatical Focus",
+          "status": "done"
+        },
+        "phbbrbFastMoveme": {
+          "name": "Fast Movement",
+          "status": "done"
+        },
+        "phbbrbFeralInsti": {
+          "name": "Feral Instinct",
+          "status": "done"
+        },
+        "phbbrbFrenzy0000": {
+          "name": "Frenzy",
+          "status": "done"
+        },
+        "phbbrbImp2Brutal": {
+          "name": "Improved Brutal Strike (2)",
+          "status": "done"
+        },
+        "phbbrbImpBrutalS": {
+          "name": "Improved Brutal Strike",
+          "status": "done"
+        },
+        "phbbrbIndomitabl": {
+          "name": "Indomitable Might",
+          "status": "done"
+        },
+        "phbbrbInstinctiv": {
+          "name": "Instinctive Pounce",
+          "status": "done"
+        },
+        "phbbrbIntimidati": {
+          "name": "Intimidating Presence",
+          "status": "done"
+        },
+        "phbbrbMindlessRa": {
+          "name": "Mindless Rage",
+          "status": "done"
+        },
+        "phbbrbNatureSpea": {
+          "name": "Nature Speaker",
+          "status": "done"
+        },
+        "phbbrbPersistent": {
+          "name": "Persistent Rage",
+          "status": "done"
+        },
+        "phbbrbPowerOfThe": {
+          "name": "Power of the Wilds",
+          "status": "done"
+        },
+        "phbbrbPrimalCham": {
+          "name": "Primal Champion",
+          "status": "done"
+        },
+        "phbbrbPrimalKnow": {
+          "name": "Primal Knowledge",
+          "status": "done"
+        },
+        "phbbrbRage000000": {
+          "name": "Rage",
+          "status": "done"
+        },
+        "phbbrbRageOfTheG": {
+          "name": "Rage of the Gods",
+          "status": "done"
+        },
+        "phbbrbRageOfTheW": {
+          "name": "Rage of the Wilds",
+          "status": "done"
+        },
+        "phbbrbRecklessAt": {
+          "name": "Reckless Attack",
+          "status": "done"
+        },
+        "phbbrbRelentless": {
+          "name": "Relentless Rage",
+          "status": "done"
+        },
+        "phbbrbRetaliatio": {
+          "name": "Retaliation",
+          "status": "done"
+        },
+        "phbbrbTravelAlon": {
+          "name": "Travel Along the Tree",
+          "status": "done"
+        },
+        "phbbrbUnarmedStr": {
+          "name": "Unarmed Strike",
+          "status": "done"
+        },
+        "phbbrbUnarmoredD": {
+          "name": "Unarmored Defense",
+          "status": "done"
+        },
+        "phbbrbVitalityOf": {
+          "name": "Vitality of the Tree",
+          "status": "done"
+        },
+        "phbbrbWarriorOfT": {
+          "name": "Warrior of the Gods",
+          "status": "done"
+        },
+        "phbbrbWeaponMast": {
+          "name": "Weapon Mastery",
+          "status": "done"
+        },
+        "phbbrbWildHeart0": {
+          "name": "Path of the Wild Heart",
+          "status": "done"
+        },
+        "phbbrbWorldTree0": {
+          "name": "Path of the World Tree",
+          "status": "done"
+        },
+        "phbbrbZealot0000": {
+          "name": "Path of the Zealot",
+          "status": "done"
+        },
+        "phbbrbZealousPre": {
+          "name": "Zealous Presence",
+          "status": "done"
+        },
+        "phbbrdBard000000": {
+          "name": "Bard",
+          "status": "done"
+        },
+        "phbbrdBardicInsp": {
+          "name": "Bardic Inspiration",
+          "status": "done"
+        },
+        "phbbrdBattleMagi": {
+          "name": "Battle Magic",
+          "status": "done"
+        },
+        "phbbrdBeguilingM": {
+          "name": "Beguiling Magic",
+          "status": "done"
+        },
+        "phbbrdBonusProfi": {
+          "name": "Bonus Proficiencies",
+          "status": "done"
+        },
+        "phbbrdCombatInsp": {
+          "name": "Combat Inspiration",
+          "status": "done"
+        },
+        "phbbrdCountercha": {
+          "name": "Countercharm",
+          "status": "done"
+        },
+        "phbbrdCuttingWor": {
+          "name": "Cutting Words",
+          "status": "done"
+        },
+        "phbbrdDance00000": {
+          "name": "College of Dance",
+          "status": "done"
+        },
+        "phbbrdDazzlingFo": {
+          "name": "Dazzling Footwork",
+          "status": "done"
+        },
+        "phbbrdEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbbrdExpertise0": {
+          "name": "Expertise",
+          "status": "done"
+        },
+        "phbbrdExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done"
+        },
+        "phbbrdFontOfInsp": {
+          "name": "Font of Inspiration",
+          "status": "done"
+        },
+        "phbbrdGlamour000": {
+          "name": "College of Glamour",
+          "status": "done"
+        },
+        "phbbrdInspiringM": {
+          "name": "Inspiring Movement",
+          "status": "done"
+        },
+        "phbbrdJackOfAllT": {
+          "name": "Jack of All Trades",
+          "status": "done"
+        },
+        "phbbrdLeadingEva": {
+          "name": "Leading Evasion",
+          "status": "done"
+        },
+        "phbbrdLore000000": {
+          "name": "College of Lore",
+          "status": "done"
+        },
+        "phbbrdMagicalDis": {
+          "name": "Magical Discoveries",
+          "status": "done"
+        },
+        "phbbrdMagicalSec": {
+          "name": "Magical Secrets",
+          "status": "done"
+        },
+        "phbbrdMantleOfIn": {
+          "name": "Mantle of Inspiration",
+          "status": "done"
+        },
+        "phbbrdMantleOfMa": {
+          "name": "Mantle of Majesty",
+          "status": "done"
+        },
+        "phbbrdMartialTra": {
+          "name": "Martial Training",
+          "status": "done"
+        },
+        "phbbrdPeerlessSk": {
+          "name": "Peerless Skill",
+          "status": "done"
+        },
+        "phbbrdSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done"
+        },
+        "phbbrdSuperiorIn": {
+          "name": "Superior Inspiration",
+          "status": "done"
+        },
+        "phbbrdTandemFoot": {
+          "name": "Tandem Footwork",
+          "status": "done"
+        },
+        "phbbrdUnarmedStr": {
+          "name": "Unarmed Strike",
+          "status": "done"
+        },
+        "phbbrdUnbreakabl": {
+          "name": "Unbreakable Majesty",
+          "status": "done"
+        },
+        "phbbrdValor00000": {
+          "name": "College of Valor",
+          "status": "done"
+        },
+        "phbbrdWordsOfCre": {
+          "name": "Words of Creation",
+          "status": "done"
+        },
+        "phbclcAvatarOfBa": {
+          "name": "Avatar of Battle",
+          "status": "done"
+        },
+        "phbclcBlessedHea": {
+          "name": "Blessed Healer",
+          "status": "done"
+        },
+        "phbclcBlessedStr": {
+          "name": "Blessed Strikes",
+          "status": "done"
+        },
+        "phbclcBlessingOf": {
+          "name": "Blessing of the Trickster",
+          "status": "done"
+        },
+        "phbclcChannelDiv": {
+          "name": "Channel Divinity",
+          "status": "done"
+        },
+        "phbclcCleric0000": {
+          "name": "Cleric",
+          "status": "done"
+        },
+        "phbclcCoronaOfLi": {
+          "name": "Corona of Light",
+          "status": "done"
+        },
+        "phbclcDiscipleOf": {
+          "name": "Disciple of Life",
+          "status": "done"
+        },
+        "phbclcDivineInte": {
+          "name": "Divine Intervention",
+          "status": "done"
+        },
+        "phbclcDivineOrde": {
+          "name": "Divine Order",
+          "status": "done"
+        },
+        "phbclcEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbclcGreaterDiv": {
+          "name": "Greater Divine Intervention",
+          "status": "done"
+        },
+        "phbclcGuidedStri": {
+          "name": "Guided Strike",
+          "status": "done"
+        },
+        "phbclcImprovedBl": {
+          "name": "Improved Blessed Strikes",
+          "status": "done"
+        },
+        "phbclcImprovedDu": {
+          "name": "Improved Duplicity",
+          "status": "done"
+        },
+        "phbclcImprovedWa": {
+          "name": "Improved Warding Flare",
+          "status": "done"
+        },
+        "phbclcInvokeDupl": {
+          "name": "Invoke Duplicity",
+          "status": "done"
+        },
+        "phbclcLifeDomain": {
+          "name": "Life Domain",
+          "status": "done"
+        },
+        "phbclcLifeSpells": {
+          "name": "Life Domain Spells",
+          "status": "done"
+        },
+        "phbclcLightDomai": {
+          "name": "Light Domain",
+          "status": "done"
+        },
+        "phbclcLightSpell": {
+          "name": "Light Domain Spells",
+          "status": "done"
+        },
+        "phbclcPreserveLi": {
+          "name": "Preserve Life",
+          "status": "done"
+        },
+        "phbclcRadianceOf": {
+          "name": "Radiance of the Dawn",
+          "status": "done"
+        },
+        "phbclcSearUndead": {
+          "name": "Sear Undead",
+          "status": "done"
+        },
+        "phbclcSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done"
+        },
+        "phbclcSupremeHea": {
+          "name": "Supreme Healing",
+          "status": "done"
+        },
+        "phbclcTrickeryDo": {
+          "name": "Trickery Domain",
+          "status": "done"
+        },
+        "phbclcTrickerySp": {
+          "name": "Trickery Domain Spells",
+          "status": "done"
+        },
+        "phbclcTricksters": {
+          "name": "Trickster's Transposition",
+          "status": "done"
+        },
+        "phbclcWarDomain0": {
+          "name": "War Domain",
+          "status": "done"
+        },
+        "phbclcWarGodsBle": {
+          "name": "War God's Blessing",
+          "status": "done"
+        },
+        "phbclcWarPriest0": {
+          "name": "War Priest",
+          "status": "done"
+        },
+        "phbclcWarSpells0": {
+          "name": "War Domain Spells",
+          "status": "done"
+        },
+        "phbclcWardingFla": {
+          "name": "Warding Flare",
+          "status": "done"
+        },
+        "phbdrdAquaticAff": {
+          "name": "Aquatic Affinity",
+          "status": "done"
+        },
+        "phbdrdArchdruid0": {
+          "name": "Archdruid",
+          "status": "done"
+        },
+        "phbdrdBeastSpell": {
+          "name": "Beast Spells",
+          "status": "done"
+        },
+        "phbdrdCircleForm": {
+          "name": "Circle Forms",
+          "status": "done"
+        },
+        "phbdrdCirland000": {
+          "name": "Circle of the Land",
+          "status": "done"
+        },
+        "phbdrdCirmoon000": {
+          "name": "Circle of the Moon",
+          "status": "done"
+        },
+        "phbdrdCirsea0000": {
+          "name": "Circle of the Sea",
+          "status": "done"
+        },
+        "phbdrdCirstars00": {
+          "name": "Circle of the Stars",
+          "status": "done"
+        },
+        "phbdrdCosmicOmen": {
+          "name": "Cosmic Omen",
+          "status": "done"
+        },
+        "phbdrdDruid00000": {
+          "name": "Druid",
+          "status": "done"
+        },
+        "phbdrdDruidic000": {
+          "name": "Druidic",
+          "status": "done"
+        },
+        "phbdrdElementalF": {
+          "name": "Elemental Fury",
+          "status": "done"
+        },
+        "phbdrdEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbdrdFullOfStar": {
+          "name": "Full of Stars",
+          "status": "done"
+        },
+        "phbdrdImprovedCi": {
+          "name": "Improved Circle Forms",
+          "status": "done"
+        },
+        "phbdrdImprovedEl": {
+          "name": "Improved Elemental Fury",
+          "status": "done"
+        },
+        "phbdrdLandArid00": {
+          "name": "Arid Land",
+          "status": "done"
+        },
+        "phbdrdLandPolar0": {
+          "name": "Polar Land",
+          "status": "done"
+        },
+        "phbdrdLandSpells": {
+          "name": "Circle of the Land Spells",
+          "status": "done"
+        },
+        "phbdrdLandTemper": {
+          "name": "Temperate Land",
+          "status": "done"
+        },
+        "phbdrdLandTropic": {
+          "name": "Tropical Land",
+          "status": "done"
+        },
+        "phbdrdLandsAid00": {
+          "name": "Land's Aid",
+          "status": "done"
+        },
+        "phbdrdLunarForm0": {
+          "name": "Lunar Form",
+          "status": "done"
+        },
+        "phbdrdMoonSpells": {
+          "name": "Circle of the Moon Spells",
+          "status": "done"
+        },
+        "phbdrdMoonlightS": {
+          "name": "Moonlight Step",
+          "status": "done"
+        },
+        "phbdrdNaturalRec": {
+          "name": "Natural Recovery",
+          "status": "done"
+        },
+        "phbdrdNaturesSan": {
+          "name": "Nature's Sanctuary",
+          "status": "done"
+        },
+        "phbdrdNaturesWar": {
+          "name": "Nature's Ward",
+          "status": "done"
+        },
+        "phbdrdOceanicGif": {
+          "name": "Oceanic Gift",
+          "status": "done"
+        },
+        "phbdrdPrimalOrde": {
+          "name": "Primal Order",
+          "status": "done"
+        },
+        "phbdrdSeaSpells0": {
+          "name": "Circle of the Sea Spells",
+          "status": "done"
+        },
+        "phbdrdSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done"
+        },
+        "phbdrdStarMap000": {
+          "name": "Star Map",
+          "status": "done"
+        },
+        "phbdrdStarryForm": {
+          "name": "Starry Form",
+          "status": "done"
+        },
+        "phbdrdStormborn0": {
+          "name": "Stormborn",
+          "status": "done"
+        },
+        "phbdrdTwinklingC": {
+          "name": "Twinkling Constellations",
+          "status": "done"
+        },
+        "phbdrdWildCompan": {
+          "name": "Wild Companion",
+          "status": "done"
+        },
+        "phbdrdWildResurg": {
+          "name": "Wild Resurgence",
+          "status": "done"
+        },
+        "phbdrdWildShape0": {
+          "name": "Wild Shape",
+          "status": "done"
+        },
+        "phbdrdWrathOfThe": {
+          "name": "Wrath of the Sea",
+          "status": "done"
+        },
+        "phbfstBlessedWar": {
+          "name": "Blessed Warrior",
+          "status": "done"
+        },
+        "phbfstDruidicWar": {
+          "name": "Druidic Warrior",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbftrActionSurg": {
+          "name": "Action Surge",
+          "status": "done"
+        },
+        "phbftrAdditional": {
+          "name": "Additional Fighting Style",
+          "status": "done"
+        },
+        "phbftrArcaneChar": {
+          "name": "Arcane Charge",
+          "status": "done"
+        },
+        "phbftrBattleMast": {
+          "name": "Battle Master",
+          "status": "done"
+        },
+        "phbftrBulwarkOfF": {
+          "name": "Bulwark of Force",
+          "status": "done"
+        },
+        "phbftrChampion00": {
+          "name": "Champion",
+          "status": "done"
+        },
+        "phbftrCombatSupe": {
+          "name": "Combat Superiority",
+          "status": "done"
+        },
+        "phbftrEldritchKn": {
+          "name": "Eldritch Knight",
+          "status": "done"
+        },
+        "phbftrEldritchSt": {
+          "name": "Eldritch Strike",
+          "status": "done"
+        },
+        "phbftrEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbftrExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done"
+        },
+        "phbftrFighter000": {
+          "name": "Fighter",
+          "status": "done"
+        },
+        "phbftrFightingSt": {
+          "name": "Fighting Style",
+          "status": "done"
+        },
+        "phbftrGuardedMin": {
+          "name": "Guarded Mind",
+          "status": "done"
+        },
+        "phbftrHeroicWarr": {
+          "name": "Heroic Warrior",
+          "status": "done"
+        },
+        "phbftrImprovedCo": {
+          "name": "Improved Combat Superiority",
+          "status": "done"
+        },
+        "phbftrImprovedCr": {
+          "name": "Improved Critical",
+          "status": "done"
+        },
+        "phbftrImprovedWa": {
+          "name": "Improved War Magic",
+          "status": "done"
+        },
+        "phbftrIndomitabl": {
+          "name": "Indomitable",
+          "status": "done"
+        },
+        "phbftrKnowYourEn": {
+          "name": "Know Your Enemy",
+          "status": "done"
+        },
+        "phbftrMasterTele": {
+          "name": "Telekinetic Master",
+          "status": "done"
+        },
+        "phbftrPsiWarrior": {
+          "name": "Psi Warrior",
+          "status": "done"
+        },
+        "phbftrPsionicPow": {
+          "name": "Psionic Power",
+          "status": "done"
+        },
+        "phbftrRelentless": {
+          "name": "Relentless",
+          "status": "done"
+        },
+        "phbftrRemarkable": {
+          "name": "Remarkable Athlete",
+          "status": "done"
+        },
+        "phbftrSecondWind": {
+          "name": "Second Wind",
+          "status": "done"
+        },
+        "phbftrSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done"
+        },
+        "phbftrStudentOfW": {
+          "name": "Student of War",
+          "status": "done"
+        },
+        "phbftrStudiedAtt": {
+          "name": "Studied Attacks",
+          "status": "done"
+        },
+        "phbftrSuperiorCr": {
+          "name": "Superior Critical",
+          "status": "done"
+        },
+        "phbftrSurvivor00": {
+          "name": "Survivor",
+          "status": "done"
+        },
+        "phbftrTacticalMa": {
+          "name": "Tactical Master",
+          "status": "done"
+        },
+        "phbftrTacticalMi": {
+          "name": "Tactical Mind",
+          "status": "done"
+        },
+        "phbftrTacticalSh": {
+          "name": "Tactical Shift",
+          "status": "done"
+        },
+        "phbftrTelekineti": {
+          "name": "Telekinetic Adept",
+          "status": "done"
+        },
+        "phbftrThreeExtra": {
+          "name": "Three Extra Attacks",
+          "status": "done"
+        },
+        "phbftrTwoExtraAt": {
+          "name": "Two Extra Attacks",
+          "status": "done"
+        },
+        "phbftrUltimateCo": {
+          "name": "Ultimate Combat Superiority",
+          "status": "done"
+        },
+        "phbftrWarBond000": {
+          "name": "War Bond",
+          "status": "done"
+        },
+        "phbftrWarMagic00": {
+          "name": "War Magic",
+          "status": "done"
+        },
+        "phbftrWeaponMast": {
+          "name": "Weapon Mastery",
+          "status": "done"
+        },
+        "phbinvAgonizingB": {
+          "name": "Agonizing Blast",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbinvArmorofSha": {
+          "name": "Armor of Shadows",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvAscendantS": {
+          "name": "Ascendant Step",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvDevilsSigh": {
+          "name": "Devil's Sight",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbinvDevouringB": {
+          "name": "Devouring Blade",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvEldritchMi": {
+          "name": "Eldritch Mind",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbinvEldritchSm": {
+          "name": "Eldritch Smite",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvEldritchSp": {
+          "name": "Eldritch Spear",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbinvFiendishVi": {
+          "name": "Fiendish Vigor",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvGazeofTwoM": {
+          "name": "Gaze of Two Minds",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbinvGiftoftheD": {
+          "name": "Gift of the Depths",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvGiftoftheP": {
+          "name": "Gift of the Protectors",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvInvestment": {
+          "name": "Investment of the Chain Master",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvLessonsoft": {
+          "name": "Lessons of the First Ones",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvLifedrinke": {
+          "name": "Lifedrinker",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvMaskofMany": {
+          "name": "Mask of Many Faces",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvMasterofMy": {
+          "name": "Master of Myriad Forms",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvMistyVisio": {
+          "name": "Misty Visions",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvOnewithSha": {
+          "name": "One with Shadows",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvOtherworld": {
+          "name": "Otherworldly Leap",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvPactBlade0": {
+          "name": "Pact of the Blade",
+          "status": "done"
+        },
+        "phbinvPactChain0": {
+          "name": "Pact of the Chain",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvPactTome00": {
+          "name": "Pact of the Tome",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvRepellingB": {
+          "name": "Repelling Blast",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbinvThirstingB": {
+          "name": "Thirsting Blade",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvVisionsOfD": {
+          "name": "Visions of Distant Realms",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvWhispersOf": {
+          "name": "Whispers of the Grave",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbinvWitchSight": {
+          "name": "Witch Sight",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbmmoCarefulSpe": {
+          "name": "Careful Spell",
+          "status": "done"
+        },
+        "phbmmoDistantSpe": {
+          "name": "Distant Spell",
+          "status": "done"
+        },
+        "phbmmoEmpoweredS": {
+          "name": "Empowered Spell",
+          "status": "done"
+        },
+        "phbmmoExtendedSp": {
+          "name": "Extended Spell",
+          "status": "done"
+        },
+        "phbmmoHeightened": {
+          "name": "Heightened Spell",
+          "status": "done"
+        },
+        "phbmmoQuickenedS": {
+          "name": "Quickened Spell",
+          "status": "done"
+        },
+        "phbmmoSeekingSpe": {
+          "name": "Seeking Spell",
+          "status": "done"
+        },
+        "phbmmoSubtleSpel": {
+          "name": "Subtle Spell",
+          "status": "done"
+        },
+        "phbmmoTransmuted": {
+          "name": "Transmuted Spell",
+          "status": "done"
+        },
+        "phbmmoTwinnedSpe": {
+          "name": "Twinned Spell",
+          "status": "done"
+        },
+        "phbmnkAcrobaticM": {
+          "name": "Acrobatic Movement",
+          "status": "done"
+        },
+        "phbmnkBodyAndMin": {
+          "name": "Body and Mind",
+          "status": "done"
+        },
+        "phbmnkCloakOfSha": {
+          "name": "Cloak of Shadows",
+          "status": "done"
+        },
+        "phbmnkDeflectAtt": {
+          "name": "Deflect Attacks",
+          "status": "done"
+        },
+        "phbmnkDeflectEne": {
+          "name": "Deflect Energy",
+          "status": "done"
+        },
+        "phbmnkDiscipline": {
+          "name": "Disciplined Survivor",
+          "status": "done"
+        },
+        "phbmnkElementalA": {
+          "name": "Elemental Attunement",
+          "status": "done"
+        },
+        "phbmnkElementalB": {
+          "name": "Elemental Burst",
+          "status": "done"
+        },
+        "phbmnkElementalE": {
+          "name": "Elemental Epitome",
+          "status": "done"
+        },
+        "phbmnkElementsWa": {
+          "name": "Warrior of the Elements",
+          "status": "done"
+        },
+        "phbmnkEmpoweredS": {
+          "name": "Empowered Strikes",
+          "status": "done"
+        },
+        "phbmnkEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done"
+        },
+        "phbmnkEvasion000": {
+          "name": "Evasion",
+          "status": "done"
+        },
+        "phbmnkExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done"
+        },
+        "phbmnkFleetStep0": {
+          "name": "Fleet Step",
+          "status": "done"
+        },
+        "phbmnkFlurryOfHe": {
+          "name": "Flurry of Healing and Harm",
+          "status": "done"
+        },
+        "phbmnkHandOfHarm": {
+          "name": "Hand of Harm",
+          "status": "done"
+        },
+        "phbmnkHandOfHeal": {
+          "name": "Hand of Healing",
+          "status": "done"
+        },
+        "phbmnkHandOfUlti": {
+          "name": "Hand of Ultimate Mercy",
+          "status": "done"
+        },
+        "phbmnkHeightened": {
+          "name": "Heightened Focus",
+          "status": "done"
+        },
+        "phbmnkImplements": {
+          "name": "Implements of Mercy",
+          "status": "done"
+        },
+        "phbmnkImprovedSh": {
+          "name": "Improved Shadow Step",
+          "status": "done"
+        },
+        "phbmnkManipulate": {
+          "name": "Manipulate Elements",
+          "status": "done"
+        },
+        "phbmnkMartialArt": {
+          "name": "Martial Arts",
+          "status": "done"
+        },
+        "phbmnkMercyWarri": {
+          "name": "Warrior of Mercy",
+          "status": "done"
+        },
+        "phbmnkMonk000000": {
+          "name": "Monk",
+          "status": "done"
+        },
+        "phbmnkMonksFocus": {
+          "name": "Monk's Focus",
+          "status": "done"
+        },
+        "phbmnkOpenHandTe": {
+          "name": "Open Hand Technique",
+          "status": "done"
+        },
+        "phbmnkOpenHandWa": {
+          "name": "Warrior of the Open Hand",
+          "status": "done"
+        },
+        "phbmnkPerfectFoc": {
+          "name": "Perfect Focus",
+          "status": "done"
+        },
+        "phbmnkPhysicians": {
+          "name": "Physician's Touch",
+          "status": "done"
+        },
+        "phbmnkQuiveringP": {
+          "name": "Quivering Palm",
+          "status": "done"
+        },
+        "phbmnkSelfrestor": {
+          "name": "Self-Restoration",
+          "status": "done"
+        },
+        "phbmnkShadowArts": {
+          "name": "Shadow Arts",
+          "status": "done"
+        },
+        "phbmnkShadowStep": {
+          "name": "Shadow Step",
+          "status": "done"
+        },
+        "phbmnkShadowWarr": {
+          "name": "Warrior of Shadow",
+          "status": "done"
+        },
+        "phbmnkSlowFall00": {
+          "name": "Slow Fall",
+          "status": "done"
+        },
+        "phbmnkStrideOfTh": {
+          "name": "Stride of the Elements",
+          "status": "done"
+        },
+        "phbmnkStunningSt": {
+          "name": "Stunning Strike",
+          "status": "done"
+        },
+        "phbmnkSuperiorDe": {
+          "name": "Superior Defense",
+          "status": "done"
+        },
+        "phbmnkUnarmedStr": {
+          "name": "Unarmed Strike",
+          "status": "done"
+        },
+        "phbmnkUnarmoredD": {
+          "name": "Unarmored Defense",
+          "status": "done"
+        },
+        "phbmnkUnarmoredM": {
+          "name": "Unarmored Movement",
+          "status": "done"
+        },
+        "phbmnkUncannyMet": {
+          "name": "Uncanny Metabolism",
+          "status": "done"
+        },
+        "phbmnkWholenessO": {
+          "name": "Wholeness of Body",
+          "status": "done"
+        },
+        "phbmnvAmbush0000": {
+          "name": "Ambush",
+          "status": "done"
+        },
+        "phbmnvBaitandSwi": {
+          "name": "Bait and Switch",
+          "status": "done"
+        },
+        "phbmnvCommanders": {
+          "name": "Commander's Strike",
+          "status": "done"
+        },
+        "phbmnvCommanding": {
+          "name": "Commanding Presence",
+          "status": "done"
+        },
+        "phbmnvDisarmingA": {
+          "name": "Disarming Attack",
+          "status": "done"
+        },
+        "phbmnvDistractin": {
+          "name": "Distracting Strike",
+          "status": "done"
+        },
+        "phbmnvEvasiveFoo": {
+          "name": "Evasive Footwork",
+          "status": "done"
+        },
+        "phbmnvFeintingAt": {
+          "name": "Feinting Attack",
+          "status": "done"
+        },
+        "phbmnvGoadingAtt": {
+          "name": "Goading Attack",
+          "status": "done"
+        },
+        "phbmnvLungingAtt": {
+          "name": "Lunging Attack",
+          "status": "done"
+        },
+        "phbmnvManeuverin": {
+          "name": "Maneuvering Attack",
+          "status": "done"
+        },
+        "phbmnvMenacingAt": {
+          "name": "Menacing Attack",
+          "status": "done"
+        },
+        "phbmnvParry00000": {
+          "name": "Parry",
+          "status": "done"
+        },
+        "phbmnvPrecisionA": {
+          "name": "Precision Attack",
+          "status": "done"
+        },
+        "phbmnvPushingAtt": {
+          "name": "Pushing Attack",
+          "status": "done"
+        },
+        "phbmnvRally00000": {
+          "name": "Rally",
+          "status": "done"
+        },
+        "phbmnvRiposte000": {
+          "name": "Riposte",
+          "status": "done"
+        },
+        "phbmnvSweepingAt": {
+          "name": "Sweeping Attack",
+          "status": "done"
+        },
+        "phbmnvTacticalAs": {
+          "name": "Tactical Assessment",
+          "status": "done"
+        },
+        "phbmnvTripAttack": {
+          "name": "Trip Attack",
+          "status": "done"
+        },
+        "phbpdnAbjureFoes": {
+          "name": "Abjure Foes",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnAlacrityAu": {
+          "name": "Aura of Alacrity",
+          "status": "done"
+        },
+        "phbpdnAncientsSp": {
+          "name": "Oath of the Ancients Spells",
+          "status": "done"
+        },
+        "phbpdnAuraExpans": {
+          "name": "Aura Expansion",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnAvengingAn": {
+          "name": "Avenging Angel",
+          "status": "done"
+        },
+        "phbpdnChannelDiv": {
+          "name": "Channel Divinity",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnCourageAur": {
+          "name": "Aura of Courage",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnDevotionAu": {
+          "name": "Aura of Devotion",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnDevotionSp": {
+          "name": "Oath of Devotion Spells",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbpdnElderChamp": {
+          "name": "Elder Champion",
+          "status": "done"
+        },
+        "phbpdnEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnFaithfulSt": {
+          "name": "Faithful Steed",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnFightingSt": {
+          "name": "Fighting Style",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnGloriousDe": {
+          "name": "Glorious Defense",
+          "status": "done"
+        },
+        "phbpdnGlorySpell": {
+          "name": "Oath of Glory Spells",
+          "status": "done"
+        },
+        "phbpdnHolyNimbus": {
+          "name": "Holy Nimbus",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnInspiringS": {
+          "name": "Inspiring Smite",
+          "status": "done"
+        },
+        "phbpdnLayOnHands": {
+          "name": "Lay on Hands",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnLivingLege": {
+          "name": "Living Legend",
+          "status": "done"
+        },
+        "phbpdnNaturesWra": {
+          "name": "Nature's Wrath",
+          "status": "done"
+        },
+        "phbpdnOathOfDevo": {
+          "name": "Oath of Devotion",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnOathOfGlor": {
+          "name": "Oath of Glory",
+          "status": "done"
+        },
+        "phbpdnOathOfTheA": {
+          "name": "Oath of the Ancients",
+          "status": "done"
+        },
+        "phbpdnOathOfVeng": {
+          "name": "Oath of Vengeance",
+          "status": "done"
+        },
+        "phbpdnPaladin000": {
+          "name": "Paladin",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnPaladinsSm": {
+          "name": "Paladin's Smite",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnPeerlessAt": {
+          "name": "Peerless Athlete",
+          "status": "done"
+        },
+        "phbpdnProtection": {
+          "name": "Aura of Protection",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnRadiantStr": {
+          "name": "Radiant Strikes",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnRelentless": {
+          "name": "Relentless Avenger",
+          "status": "done"
+        },
+        "phbpdnRestoringT": {
+          "name": "Restoring Touch",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnSacredWeap": {
+          "name": "Sacred Weapon",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnSmiteOfPro": {
+          "name": "Smite of Protection",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbpdnSoulOfVeng": {
+          "name": "Soul of Vengeance",
+          "status": "done"
+        },
+        "phbpdnSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbpdnUndyingSen": {
+          "name": "Undying Sentinel",
+          "status": "done"
+        },
+        "phbpdnVengeanceS": {
+          "name": "Oath of Vengeance Spells",
+          "status": "done"
+        },
+        "phbpdnVowOfEnmit": {
+          "name": "Vow of Enmity",
+          "status": "done"
+        },
+        "phbpdnWardingAur": {
+          "name": "Aura of Warding",
+          "status": "done"
+        },
+        "phbpdnWeaponMast": {
+          "name": "Weapon Mastery",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgeArcaneTric": {
+          "name": "Arcane Trickster",
+          "status": "done"
+        },
+        "phbrgeAssasinate": {
+          "name": "Assassinate",
+          "status": "done"
+        },
+        "phbrgeAssassin00": {
+          "name": "Assassin",
+          "status": "done"
+        },
+        "phbrgeAssassinsT": {
+          "name": "Assassin's Tools",
+          "status": "done"
+        },
+        "phbrgeBladesPsyc": {
+          "name": "Psychic Blade",
+          "status": "done"
+        },
+        "phbrgeCunningAct": {
+          "name": "Cunning Action",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgeCunningStr": {
+          "name": "Cunning Strike",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeDeathStrik": {
+          "name": "Death Strike",
+          "status": "done"
+        },
+        "phbrgeDeviousStr": {
+          "name": "Devious Strikes",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeElusive000": {
+          "name": "Elusive",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeEnvenomWea": {
+          "name": "Envenom Weapons",
+          "status": "done"
+        },
+        "phbrgeEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbrgeEvasion000": {
+          "name": "Evasion",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeExpertise0": {
+          "name": "Expertise",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeFastHands0": {
+          "name": "Fast Hands",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeImprovedCu": {
+          "name": "Improved Cunning Strike",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeInfiltrati": {
+          "name": "Infiltration Expertise",
+          "status": "done"
+        },
+        "phbrgeMageHandLe": {
+          "name": "Mage Hand Legerdemain",
+          "status": "done"
+        },
+        "phbrgeMagicalAmb": {
+          "name": "Magical Ambush",
+          "status": "done"
+        },
+        "phbrgePsionicPow": {
+          "name": "Psionic Power",
+          "status": "done"
+        },
+        "phbrgePsychicBla": {
+          "name": "Psychic Blades",
+          "status": "done"
+        },
+        "phbrgePsychicVei": {
+          "name": "Psychic Veil",
+          "status": "done"
+        },
+        "phbrgeReliableTa": {
+          "name": "Reliable Talent",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeRendMind00": {
+          "name": "Rend Mind",
+          "status": "done"
+        },
+        "phbrgeRogue00000": {
+          "name": "Rogue",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgeSecondstor": {
+          "name": "Second-Story Work",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeSlipperyMi": {
+          "name": "Slippery Mind",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeSneakAttac": {
+          "name": "Sneak Attack",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeSoulBlades": {
+          "name": "Soul Blades",
+          "status": "done"
+        },
+        "phbrgeSoulknife0": {
+          "name": "Soulknife",
+          "status": "done"
+        },
+        "phbrgeSpellThief": {
+          "name": "Spell Thief",
+          "status": "done"
+        },
+        "phbrgeSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done"
+        },
+        "phbrgeSteadyAim0": {
+          "name": "Steady Aim",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeStrokeOfLu": {
+          "name": "Stroke of Luck",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeSupremeSne": {
+          "name": "Supreme Sneak",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeThief00000": {
+          "name": "Thief",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbrgeThiefsRefl": {
+          "name": "Thief's Reflexes",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgeThievesCan": {
+          "name": "Thieves' Cant",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgeUncannyDod": {
+          "name": "Uncanny Dodge",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeUseMagicDe": {
+          "name": "Use Magic Device",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbrgeVersatileT": {
+          "name": "Versatile Trickster",
+          "status": "done"
+        },
+        "phbrgeWeaponMast": {
+          "name": "Weapon Mastery",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrBeastMaste": {
+          "name": "Beast Master",
+          "status": "done"
+        },
+        "phbrgrBeguilingT": {
+          "name": "Beguiling Twist",
+          "status": "done"
+        },
+        "phbrgrBestialFur": {
+          "name": "Bestial Fury",
+          "status": "done"
+        },
+        "phbrgrDefensiveT": {
+          "name": "Defensive Tactics",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrDeftExplor": {
+          "name": "Deft Explorer",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrDreadAmbus": {
+          "name": "Dread Ambusher",
+          "status": "done"
+        },
+        "phbrgrDreadfulSt": {
+          "name": "Dreadful Strikes",
+          "status": "done"
+        },
+        "phbrgrEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrExceptiona": {
+          "name": "Exceptional Training",
+          "status": "done"
+        },
+        "phbrgrExpertise0": {
+          "name": "Expertise",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrExtraAttac": {
+          "name": "Extra Attack",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrFavoredEne": {
+          "name": "Favored Enemy",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrFeralSense": {
+          "name": "Feral Senses",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrFeyReinfor": {
+          "name": "Fey Reinforcements",
+          "status": "done"
+        },
+        "phbrgrFeyWander0": {
+          "name": "Fey Wanderer",
+          "status": "done"
+        },
+        "phbrgrFeyWandere": {
+          "name": "Fey Wanderer Spells",
+          "status": "done"
+        },
+        "phbrgrFightingSt": {
+          "name": "Fighting Style",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrFoeSlayer0": {
+          "name": "Foe Slayer",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrGloomStalk": {
+          "name": "Gloom Stalker",
+          "status": "done"
+        },
+        "phbrgrHunter0000": {
+          "name": "Hunter",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrHuntersLor": {
+          "name": "Hunter's Lore",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrHuntersPre": {
+          "name": "Hunter's Prey",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrIronMind00": {
+          "name": "Iron Mind",
+          "status": "done"
+        },
+        "phbrgrMistyWande": {
+          "name": "Misty Wanderer",
+          "status": "done"
+        },
+        "phbrgrNaturesVei": {
+          "name": "Nature's Veil",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrOtherworld": {
+          "name": "Otherworldly Glamour",
+          "status": "done"
+        },
+        "phbrgrPreciseHun": {
+          "name": "Precise Hunter",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrPrimalComp": {
+          "name": "Primal Companion",
+          "status": "done"
+        },
+        "phbrgrRanger0000": {
+          "name": "Ranger",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrRelentless": {
+          "name": "Relentless Hunter",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrRoving0000": {
+          "name": "Roving",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrShadowyDod": {
+          "name": "Shadowy Dodge",
+          "status": "done"
+        },
+        "phbrgrShareSpell": {
+          "name": "Share Spells",
+          "status": "done"
+        },
+        "phbrgrSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrSpellsGloo": {
+          "name": "Gloom Stalker Spells",
+          "status": "done"
+        },
+        "phbrgrStalkersFl": {
+          "name": "Stalker's Flurry",
+          "status": "done"
+        },
+        "phbrgrSuperiorDe": {
+          "name": "Superior Hunter's Defense",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrSuperiorHu": {
+          "name": "Superior Hunter's Prey",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbrgrTireless00": {
+          "name": "Tireless",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbrgrUmbralSigh": {
+          "name": "Umbral Sight",
+          "status": "done"
+        },
+        "phbrgrWeaponMast": {
+          "name": "Weapon Mastery",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbscrAberrantSo": {
+          "name": "Aberrant Sorcery",
+          "status": "done"
+        },
+        "phbscrArcaneApot": {
+          "name": "Arcane Apotheosis",
+          "status": "done"
+        },
+        "phbscrBastionOfL": {
+          "name": "Bastion of Law",
+          "status": "done"
+        },
+        "phbscrBendLuck00": {
+          "name": "Bend Luck",
+          "status": "done"
+        },
+        "phbscrClockworkC": {
+          "name": "Clockwork Cavalcade",
+          "status": "done"
+        },
+        "phbscrClockworkS": {
+          "name": "Clockwork Sorcery",
+          "status": "done"
+        },
+        "phbscrControlled": {
+          "name": "Controlled Chaos",
+          "status": "done"
+        },
+        "phbscrDraconicRe": {
+          "name": "Draconic Resilience",
+          "status": "done"
+        },
+        "phbscrDraconicSo": {
+          "name": "Draconic Sorcery",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbscrDraconicSp": {
+          "name": "Draconic Spells",
+          "status": "done"
+        },
+        "phbscrDragonComp": {
+          "name": "Dragon Companion",
+          "status": "done"
+        },
+        "phbscrDragonWing": {
+          "name": "Dragon Wings",
+          "status": "done"
+        },
+        "phbscrElemAffAci": {
+          "name": "Elemental Affinity: Acid",
+          "status": "done"
+        },
+        "phbscrElemAffCol": {
+          "name": "Elemental Affinity: Cold",
+          "status": "done"
+        },
+        "phbscrElemAffFir": {
+          "name": "Elemental Affinity: Fire",
+          "status": "done"
+        },
+        "phbscrElemAffLig": {
+          "name": "Elemental Affinity: Lightning",
+          "status": "done"
+        },
+        "phbscrElemAffPoi": {
+          "name": "Elemental Affinity: Poison",
+          "status": "done"
+        },
+        "phbscrElementalA": {
+          "name": "Elemental Affinity",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbscrEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbscrFontOfMagi": {
+          "name": "Font of Magic",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbscrInnateSorc": {
+          "name": "Innate Sorcery",
+          "status": "done"
+        },
+        "phbscrMetamagic0": {
+          "name": "Metamagic",
+          "status": "done"
+        },
+        "phbscrPsionicSor": {
+          "name": "Psionic Sorcery",
+          "status": "done"
+        },
+        "phbscrPsionicSpe": {
+          "name": "Psionic Spells",
+          "status": "done"
+        },
+        "phbscrPsychicDef": {
+          "name": "Psychic Defenses",
+          "status": "done"
+        },
+        "phbscrRestoreBal": {
+          "name": "Restore Balance",
+          "status": "done"
+        },
+        "phbscrRevelation": {
+          "name": "Revelation in Flesh",
+          "status": "done"
+        },
+        "phbscrSorcerer00": {
+          "name": "Sorcerer",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbscrSorcerousR": {
+          "name": "Sorcerous Restoration",
+          "status": "done"
+        },
+        "phbscrSorceryInc": {
+          "name": "Sorcery Incarnate",
+          "status": "done"
+        },
+        "phbscrSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbscrSpellsCloc": {
+          "name": "Clockwork Spells",
+          "status": "done"
+        },
+        "phbscrSurgeWildM": {
+          "name": "Wild Magic Surge",
+          "status": "done"
+        },
+        "phbscrTamedSurge": {
+          "name": "Tamed Surge",
+          "status": "done"
+        },
+        "phbscrTelepathic": {
+          "name": "Telepathic Speech",
+          "status": "done"
+        },
+        "phbscrTidesOfCha": {
+          "name": "Tides of Chaos",
+          "status": "done"
+        },
+        "phbscrTranceOfOr": {
+          "name": "Trance of Order",
+          "status": "done"
+        },
+        "phbscrWarpingImp": {
+          "name": "Warping Implosion",
+          "status": "done"
+        },
+        "phbscrWildMagicS": {
+          "name": "Wild Magic Sorcery",
+          "status": "done"
+        },
+        "phbwlkArchfeyPat": {
+          "name": "Archfey Patron",
+          "status": "done"
+        },
+        "phbwlkArchfeySpe": {
+          "name": "Archfey Spells",
+          "status": "done"
+        },
+        "phbwlkAwakenedMi": {
+          "name": "Awakened Mind",
+          "status": "done"
+        },
+        "phbwlkBeguilingD": {
+          "name": "Beguiling Defenses",
+          "status": "done"
+        },
+        "phbwlkBewitching": {
+          "name": "Bewitching Magic",
+          "status": "done"
+        },
+        "phbwlkBookOfShad": {
+          "name": "Book of Shadows",
+          "status": "done"
+        },
+        "phbwlkCelestialP": {
+          "name": "Celestial Patron",
+          "status": "done"
+        },
+        "phbwlkClairvoyan": {
+          "name": "Clairvoyant Combatant",
+          "status": "done"
+        },
+        "phbwlkContactPat": {
+          "name": "Contact Patron",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwlkCreateThra": {
+          "name": "Create Thrall",
+          "status": "done"
+        },
+        "phbwlkDarkOnesBl": {
+          "name": "Dark One's Blessing",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwlkDarkOnesOw": {
+          "name": "Dark One's Own Luck",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwlkEldritchHe": {
+          "name": "Eldritch Hex",
+          "status": "done"
+        },
+        "phbwlkEldritchIn": {
+          "name": "Eldritch Invocations",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwlkEldritchMa": {
+          "name": "Eldritch Master",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwlkEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbwlkFiendPatro": {
+          "name": "Fiend Patron",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbwlkFiendSpell": {
+          "name": "Fiend Spells",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwlkFiendishRe": {
+          "name": "Fiendish Resilience",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwlkGreatOldOn": {
+          "name": "Great Old One Patron",
+          "status": "done"
+        },
+        "phbwlkHealingLig": {
+          "name": "Healing Light",
+          "status": "done"
+        },
+        "phbwlkHurlThroug": {
+          "name": "Hurl Through Hell",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwlkMagicalCun": {
+          "name": "Magical Cunning",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwlkMistyEscap": {
+          "name": "Misty Escape",
+          "status": "done"
+        },
+        "phbwlkMysticArca": {
+          "name": "Mystic Arcanum",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwlkPactMagic0": {
+          "name": "Pact Magic",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwlkPsychicSpe": {
+          "name": "Psychic Spells",
+          "status": "done"
+        },
+        "phbwlkRadiantSou": {
+          "name": "Radiant Soul",
+          "status": "done"
+        },
+        "phbwlkResilience": {
+          "name": "Celestial Resilience",
+          "status": "done"
+        },
+        "phbwlkSearingVen": {
+          "name": "Searing Vengeance",
+          "status": "done"
+        },
+        "phbwlkSpellsCele": {
+          "name": "Celestial Spells",
+          "status": "done"
+        },
+        "phbwlkSpellsGrea": {
+          "name": "Great Old One Spells",
+          "status": "done"
+        },
+        "phbwlkStepsOfThe": {
+          "name": "Steps of the Fey",
+          "status": "done"
+        },
+        "phbwlkThoughtShi": {
+          "name": "Thought Shield",
+          "status": "done"
+        },
+        "phbwlkWarlock000": {
+          "name": "Warlock",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwzdAbjuration": {
+          "name": "Abjuration Savant",
+          "status": "done"
+        },
+        "phbwzdAbjurer000": {
+          "name": "Abjurer",
+          "status": "done"
+        },
+        "phbwzdArcaneReco": {
+          "name": "Arcane Recovery",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdArcaneWard": {
+          "name": "Arcane Ward",
+          "status": "done"
+        },
+        "phbwzdDivination": {
+          "name": "Divination Savant",
+          "status": "done"
+        },
+        "phbwzdDiviner000": {
+          "name": "Diviner",
+          "status": "done"
+        },
+        "phbwzdEmpoweredE": {
+          "name": "Empowered Evocation",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdEpicBoon00": {
+          "name": "Epic Boon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbwzdEvocationS": {
+          "name": "Evocation Savant",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwzdEvoker0000": {
+          "name": "Evoker",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbwzdExpertDivi": {
+          "name": "Expert Divination",
+          "status": "done"
+        },
+        "phbwzdGreaterPor": {
+          "name": "Greater Portent",
+          "status": "done"
+        },
+        "phbwzdIllusionSa": {
+          "name": "Illusion Savant",
+          "status": "done"
+        },
+        "phbwzdIllusionis": {
+          "name": "Illusionist",
+          "status": "done"
+        },
+        "phbwzdIllusoryRe": {
+          "name": "Illusory Reality",
+          "status": "done"
+        },
+        "phbwzdIllusorySe": {
+          "name": "Illusory Self",
+          "status": "done"
+        },
+        "phbwzdImprovedIl": {
+          "name": "Improved Illusions",
+          "status": "done"
+        },
+        "phbwzdMemorizeSp": {
+          "name": "Memorize Spell",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwzdOverchanne": {
+          "name": "Overchannel",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdPhantasmal": {
+          "name": "Phantasmal Creatures",
+          "status": "done"
+        },
+        "phbwzdPortent000": {
+          "name": "Portent",
+          "status": "done"
+        },
+        "phbwzdPotentCant": {
+          "name": "Potent Cantrip",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdProjectedW": {
+          "name": "Projected Ward",
+          "status": "done"
+        },
+        "phbwzdRitualAdep": {
+          "name": "Ritual Adept",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwzdScholar000": {
+          "name": "Scholar",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwzdSculptSpel": {
+          "name": "Sculpt Spells",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbwzdSignatureS": {
+          "name": "Signature Spells",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdSpellBreak": {
+          "name": "Spell Breaker",
+          "status": "done"
+        },
+        "phbwzdSpellMaste": {
+          "name": "Spell Mastery",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbwzdSpellResis": {
+          "name": "Spell Resistance",
+          "status": "done"
+        },
+        "phbwzdSpellcasti": {
+          "name": "Spellcasting",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbwzdTheThirdEy": {
+          "name": "The Third Eye",
+          "status": "done"
+        },
+        "phbwzdWizard0000": {
+          "name": "Wizard",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        }
+      }
+    },
+    "origins": {
+      "counts": {
+        "done": 80,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "phbbgAcolyte0000": {
+          "name": "Acolyte",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbbgArtisan0000": {
+          "name": "Artisan",
+          "status": "done"
+        },
+        "phbbgCharlatan00": {
+          "name": "Charlatan",
+          "status": "done"
+        },
+        "phbbgCriminal000": {
+          "name": "Criminal",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbbgEntertainer": {
+          "name": "Entertainer",
+          "status": "done"
+        },
+        "phbbgFarmer00000": {
+          "name": "Farmer",
+          "status": "done"
+        },
+        "phbbgGuard000000": {
+          "name": "Guard",
+          "status": "done"
+        },
+        "phbbgGuide000000": {
+          "name": "Guide",
+          "status": "done"
+        },
+        "phbbgHermit00000": {
+          "name": "Hermit",
+          "status": "done"
+        },
+        "phbbgMerchant000": {
+          "name": "Merchant",
+          "status": "done"
+        },
+        "phbbgNoble000000": {
+          "name": "Noble",
+          "status": "done"
+        },
+        "phbbgSage0000000": {
+          "name": "Sage",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbbgSailor00000": {
+          "name": "Sailor",
+          "status": "done"
+        },
+        "phbbgScribe00000": {
+          "name": "Scribe",
+          "status": "done"
+        },
+        "phbbgSoldier0000": {
+          "name": "Soldier",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbbgWayfarer000": {
+          "name": "Wayfarer",
+          "status": "done"
+        },
+        "phbspAasimar0000": {
+          "name": "Aasimar",
+          "status": "done"
+        },
+        "phbspDragonborn0": {
+          "name": "Dragonborn",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspDwarf000000": {
+          "name": "Dwarf",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspElf00000000": {
+          "name": "Elf",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspGnome000000": {
+          "name": "Gnome",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspGoliath0000": {
+          "name": "Goliath",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbspHalfling000": {
+          "name": "Halfling",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbspHuman000000": {
+          "name": "Human",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspOrc00000000": {
+          "name": "Orc",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbspTiefling000": {
+          "name": "Tiefling",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbsptAbyssalLeg": {
+          "name": "Abyssal",
+          "status": "done"
+        },
+        "phbsptAdrenaline": {
+          "name": "Adrenaline Rush",
+          "status": "done"
+        },
+        "phbsptBrave00000": {
+          "name": "Brave",
+          "status": "done"
+        },
+        "phbsptBreathWeap": {
+          "name": "Breath Weapon",
+          "status": "done"
+        },
+        "phbsptCelestialR": {
+          "name": "Celestial Revelation",
+          "status": "done"
+        },
+        "phbsptChthonicLe": {
+          "name": "Chthonic",
+          "status": "done"
+        },
+        "phbsptCloudsJaun": {
+          "name": "Cloud's Jaunt (Cloud Giant)",
+          "status": "done"
+        },
+        "phbsptDraconiAnc": {
+          "name": "Draconic Ancestry",
+          "status": "done"
+        },
+        "phbsptDraconicFl": {
+          "name": "Draconic Flight",
+          "status": "done"
+        },
+        "phbsptDrgAncBlac": {
+          "name": "Black Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncBlue": {
+          "name": "Blue Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncBras": {
+          "name": "Brass Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncBron": {
+          "name": "Bronze Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncCopp": {
+          "name": "Copper Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncGold": {
+          "name": "Gold Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncGree": {
+          "name": "Green Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncRed0": {
+          "name": "Red Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncSilv": {
+          "name": "Silver Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrgAncWhit": {
+          "name": "White Dragon Ancestor",
+          "status": "done"
+        },
+        "phbsptDrowElfLin": {
+          "name": "Drow",
+          "status": "done"
+        },
+        "phbsptDwarvenRes": {
+          "name": "Dwarven Resilience",
+          "status": "done"
+        },
+        "phbsptDwarvenTou": {
+          "name": "Dwarven Toughness",
+          "status": "done"
+        },
+        "phbsptElvenLinea": {
+          "name": "Elven Lineage",
+          "status": "done"
+        },
+        "phbsptFeyAncestr": {
+          "name": "Fey Ancestry",
+          "status": "done"
+        },
+        "phbsptFiendishLe": {
+          "name": "Fiendish Legacy",
+          "status": "done"
+        },
+        "phbsptFiresBurn0": {
+          "name": "Fire's Burn (Fire Giant)",
+          "status": "done"
+        },
+        "phbsptForestGnom": {
+          "name": "Forest Gnome",
+          "status": "done"
+        },
+        "phbsptFrostsChil": {
+          "name": "Frost's Chill (Frost Giant)",
+          "status": "done"
+        },
+        "phbsptGiantAnces": {
+          "name": "Giant Ancestry",
+          "status": "done"
+        },
+        "phbsptGnomishCun": {
+          "name": "Gnomish Cunning",
+          "status": "done"
+        },
+        "phbsptGnomishLin": {
+          "name": "Gnomish Lineage",
+          "status": "done"
+        },
+        "phbsptHalflingNi": {
+          "name": "Halfling Nimbleness",
+          "status": "done"
+        },
+        "phbsptHealingHan": {
+          "name": "Healing Hands",
+          "status": "done"
+        },
+        "phbsptHighElfLin": {
+          "name": "High Elf",
+          "status": "done"
+        },
+        "phbsptHillsTumbl": {
+          "name": "Hill's Tumble (Hill Giant)",
+          "status": "done"
+        },
+        "phbsptInfernalLe": {
+          "name": "Infernal",
+          "status": "done"
+        },
+        "phbsptKeenSenses": {
+          "name": "Keen Senses",
+          "status": "done"
+        },
+        "phbsptLargeForm0": {
+          "name": "Large Form",
+          "status": "done"
+        },
+        "phbsptLightBeare": {
+          "name": "Light Bearer",
+          "status": "done"
+        },
+        "phbsptLuck000000": {
+          "name": "Luck",
+          "status": "done"
+        },
+        "phbsptNaturallyS": {
+          "name": "Naturally Stealthy",
+          "status": "done"
+        },
+        "phbsptOtherworld": {
+          "name": "Otherworldly Presence",
+          "status": "done"
+        },
+        "phbsptPowerfulBu": {
+          "name": "Powerful Build",
+          "status": "done"
+        },
+        "phbsptRelentless": {
+          "name": "Relentless Endurance",
+          "status": "done"
+        },
+        "phbsptResistance": {
+          "name": "Celestial Resistance",
+          "status": "done"
+        },
+        "phbsptResourcefu": {
+          "name": "Resourceful",
+          "status": "done"
+        },
+        "phbsptRockGnomeL": {
+          "name": "Rock Gnome",
+          "status": "done"
+        },
+        "phbsptSkillful00": {
+          "name": "Skillful",
+          "status": "done"
+        },
+        "phbsptStonecunni": {
+          "name": "Stonecunning",
+          "status": "done"
+        },
+        "phbsptStonesEndu": {
+          "name": "Stone's Endurance (Stone Giant)",
+          "status": "done"
+        },
+        "phbsptStormsThun": {
+          "name": "Storm's Thunder (Storm Giant)",
+          "status": "done"
+        },
+        "phbsptTrance0000": {
+          "name": "Trance",
+          "status": "done"
+        },
+        "phbsptVersatile0": {
+          "name": "Versatile",
+          "status": "done"
+        },
+        "phbsptWoodElfLin": {
+          "name": "Wood Elf",
+          "status": "done"
+        }
+      }
+    },
+    "feats": {
+      "counts": {
+        "done": 75,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "phbBoonofCombatP": {
+          "name": "Boon of Combat Prowess",
+          "status": "done"
+        },
+        "phbBoonofDimensi": {
+          "name": "Boon of Dimensional Travel",
+          "status": "done"
+        },
+        "phbBoonofEnergyR": {
+          "name": "Boon of Energy Resistance",
+          "status": "done"
+        },
+        "phbBoonofFate000": {
+          "name": "Boon of Fate",
+          "status": "done"
+        },
+        "phbBoonofFortitu": {
+          "name": "Boon of Fortitude",
+          "status": "done"
+        },
+        "phbBoonofIrresis": {
+          "name": "Boon of Irresistible Offense",
+          "status": "done"
+        },
+        "phbBoonofRecover": {
+          "name": "Boon of Recovery",
+          "status": "done"
+        },
+        "phbBoonofSkill00": {
+          "name": "Boon of Skill",
+          "status": "done"
+        },
+        "phbBoonofSpeed00": {
+          "name": "Boon of Speed",
+          "status": "done"
+        },
+        "phbBoonofSpellRe": {
+          "name": "Boon of Spell Recall",
+          "status": "done"
+        },
+        "phbBoonofTruesig": {
+          "name": "Boon of Truesight",
+          "status": "done"
+        },
+        "phbBoonoftheNigh": {
+          "name": "Boon of the Night Spirit",
+          "status": "done"
+        },
+        "phbfstArchery000": {
+          "name": "Archery",
+          "status": "done"
+        },
+        "phbfstBlindFight": {
+          "name": "Blind Fighting",
+          "status": "done"
+        },
+        "phbfstDefense000": {
+          "name": "Defense",
+          "status": "done"
+        },
+        "phbfstDueling000": {
+          "name": "Dueling",
+          "status": "done"
+        },
+        "phbfstGreatWeapo": {
+          "name": "Great Weapon Fighting",
+          "status": "done"
+        },
+        "phbfstIntercepti": {
+          "name": "Interception",
+          "status": "done"
+        },
+        "phbfstProtection": {
+          "name": "Protection",
+          "status": "done"
+        },
+        "phbfstThrownWeap": {
+          "name": "Thrown Weapon Fighting",
+          "status": "done"
+        },
+        "phbfstTwoWeaponF": {
+          "name": "Two-Weapon Fighting",
+          "status": "done"
+        },
+        "phbfstUnarmedFig": {
+          "name": "Unarmed Fighting",
+          "status": "done"
+        },
+        "phbftAbilityScor": {
+          "name": "Ability Score Improvement",
+          "status": "done"
+        },
+        "phbftActor000000": {
+          "name": "Actor",
+          "status": "done"
+        },
+        "phbftAlert000000": {
+          "name": "Alert",
+          "status": "done"
+        },
+        "phbftAthlete0000": {
+          "name": "Athlete",
+          "status": "done"
+        },
+        "phbftCharger0000": {
+          "name": "Charger",
+          "status": "done"
+        },
+        "phbftChef0000000": {
+          "name": "Chef",
+          "status": "done"
+        },
+        "phbftCrafter0000": {
+          "name": "Crafter",
+          "status": "done"
+        },
+        "phbftCrossbowExp": {
+          "name": "Crossbow Expert",
+          "status": "done"
+        },
+        "phbftCrusher0000": {
+          "name": "Crusher",
+          "status": "done"
+        },
+        "phbftDefensiveDu": {
+          "name": "Defensive Duelist",
+          "status": "done"
+        },
+        "phbftDualWielder": {
+          "name": "Dual Wielder",
+          "status": "done"
+        },
+        "phbftDurable0000": {
+          "name": "Durable",
+          "status": "done"
+        },
+        "phbftElementalAd": {
+          "name": "Elemental Adept",
+          "status": "done"
+        },
+        "phbftFeyTouched0": {
+          "name": "Fey-Touched",
+          "status": "done"
+        },
+        "phbftGrappler000": {
+          "name": "Grappler",
+          "status": "done"
+        },
+        "phbftGreatWeapon": {
+          "name": "Great Weapon Master",
+          "status": "done"
+        },
+        "phbftHealer00000": {
+          "name": "Healer",
+          "status": "done"
+        },
+        "phbftHeavilyArmo": {
+          "name": "Heavily Armored",
+          "status": "done"
+        },
+        "phbftHeavyArmorM": {
+          "name": "Heavy Armor Master",
+          "status": "done"
+        },
+        "phbftInspiringLe": {
+          "name": "Inspiring Leader",
+          "status": "done"
+        },
+        "phbftKeenMind000": {
+          "name": "Keen Mind",
+          "status": "done"
+        },
+        "phbftLightlyArmo": {
+          "name": "Lightly Armored",
+          "status": "done"
+        },
+        "phbftLucky000000": {
+          "name": "Lucky",
+          "status": "done"
+        },
+        "phbftMageSlayer0": {
+          "name": "Mage Slayer",
+          "status": "done"
+        },
+        "phbftMagicInitia": {
+          "name": "Magic Initiate",
+          "status": "done"
+        },
+        "phbftMartialWeap": {
+          "name": "Martial Weapon Training",
+          "status": "done"
+        },
+        "phbftMediumArmor": {
+          "name": "Medium Armor Master",
+          "status": "done"
+        },
+        "phbftModeratelyA": {
+          "name": "Moderately Armored",
+          "status": "done"
+        },
+        "phbftMountedComb": {
+          "name": "Mounted Combatant",
+          "status": "done"
+        },
+        "phbftMusician000": {
+          "name": "Musician",
+          "status": "done"
+        },
+        "phbftObservant00": {
+          "name": "Observant",
+          "status": "done"
+        },
+        "phbftPiercer0000": {
+          "name": "Piercer",
+          "status": "done"
+        },
+        "phbftPoisoner000": {
+          "name": "Poisoner",
+          "status": "done"
+        },
+        "phbftPolearmMast": {
+          "name": "Polearm Master",
+          "status": "done"
+        },
+        "phbftResilient00": {
+          "name": "Resilient",
+          "status": "done"
+        },
+        "phbftRitualCaste": {
+          "name": "Ritual Caster",
+          "status": "done"
+        },
+        "phbftSavageAttac": {
+          "name": "Savage Attacker",
+          "status": "done"
+        },
+        "phbftSentinel000": {
+          "name": "Sentinel",
+          "status": "done"
+        },
+        "phbftShadowTouch": {
+          "name": "Shadow-Touched",
+          "status": "done"
+        },
+        "phbftSharpshoote": {
+          "name": "Sharpshooter",
+          "status": "done"
+        },
+        "phbftShieldMaste": {
+          "name": "Shield Master",
+          "status": "done"
+        },
+        "phbftSkillExpert": {
+          "name": "Skill Expert",
+          "status": "done"
+        },
+        "phbftSkilled0000": {
+          "name": "Skilled",
+          "status": "done"
+        },
+        "phbftSkulker0000": {
+          "name": "Skulker",
+          "status": "done"
+        },
+        "phbftSlasher0000": {
+          "name": "Slasher",
+          "status": "done"
+        },
+        "phbftSpeedy00000": {
+          "name": "Speedy",
+          "status": "done"
+        },
+        "phbftSpellSniper": {
+          "name": "Spell Sniper",
+          "status": "done"
+        },
+        "phbftTavernBrawl": {
+          "name": "Tavern Brawler",
+          "status": "done"
+        },
+        "phbftTelekinetic": {
+          "name": "Telekinetic",
+          "status": "done"
+        },
+        "phbftTelepathic0": {
+          "name": "Telepathic",
+          "status": "done"
+        },
+        "phbftTough000000": {
+          "name": "Tough",
+          "status": "done"
+        },
+        "phbftWarCaster00": {
+          "name": "War Caster",
+          "status": "done"
+        },
+        "phbftWeaponMaste": {
+          "name": "Weapon Master",
+          "status": "done"
+        }
+      }
+    },
+    "spells": {
+      "counts": {
+        "done": 26,
+        "reused_exact": 284,
+        "reused_needs_review": 57,
+        "untranslated": 25
+      },
+      "entries": {
+        "phbArcaneGate000": {
+          "name": "Arcane Gate",
+          "status": "done"
+        },
+        "phbEvilAndGoodPr": {
+          "name": "Protection from Evil and Good",
+          "status": "done"
+        },
+        "phbFaithfulHound": {
+          "name": "Mordenkainen's Faithful Hound",
+          "status": "done"
+        },
+        "phbMagnificentMa": {
+          "name": "Mordenkainen's Magnificent Mansion",
+          "status": "done"
+        },
+        "phbPhantasmalFor": {
+          "name": "Phantasmal Force",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbPrivateSanctu": {
+          "name": "Mordenkainen's Private Sanctum",
+          "status": "done"
+        },
+        "phbProtectionFro": {
+          "name": "Protection from Energy",
+          "status": "done"
+        },
+        "phbSanctuary0000": {
+          "name": "Sanctuary",
+          "status": "done"
+        },
+        "phbsplAcidSplash": {
+          "name": "Acid Splash",
+          "status": "done"
+        },
+        "phbsplAid0000000": {
+          "name": "Aid",
+          "status": "done"
+        },
+        "phbsplAlarm00000": {
+          "name": "Alarm",
+          "status": "done"
+        },
+        "phbsplAlterSelf0": {
+          "name": "Alter Self",
+          "status": "done"
+        },
+        "phbsplAnimalFrie": {
+          "name": "Animal Friendship",
+          "status": "done"
+        },
+        "phbsplAnimalMess": {
+          "name": "Animal Messenger",
+          "status": "done"
+        },
+        "phbsplAnimalShap": {
+          "name": "Animal Shapes",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplAnimateDea": {
+          "name": "Animate Dead",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplAnimateObj": {
+          "name": "Animate Objects",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplAntilifeSh": {
+          "name": "Antilife Shell",
+          "status": "done"
+        },
+        "phbsplAntimagicF": {
+          "name": "Antimagic Field",
+          "status": "done"
+        },
+        "phbsplAntipathyS": {
+          "name": "Antipathy/Sympathy",
+          "status": "done"
+        },
+        "phbsplArcaneEye0": {
+          "name": "Arcane Eye",
+          "status": "done"
+        },
+        "phbsplArcaneLock": {
+          "name": "Arcane Lock",
+          "status": "done"
+        },
+        "phbsplArcaneVigo": {
+          "name": "Arcane Vigor",
+          "status": "done"
+        },
+        "phbsplArmorofAga": {
+          "name": "Armor of Agathys",
+          "status": "done"
+        },
+        "phbsplArmsofHada": {
+          "name": "Arms of Hadar",
+          "status": "done"
+        },
+        "phbsplAstralProj": {
+          "name": "Astral Projection",
+          "status": "done"
+        },
+        "phbsplAugury0000": {
+          "name": "Augury",
+          "status": "done"
+        },
+        "phbsplAuraofLife": {
+          "name": "Aura of Life",
+          "status": "done"
+        },
+        "phbsplAuraofPuri": {
+          "name": "Aura of Purity",
+          "status": "done"
+        },
+        "phbsplAuraofVita": {
+          "name": "Aura of Vitality",
+          "status": "done"
+        },
+        "phbsplAwaken0000": {
+          "name": "Awaken",
+          "status": "done"
+        },
+        "phbsplBane000000": {
+          "name": "Bane",
+          "status": "done"
+        },
+        "phbsplBanishingS": {
+          "name": "Banishing Smite",
+          "status": "done"
+        },
+        "phbsplBanishment": {
+          "name": "Banishment",
+          "status": "done"
+        },
+        "phbsplBarkskin00": {
+          "name": "Barkskin",
+          "status": "done"
+        },
+        "phbsplBeaconofHo": {
+          "name": "Beacon of Hope",
+          "status": "done"
+        },
+        "phbsplBeastSense": {
+          "name": "Beast Sense",
+          "status": "done"
+        },
+        "phbsplBefuddleme": {
+          "name": "Befuddlement",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplBestowCurs": {
+          "name": "Bestow Curse",
+          "status": "done"
+        },
+        "phbsplBigbysHand": {
+          "name": "Bigby's Hand",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplBladeBarri": {
+          "name": "Blade Barrier",
+          "status": "done"
+        },
+        "phbsplBladeWard0": {
+          "name": "Blade Ward",
+          "status": "done"
+        },
+        "phbsplBless00000": {
+          "name": "Bless",
+          "status": "done"
+        },
+        "phbsplBlight0000": {
+          "name": "Blight",
+          "status": "done"
+        },
+        "phbsplBlindingSm": {
+          "name": "Blinding Smite",
+          "status": "done"
+        },
+        "phbsplBlindnessD": {
+          "name": "Blindness/Deafness",
+          "status": "done"
+        },
+        "phbsplBlink00000": {
+          "name": "Blink",
+          "status": "done"
+        },
+        "phbsplBlur000000": {
+          "name": "Blur",
+          "status": "done"
+        },
+        "phbsplBurningHan": {
+          "name": "Burning Hands",
+          "status": "done"
+        },
+        "phbsplCallLightn": {
+          "name": "Call Lightning",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbsplCalmEmotio": {
+          "name": "Calm Emotions",
+          "status": "done"
+        },
+        "phbsplChainLight": {
+          "name": "Chain Lightning",
+          "status": "done"
+        },
+        "phbsplCharmMonst": {
+          "name": "Charm Monster",
+          "status": "done"
+        },
+        "phbsplCharmPerso": {
+          "name": "Charm Person",
+          "status": "done"
+        },
+        "phbsplChillTouch": {
+          "name": "Chill Touch",
+          "status": "done"
+        },
+        "phbsplChromaticO": {
+          "name": "Chromatic Orb",
+          "status": "done"
+        },
+        "phbsplCircleofDe": {
+          "name": "Circle of Death",
+          "status": "done"
+        },
+        "phbsplCircleofPo": {
+          "name": "Circle of Power",
+          "status": "done"
+        },
+        "phbsplClairvoyan": {
+          "name": "Clairvoyance",
+          "status": "done"
+        },
+        "phbsplClone00000": {
+          "name": "Clone",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplCloudkill0": {
+          "name": "Cloudkill",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplCloudofDag": {
+          "name": "Cloud of Daggers",
+          "status": "done"
+        },
+        "phbsplColorSpray": {
+          "name": "Color Spray",
+          "status": "done"
+        },
+        "phbsplCommand000": {
+          "name": "Command",
+          "status": "done"
+        },
+        "phbsplCommune000": {
+          "name": "Commune",
+          "status": "done"
+        },
+        "phbsplCommunewit": {
+          "name": "Commune with Nature",
+          "status": "done"
+        },
+        "phbsplCompelledD": {
+          "name": "Compelled Duel",
+          "status": "done"
+        },
+        "phbsplComprehend": {
+          "name": "Comprehend Languages",
+          "status": "done"
+        },
+        "phbsplCompulsion": {
+          "name": "Compulsion",
+          "status": "done"
+        },
+        "phbsplConeofCold": {
+          "name": "Cone of Cold",
+          "status": "done"
+        },
+        "phbsplConfusion0": {
+          "name": "Confusion",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplConjureAni": {
+          "name": "Conjure Animals",
+          "status": "done"
+        },
+        "phbsplConjureBar": {
+          "name": "Conjure Barrage",
+          "status": "done"
+        },
+        "phbsplConjureCel": {
+          "name": "Conjure Celestial",
+          "status": "done"
+        },
+        "phbsplConjureEle": {
+          "name": "Conjure Elemental",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplConjureFey": {
+          "name": "Conjure Fey",
+          "status": "done"
+        },
+        "phbsplConjureMin": {
+          "name": "Conjure Minor Elementals",
+          "status": "done"
+        },
+        "phbsplConjureVol": {
+          "name": "Conjure Volley",
+          "status": "done"
+        },
+        "phbsplConjureWoo": {
+          "name": "Conjure Woodland Beings",
+          "status": "done"
+        },
+        "phbsplContactOth": {
+          "name": "Contact Other Plane",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplContagion0": {
+          "name": "Contagion",
+          "status": "done"
+        },
+        "phbsplContingenc": {
+          "name": "Contingency",
+          "status": "done"
+        },
+        "phbsplContinualF": {
+          "name": "Continual Flame",
+          "status": "done"
+        },
+        "phbsplControlWat": {
+          "name": "Control Water",
+          "status": "done"
+        },
+        "phbsplControlWea": {
+          "name": "Control Weather",
+          "status": "done"
+        },
+        "phbsplCordonofAr": {
+          "name": "Cordon of Arrows",
+          "status": "done"
+        },
+        "phbsplCounterspe": {
+          "name": "Counterspell",
+          "status": "done"
+        },
+        "phbsplCreateFood": {
+          "name": "Create Food and Water",
+          "status": "done"
+        },
+        "phbsplCreateUnde": {
+          "name": "Create Undead",
+          "status": "done"
+        },
+        "phbsplCreateorDe": {
+          "name": "Create or Destroy Water",
+          "status": "done"
+        },
+        "phbsplCreation00": {
+          "name": "Creation",
+          "status": "done"
+        },
+        "phbsplCrownofMad": {
+          "name": "Crown of Madness",
+          "status": "done"
+        },
+        "phbsplCrusadersM": {
+          "name": "Crusader's Mantle",
+          "status": "done"
+        },
+        "phbsplCureWounds": {
+          "name": "Cure Wounds",
+          "status": "done"
+        },
+        "phbsplDancingLig": {
+          "name": "Dancing Lights",
+          "status": "done"
+        },
+        "phbsplDarkness00": {
+          "name": "Darkness",
+          "status": "done"
+        },
+        "phbsplDarkvision": {
+          "name": "Darkvision",
+          "status": "done"
+        },
+        "phbsplDaylight00": {
+          "name": "Daylight",
+          "status": "done"
+        },
+        "phbsplDeathWard0": {
+          "name": "Death Ward",
+          "status": "done"
+        },
+        "phbsplDelayedBla": {
+          "name": "Delayed Blast Fireball",
+          "status": "done"
+        },
+        "phbsplDemiplane0": {
+          "name": "Demiplane",
+          "status": "done"
+        },
+        "phbsplDestructiv": {
+          "name": "Destructive Wave",
+          "status": "done"
+        },
+        "phbsplDetectEvil": {
+          "name": "Detect Evil and Good",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplDetectMagi": {
+          "name": "Detect Magic",
+          "status": "done"
+        },
+        "phbsplDetectPois": {
+          "name": "Detect Poison and Disease",
+          "status": "done"
+        },
+        "phbsplDetectThou": {
+          "name": "Detect Thoughts",
+          "status": "done"
+        },
+        "phbsplDimensionD": {
+          "name": "Dimension Door",
+          "status": "done"
+        },
+        "phbsplDisguiseSe": {
+          "name": "Disguise Self",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbsplDisintegra": {
+          "name": "Disintegrate",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplDispelEvil": {
+          "name": "Dispel Evil and Good",
+          "status": "done"
+        },
+        "phbsplDispelMagi": {
+          "name": "Dispel Magic",
+          "status": "done"
+        },
+        "phbsplDissonantW": {
+          "name": "Dissonant Whispers",
+          "status": "done"
+        },
+        "phbsplDivination": {
+          "name": "Divination",
+          "status": "done"
+        },
+        "phbsplDivineFavo": {
+          "name": "Divine Favor",
+          "status": "done"
+        },
+        "phbsplDivineSmit": {
+          "name": "Divine Smite",
+          "status": "done"
+        },
+        "phbsplDivineWord": {
+          "name": "Divine Word",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplDominateBe": {
+          "name": "Dominate Beast",
+          "status": "done"
+        },
+        "phbsplDominateMo": {
+          "name": "Dominate Monster",
+          "status": "done"
+        },
+        "phbsplDominatePe": {
+          "name": "Dominate Person",
+          "status": "done"
+        },
+        "phbsplDragonsBre": {
+          "name": "Dragon's Breath",
+          "status": "done"
+        },
+        "phbsplDrawmijsIn": {
+          "name": "Drawmij's Instant Summons",
+          "status": "done"
+        },
+        "phbsplDream00000": {
+          "name": "Dream",
+          "status": "done"
+        },
+        "phbsplDruidcraft": {
+          "name": "Druidcraft",
+          "status": "done"
+        },
+        "phbsplEarthquake": {
+          "name": "Earthquake",
+          "status": "done"
+        },
+        "phbsplEldritchBl": {
+          "name": "Eldritch Blast",
+          "status": "done"
+        },
+        "phbsplElementalW": {
+          "name": "Elemental Weapon",
+          "status": "done"
+        },
+        "phbsplElementali": {
+          "name": "Elementalism",
+          "status": "done"
+        },
+        "phbsplEnhanceAbi": {
+          "name": "Enhance Ability",
+          "status": "done"
+        },
+        "phbsplEnlargeRed": {
+          "name": "Enlarge/Reduce",
+          "status": "done"
+        },
+        "phbsplEnsnaringS": {
+          "name": "Ensnaring Strike",
+          "status": "done"
+        },
+        "phbsplEntangle00": {
+          "name": "Entangle",
+          "status": "done"
+        },
+        "phbsplEnthrall00": {
+          "name": "Enthrall",
+          "status": "done"
+        },
+        "phbsplEtherealne": {
+          "name": "Etherealness",
+          "status": "done"
+        },
+        "phbsplEvardsBlac": {
+          "name": "Evard's Black Tentacles",
+          "status": "done"
+        },
+        "phbsplExpeditiou": {
+          "name": "Expeditious Retreat",
+          "status": "done"
+        },
+        "phbsplEyebite000": {
+          "name": "Eyebite",
+          "status": "done"
+        },
+        "phbsplFabricate0": {
+          "name": "Fabricate",
+          "status": "done"
+        },
+        "phbsplFaerieFire": {
+          "name": "Faerie Fire",
+          "status": "done"
+        },
+        "phbsplFalseLife0": {
+          "name": "False Life",
+          "status": "done"
+        },
+        "phbsplFear000000": {
+          "name": "Fear",
+          "status": "done"
+        },
+        "phbsplFeatherFal": {
+          "name": "Feather Fall",
+          "status": "done"
+        },
+        "phbsplFeignDeath": {
+          "name": "Feign Death",
+          "status": "done"
+        },
+        "phbsplFindFamili": {
+          "name": "Find Familiar",
+          "status": "done"
+        },
+        "phbsplFindSteed0": {
+          "name": "Find Steed",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplFindTraps0": {
+          "name": "Find Traps",
+          "status": "done"
+        },
+        "phbsplFindthePat": {
+          "name": "Find the Path",
+          "status": "done"
+        },
+        "phbsplFingerofDe": {
+          "name": "Finger of Death",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplFireBolt00": {
+          "name": "Fire Bolt",
+          "status": "done"
+        },
+        "phbsplFireShield": {
+          "name": "Fire Shield",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplFireStorm0": {
+          "name": "Fire Storm",
+          "status": "done"
+        },
+        "phbsplFireball00": {
+          "name": "Fireball",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbsplFlameBlade": {
+          "name": "Flame Blade",
+          "status": "done"
+        },
+        "phbsplFlameStrik": {
+          "name": "Flame Strike",
+          "status": "done"
+        },
+        "phbsplFlamingSph": {
+          "name": "Flaming Sphere",
+          "status": "done"
+        },
+        "phbsplFleshtoSto": {
+          "name": "Flesh to Stone",
+          "status": "done"
+        },
+        "phbsplFly0000000": {
+          "name": "Fly",
+          "status": "done"
+        },
+        "phbsplFogCloud00": {
+          "name": "Fog Cloud",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplForbiddanc": {
+          "name": "Forbiddance",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplForcecage0": {
+          "name": "Forcecage",
+          "status": "done"
+        },
+        "phbsplForesight0": {
+          "name": "Foresight",
+          "status": "done"
+        },
+        "phbsplFountofMoo": {
+          "name": "Fount of Moonlight",
+          "status": "done"
+        },
+        "phbsplFreedomofM": {
+          "name": "Freedom of Movement",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbsplFriends000": {
+          "name": "Friends",
+          "status": "done"
+        },
+        "phbsplGaseousFor": {
+          "name": "Gaseous Form",
+          "status": "done"
+        },
+        "phbsplGate000000": {
+          "name": "Gate",
+          "status": "done"
+        },
+        "phbsplGeas000000": {
+          "name": "Geas",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplGentleRepo": {
+          "name": "Gentle Repose",
+          "status": "done"
+        },
+        "phbsplGiantInsec": {
+          "name": "Giant Insect",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplGlibness00": {
+          "name": "Glibness",
+          "status": "done"
+        },
+        "phbsplGlobeofInv": {
+          "name": "Globe of Invulnerability",
+          "status": "done"
+        },
+        "phbsplGlyphofWar": {
+          "name": "Glyph of Warding",
+          "status": "done"
+        },
+        "phbsplGoodberry0": {
+          "name": "Goodberry",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplGraspingVi": {
+          "name": "Grasping Vine",
+          "status": "done"
+        },
+        "phbsplGrease0000": {
+          "name": "Grease",
+          "status": "done"
+        },
+        "phbsplGreaterInv": {
+          "name": "Greater Invisibility",
+          "status": "done"
+        },
+        "phbsplGreaterRes": {
+          "name": "Greater Restoration",
+          "status": "done"
+        },
+        "phbsplGuardianof": {
+          "name": "Guardian of Faith",
+          "status": "done"
+        },
+        "phbsplGuardsandW": {
+          "name": "Guards and Wards",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplGuidance00": {
+          "name": "Guidance",
+          "status": "done"
+        },
+        "phbsplGuidingBol": {
+          "name": "Guiding Bolt",
+          "status": "done"
+        },
+        "phbsplGustofWind": {
+          "name": "Gust of Wind",
+          "status": "done"
+        },
+        "phbsplHailofThor": {
+          "name": "Hail of Thorns",
+          "status": "done"
+        },
+        "phbsplHallow0000": {
+          "name": "Hallow",
+          "status": "done"
+        },
+        "phbsplHallucinat": {
+          "name": "Hallucinatory Terrain",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplHarm000000": {
+          "name": "Harm",
+          "status": "done"
+        },
+        "phbsplHaste00000": {
+          "name": "Haste",
+          "status": "done"
+        },
+        "phbsplHeal000000": {
+          "name": "Heal",
+          "status": "done"
+        },
+        "phbsplHealingWor": {
+          "name": "Healing Word",
+          "status": "done"
+        },
+        "phbsplHeatMetal0": {
+          "name": "Heat Metal",
+          "status": "done"
+        },
+        "phbsplHellishReb": {
+          "name": "Hellish Rebuke",
+          "status": "done"
+        },
+        "phbsplHeroesFeas": {
+          "name": "Heroes' Feast",
+          "status": "done"
+        },
+        "phbsplHeroism000": {
+          "name": "Heroism",
+          "status": "done"
+        },
+        "phbsplHex0000000": {
+          "name": "Hex",
+          "status": "done"
+        },
+        "phbsplHoldMonste": {
+          "name": "Hold Monster",
+          "status": "done"
+        },
+        "phbsplHoldPerson": {
+          "name": "Hold Person",
+          "status": "done"
+        },
+        "phbsplHolyAura00": {
+          "name": "Holy Aura",
+          "status": "done"
+        },
+        "phbsplHungerofHa": {
+          "name": "Hunger of Hadar",
+          "status": "done"
+        },
+        "phbsplHuntersMar": {
+          "name": "Hunter's Mark",
+          "status": "done"
+        },
+        "phbsplHypnoticPa": {
+          "name": "Hypnotic Pattern",
+          "status": "done"
+        },
+        "phbsplIceKnife00": {
+          "name": "Ice Knife",
+          "status": "done"
+        },
+        "phbsplIceStorm00": {
+          "name": "Ice Storm",
+          "status": "done"
+        },
+        "phbsplIdentify00": {
+          "name": "Identify",
+          "status": "done"
+        },
+        "phbsplIllusorySc": {
+          "name": "Illusory Script",
+          "status": "done"
+        },
+        "phbsplImprisonme": {
+          "name": "Imprisonment",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplIncendiary": {
+          "name": "Incendiary Cloud",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplInflictWou": {
+          "name": "Inflict Wounds",
+          "status": "done"
+        },
+        "phbsplInsectPlag": {
+          "name": "Insect Plague",
+          "status": "done"
+        },
+        "phbsplInvisibili": {
+          "name": "Invisibility",
+          "status": "done"
+        },
+        "phbsplJallarzisS": {
+          "name": "Jallarzi's Storm of Radiance",
+          "status": "done"
+        },
+        "phbsplJump000000": {
+          "name": "Jump",
+          "status": "done"
+        },
+        "phbsplKnock00000": {
+          "name": "Knock",
+          "status": "done"
+        },
+        "phbsplLegendLore": {
+          "name": "Legend Lore",
+          "status": "done"
+        },
+        "phbsplLeomundsSe": {
+          "name": "Leomund's Secret Chest",
+          "status": "done"
+        },
+        "phbsplLeomundsTi": {
+          "name": "Leomund's Tiny Hut",
+          "status": "done"
+        },
+        "phbsplLesserRest": {
+          "name": "Lesser Restoration",
+          "status": "done"
+        },
+        "phbsplLevitate00": {
+          "name": "Levitate",
+          "status": "done"
+        },
+        "phbsplLight00000": {
+          "name": "Light",
+          "status": "done"
+        },
+        "phbsplLightningA": {
+          "name": "Lightning Arrow",
+          "status": "done"
+        },
+        "phbsplLightningB": {
+          "name": "Lightning Bolt",
+          "status": "done"
+        },
+        "phbsplLocateAnim": {
+          "name": "Locate Animals or Plants",
+          "status": "done"
+        },
+        "phbsplLocateCrea": {
+          "name": "Locate Creature",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplLocateObje": {
+          "name": "Locate Object",
+          "status": "done"
+        },
+        "phbsplLongstride": {
+          "name": "Longstrider",
+          "status": "done"
+        },
+        "phbsplMageArmor0": {
+          "name": "Mage Armor",
+          "status": "done"
+        },
+        "phbsplMageHand00": {
+          "name": "Mage Hand",
+          "status": "done"
+        },
+        "phbsplMagicCircl": {
+          "name": "Magic Circle",
+          "status": "done"
+        },
+        "phbsplMagicJar00": {
+          "name": "Magic Jar",
+          "status": "done"
+        },
+        "phbsplMagicMissi": {
+          "name": "Magic Missile",
+          "status": "done"
+        },
+        "phbsplMagicMouth": {
+          "name": "Magic Mouth",
+          "status": "done"
+        },
+        "phbsplMagicWeapo": {
+          "name": "Magic Weapon",
+          "status": "done"
+        },
+        "phbsplMajorImage": {
+          "name": "Major Image",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplMassCureWo": {
+          "name": "Mass Cure Wounds",
+          "status": "done"
+        },
+        "phbsplMassHeal00": {
+          "name": "Mass Heal",
+          "status": "done"
+        },
+        "phbsplMassHealin": {
+          "name": "Mass Healing Word",
+          "status": "done"
+        },
+        "phbsplMassSugges": {
+          "name": "Mass Suggestion",
+          "status": "done"
+        },
+        "phbsplMaze000000": {
+          "name": "Maze",
+          "status": "done"
+        },
+        "phbsplMeldintoSt": {
+          "name": "Meld into Stone",
+          "status": "done"
+        },
+        "phbsplMelfsAcidA": {
+          "name": "Melf's Acid Arrow",
+          "status": "done"
+        },
+        "phbsplMending000": {
+          "name": "Mending",
+          "status": "done"
+        },
+        "phbsplMessage000": {
+          "name": "Message",
+          "status": "done"
+        },
+        "phbsplMeteorSwar": {
+          "name": "Meteor Swarm",
+          "status": "done"
+        },
+        "phbsplMindBlank0": {
+          "name": "Mind Blank",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplMindSliver": {
+          "name": "Mind Sliver",
+          "status": "done"
+        },
+        "phbsplMindSpike0": {
+          "name": "Mind Spike",
+          "status": "done"
+        },
+        "phbsplMinorIllus": {
+          "name": "Minor Illusion",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplMirageArca": {
+          "name": "Mirage Arcane",
+          "status": "done"
+        },
+        "phbsplMirrorImag": {
+          "name": "Mirror Image",
+          "status": "done"
+        },
+        "phbsplMislead000": {
+          "name": "Mislead",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplMistyStep0": {
+          "name": "Misty Step",
+          "status": "done"
+        },
+        "phbsplModifyMemo": {
+          "name": "Modify Memory",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplMoonbeam00": {
+          "name": "Moonbeam",
+          "status": "done"
+        },
+        "phbsplMoveEarth0": {
+          "name": "Move Earth",
+          "status": "done"
+        },
+        "phbsplNondetecti": {
+          "name": "Nondetection",
+          "status": "done"
+        },
+        "phbsplNystulsMag": {
+          "name": "Nystul's Magic Aura",
+          "status": "done"
+        },
+        "phbsplOtilukesFr": {
+          "name": "Otiluke's Freezing Sphere",
+          "status": "done"
+        },
+        "phbsplOtilukesRe": {
+          "name": "Otiluke's Resilient Sphere",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplOttosIrres": {
+          "name": "Otto's Irresistible Dance",
+          "status": "done"
+        },
+        "phbsplPasswall00": {
+          "name": "Passwall",
+          "status": "done"
+        },
+        "phbsplPasswithou": {
+          "name": "Pass without Trace",
+          "status": "done"
+        },
+        "phbsplPhantasmal": {
+          "name": "Phantasmal Killer",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbsplPhantomSte": {
+          "name": "Phantom Steed",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplPlanarAlly": {
+          "name": "Planar Ally",
+          "status": "done"
+        },
+        "phbsplPlanarBind": {
+          "name": "Planar Binding",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplPlaneShift": {
+          "name": "Plane Shift",
+          "status": "done"
+        },
+        "phbsplPlantGrowt": {
+          "name": "Plant Growth",
+          "status": "done"
+        },
+        "phbsplPoisonSpra": {
+          "name": "Poison Spray",
+          "status": "done"
+        },
+        "phbsplPolymorph0": {
+          "name": "Polymorph",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplPowerWordF": {
+          "name": "Power Word Fortify",
+          "status": "done"
+        },
+        "phbsplPowerWordH": {
+          "name": "Power Word Heal",
+          "status": "done"
+        },
+        "phbsplPowerWordK": {
+          "name": "Power Word Kill",
+          "status": "done"
+        },
+        "phbsplPowerWordS": {
+          "name": "Power Word Stun",
+          "status": "done"
+        },
+        "phbsplPrayerofHe": {
+          "name": "Prayer of Healing",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplPrestidigi": {
+          "name": "Prestidigitation",
+          "status": "done"
+        },
+        "phbsplPrismaticS": {
+          "name": "Prismatic Spray",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplPrismaticW": {
+          "name": "Prismatic Wall",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplProduceFla": {
+          "name": "Produce Flame",
+          "status": "done"
+        },
+        "phbsplProgrammed": {
+          "name": "Programmed Illusion",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplProjectIma": {
+          "name": "Project Image",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplProtection": {
+          "name": "Protection from Poison",
+          "status": "done"
+        },
+        "phbsplPurifyFood": {
+          "name": "Purify Food and Drink",
+          "status": "done"
+        },
+        "phbsplRaiseDead0": {
+          "name": "Raise Dead",
+          "status": "done"
+        },
+        "phbsplRarysTelep": {
+          "name": "Rary's Telepathic Bond",
+          "status": "done"
+        },
+        "phbsplRayofEnfee": {
+          "name": "Ray of Enfeeblement",
+          "status": "done"
+        },
+        "phbsplRayofFrost": {
+          "name": "Ray of Frost",
+          "status": "done"
+        },
+        "phbsplRayofSickn": {
+          "name": "Ray of Sickness",
+          "status": "done"
+        },
+        "phbsplRegenerate": {
+          "name": "Regenerate",
+          "status": "done"
+        },
+        "phbsplReincarnat": {
+          "name": "Reincarnate",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplRemoveCurs": {
+          "name": "Remove Curse",
+          "status": "done"
+        },
+        "phbsplResistance": {
+          "name": "Resistance",
+          "status": "done"
+        },
+        "phbsplResurrecti": {
+          "name": "Resurrection",
+          "status": "done"
+        },
+        "phbsplReverseGra": {
+          "name": "Reverse Gravity",
+          "status": "done"
+        },
+        "phbsplRevivify00": {
+          "name": "Revivify",
+          "status": "done"
+        },
+        "phbsplRopeTrick0": {
+          "name": "Rope Trick",
+          "status": "done"
+        },
+        "phbsplSacredFlam": {
+          "name": "Sacred Flame",
+          "status": "done"
+        },
+        "phbsplScorchingR": {
+          "name": "Scorching Ray",
+          "status": "done"
+        },
+        "phbsplScrying000": {
+          "name": "Scrying",
+          "status": "done"
+        },
+        "phbsplSearingSmi": {
+          "name": "Searing Smite",
+          "status": "done"
+        },
+        "phbsplSeeInvisib": {
+          "name": "See Invisibility",
+          "status": "done"
+        },
+        "phbsplSeeming000": {
+          "name": "Seeming",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplSending000": {
+          "name": "Sending",
+          "status": "done"
+        },
+        "phbsplSequester0": {
+          "name": "Sequester",
+          "status": "done"
+        },
+        "phbsplShapechang": {
+          "name": "Shapechange",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplShatter000": {
+          "name": "Shatter",
+          "status": "done"
+        },
+        "phbsplShield0000": {
+          "name": "Shield",
+          "status": "done"
+        },
+        "phbsplShieldofFa": {
+          "name": "Shield of Faith",
+          "status": "done"
+        },
+        "phbsplShillelagh": {
+          "name": "Shillelagh",
+          "status": "done"
+        },
+        "phbsplShiningSmi": {
+          "name": "Shining Smite",
+          "status": "done"
+        },
+        "phbsplShockingGr": {
+          "name": "Shocking Grasp",
+          "status": "done"
+        },
+        "phbsplSilence000": {
+          "name": "Silence",
+          "status": "done"
+        },
+        "phbsplSilentImag": {
+          "name": "Silent Image",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplSimulacrum": {
+          "name": "Simulacrum",
+          "status": "done"
+        },
+        "phbsplSleep00000": {
+          "name": "Sleep",
+          "status": "done"
+        },
+        "phbsplSleetStorm": {
+          "name": "Sleet Storm",
+          "status": "done"
+        },
+        "phbsplSlow000000": {
+          "name": "Slow",
+          "status": "done"
+        },
+        "phbsplSorcerousB": {
+          "name": "Sorcerous Burst",
+          "status": "done"
+        },
+        "phbsplSparetheDy": {
+          "name": "Spare the Dying",
+          "status": "done"
+        },
+        "phbsplSpeakwithA": {
+          "name": "Speak with Animals",
+          "status": "done"
+        },
+        "phbsplSpeakwithD": {
+          "name": "Speak with Dead",
+          "status": "done"
+        },
+        "phbsplSpeakwithP": {
+          "name": "Speak with Plants",
+          "status": "done"
+        },
+        "phbsplSpiderClim": {
+          "name": "Spider Climb",
+          "status": "done"
+        },
+        "phbsplSpikeGrowt": {
+          "name": "Spike Growth",
+          "status": "done"
+        },
+        "phbsplSpiritGuar": {
+          "name": "Spirit Guardians",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplSpiritualW": {
+          "name": "Spiritual Weapon",
+          "status": "done"
+        },
+        "phbsplStaggering": {
+          "name": "Staggering Smite",
+          "status": "done"
+        },
+        "phbsplStarryWisp": {
+          "name": "Starry Wisp",
+          "status": "done"
+        },
+        "phbsplSteelWindS": {
+          "name": "Steel Wind Strike",
+          "status": "done"
+        },
+        "phbsplStinkingCl": {
+          "name": "Stinking Cloud",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplStoneShape": {
+          "name": "Stone Shape",
+          "status": "done"
+        },
+        "phbsplStoneskin0": {
+          "name": "Stoneskin",
+          "status": "done"
+        },
+        "phbsplStormofVen": {
+          "name": "Storm of Vengeance",
+          "status": "done"
+        },
+        "phbsplSuggestion": {
+          "name": "Suggestion",
+          "status": "done"
+        },
+        "phbsplSummonAber": {
+          "name": "Summon Aberration",
+          "status": "done"
+        },
+        "phbsplSummonBeas": {
+          "name": "Summon Beast",
+          "status": "done"
+        },
+        "phbsplSummonCele": {
+          "name": "Summon Celestial",
+          "status": "done"
+        },
+        "phbsplSummonCons": {
+          "name": "Summon Construct",
+          "status": "done"
+        },
+        "phbsplSummonDrag": {
+          "name": "Summon Dragon",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplSummonElem": {
+          "name": "Summon Elemental",
+          "status": "done"
+        },
+        "phbsplSummonFey0": {
+          "name": "Summon Fey",
+          "status": "done"
+        },
+        "phbsplSummonFien": {
+          "name": "Summon Fiend",
+          "status": "done"
+        },
+        "phbsplSummonUnde": {
+          "name": "Summon Undead",
+          "status": "done"
+        },
+        "phbsplSunbeam000": {
+          "name": "Sunbeam",
+          "status": "done"
+        },
+        "phbsplSunburst00": {
+          "name": "Sunburst",
+          "status": "done"
+        },
+        "phbsplSwiftQuive": {
+          "name": "Swift Quiver",
+          "status": "done"
+        },
+        "phbsplSymbol0000": {
+          "name": "Symbol",
+          "status": "done"
+        },
+        "phbsplSynapticSt": {
+          "name": "Synaptic Static",
+          "status": "done"
+        },
+        "phbsplTashasBubb": {
+          "name": "Tasha's Bubbling Cauldron",
+          "status": "done"
+        },
+        "phbsplTashasHide": {
+          "name": "Tasha's Hideous Laughter",
+          "status": "done"
+        },
+        "phbsplTelekinesi": {
+          "name": "Telekinesis",
+          "status": "done"
+        },
+        "phbsplTelepathy0": {
+          "name": "Telepathy",
+          "status": "done"
+        },
+        "phbsplTeleport00": {
+          "name": "Teleport",
+          "status": "done"
+        },
+        "phbsplTeleportat": {
+          "name": "Teleportation Circle",
+          "status": "done"
+        },
+        "phbsplTensersFlo": {
+          "name": "Tenser's Floating Disk",
+          "status": "done"
+        },
+        "phbsplThaumaturg": {
+          "name": "Thaumaturgy",
+          "status": "done"
+        },
+        "phbsplThornWhip0": {
+          "name": "Thorn Whip",
+          "status": "done"
+        },
+        "phbsplThundercla": {
+          "name": "Thunderclap",
+          "status": "done"
+        },
+        "phbsplThunderous": {
+          "name": "Thunderous Smite",
+          "status": "done"
+        },
+        "phbsplThunderwav": {
+          "name": "Thunderwave",
+          "status": "done"
+        },
+        "phbsplTimeStop00": {
+          "name": "Time Stop",
+          "status": "done"
+        },
+        "phbsplTolltheDea": {
+          "name": "Toll the Dead",
+          "status": "done"
+        },
+        "phbsplTongues000": {
+          "name": "Tongues",
+          "status": "done"
+        },
+        "phbsplTransportv": {
+          "name": "Transport via Plants",
+          "status": "done"
+        },
+        "phbsplTreeStride": {
+          "name": "Tree Stride",
+          "status": "done"
+        },
+        "phbsplTruePolymo": {
+          "name": "True Polymorph",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "partial-fields"
+          ]
+        },
+        "phbsplTrueResurr": {
+          "name": "True Resurrection",
+          "status": "done"
+        },
+        "phbsplTrueSeeing": {
+          "name": "True Seeing",
+          "status": "done"
+        },
+        "phbsplTrueStrike": {
+          "name": "True Strike",
+          "status": "done"
+        },
+        "phbsplTsunami000": {
+          "name": "Tsunami",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplUnseenServ": {
+          "name": "Unseen Servant",
+          "status": "done"
+        },
+        "phbsplVampiricTo": {
+          "name": "Vampiric Touch",
+          "status": "done"
+        },
+        "phbsplViciousMoc": {
+          "name": "Vicious Mockery",
+          "status": "done"
+        },
+        "phbsplVitriolicS": {
+          "name": "Vitriolic Sphere",
+          "status": "done"
+        },
+        "phbsplWallofFire": {
+          "name": "Wall of Fire",
+          "status": "done"
+        },
+        "phbsplWallofForc": {
+          "name": "Wall of Force",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplWallofIce0": {
+          "name": "Wall of Ice",
+          "status": "done"
+        },
+        "phbsplWallofSton": {
+          "name": "Wall of Stone",
+          "status": "done"
+        },
+        "phbsplWallofThor": {
+          "name": "Wall of Thorns",
+          "status": "done"
+        },
+        "phbsplWardingBon": {
+          "name": "Warding Bond",
+          "status": "done"
+        },
+        "phbsplWaterBreat": {
+          "name": "Water Breathing",
+          "status": "done"
+        },
+        "phbsplWaterWalk0": {
+          "name": "Water Walk",
+          "status": "done"
+        },
+        "phbsplWeb0000000": {
+          "name": "Web",
+          "status": "done"
+        },
+        "phbsplWeird00000": {
+          "name": "Weird",
+          "status": "done"
+        },
+        "phbsplWindWalk00": {
+          "name": "Wind Walk",
+          "status": "done"
+        },
+        "phbsplWindWall00": {
+          "name": "Wind Wall",
+          "status": "done"
+        },
+        "phbsplWish000000": {
+          "name": "Wish",
+          "status": "done"
+        },
+        "phbsplWitchBolt0": {
+          "name": "Witch Bolt",
+          "status": "done"
+        },
+        "phbsplWordofRadi": {
+          "name": "Word of Radiance",
+          "status": "done"
+        },
+        "phbsplWordofReca": {
+          "name": "Word of Recall",
+          "status": "done"
+        },
+        "phbsplWrathfulSm": {
+          "name": "Wrathful Smite",
+          "status": "done"
+        },
+        "phbsplYolandesRe": {
+          "name": "Yolande's Regal Presence",
+          "status": "done"
+        },
+        "phbsplZoneofTrut": {
+          "name": "Zone of Truth",
+          "status": "done"
+        },
+        "phbswdMordenkain": {
+          "name": "Mordenkainen's Sword",
+          "status": "done"
+        },
+        "phbutlMagicalBer": {
+          "name": "Magical Berries",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        }
+      }
+    },
+    "equipment": {
+      "counts": {
+        "done": 258,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "1NwTdI5LHEH5WThq": {
+          "name": "Blanket",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "2nlARB78sJo8Z2W6": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "367bsHMaHI1II4k9": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "5KMKEV07I25SVth0": {
+          "name": "Rope",
+          "status": "done"
+        },
+        "5tEPJK0TLcjPvPNF": {
+          "name": "Waterskin",
+          "status": "done"
+        },
+        "67ScUFYRuMU0J2Wt": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "6SKwUOHlYMst7M2z": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "6iF0YQeRdYJMfPd7": {
+          "name": "Map or Scroll Case",
+          "status": "done"
+        },
+        "8dJcpxveaFEzjK5C": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "ABjsMdpDnWlkjbMq": {
+          "name": "Bedroll",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "D0567EygDF0Akvux": {
+          "name": "Parchment",
+          "status": "done"
+        },
+        "DKYzehYrMUKiFDxt": {
+          "name": "Hooded Lantern",
+          "status": "done"
+        },
+        "EGuDt2xpscYtalmV": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "Ekz3r0UKJ261oBJj": {
+          "name": "Lamp",
+          "status": "done"
+        },
+        "GDF2kmAUO8B5UEEJ": {
+          "name": "Bell",
+          "status": "done"
+        },
+        "I6wPnS0Z1qcpXjdL": {
+          "name": "Parchment",
+          "status": "done"
+        },
+        "It6m0vGGZwCf9E7r": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "JpE7eqjwXw95Sai5": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "KH8g5hD7Q6ZX1YqV": {
+          "name": "Bedroll",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "KUlBAAjJ9KmOCSsC": {
+          "name": "Lamp",
+          "status": "done"
+        },
+        "KZUoiZrigDbovEu7": {
+          "name": "Bullseye Lantern",
+          "status": "done"
+        },
+        "KbVt56CK4ud3FUk3": {
+          "name": "Ball Bearings",
+          "status": "done"
+        },
+        "LfDewuKszszreg6i": {
+          "name": "Rope",
+          "status": "done"
+        },
+        "LuLBFWwxjbNKU9FF": {
+          "name": "Waterskin",
+          "status": "done"
+        },
+        "NmDigoAOjCENDrea": {
+          "name": "Bell",
+          "status": "done"
+        },
+        "PKHfz87DirOHUBHn": {
+          "name": "Torch",
+          "status": "done"
+        },
+        "Qgekp4euuB5S9tpe": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "QjcMSfmrMwjPoWKn": {
+          "name": "Crowbar",
+          "status": "done"
+        },
+        "RqrWyXa9XkriaxTP": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "SKDkrz7KSUIfOnHE": {
+          "name": "Map or Scroll Case",
+          "status": "done"
+        },
+        "SMj5QHHkDCdvkx35": {
+          "name": "Lamp",
+          "status": "done"
+        },
+        "SoNpADeVEx2DDZgB": {
+          "name": "Mirror",
+          "status": "done"
+        },
+        "UEH4xJlj50S9ztbH": {
+          "name": "Ink",
+          "status": "done"
+        },
+        "UOiM3icOTVhR3llN": {
+          "name": "Waterskin",
+          "status": "done"
+        },
+        "UPfmTzNgqi9QblZR": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "Ur2LYFqSdOgeWWF0": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "VczW1tStT5y7No3b": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "X5XgogJLLydoKdrJ": {
+          "name": "Waterskin",
+          "status": "done"
+        },
+        "YAXBQxHMEtJx6OuQ": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "aWEY8Xh0wfn69Q1w": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "etKzfLUMWikSsi3R": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "gHOs5HRZJdnUwfng": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "gYKSyS7STTresmnS": {
+          "name": "Torch",
+          "status": "done"
+        },
+        "iYwrPPLmuVD9eqfa": {
+          "name": "Caltrops",
+          "status": "done"
+        },
+        "jLcAY4Oph8ZEniG2": {
+          "name": "Robe",
+          "status": "done"
+        },
+        "llmXULupnKVHUGuE": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "nFFc8hnpFeiIhQWa": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "nshr9PBVyB03T7wB": {
+          "name": "Holy Water",
+          "status": "done"
+        },
+        "oQRUfRQQjsMMXJhD": {
+          "name": "Costume",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbImprovisedWea": {
+          "name": "Improvised Weapon",
+          "status": "done"
+        },
+        "phbStarMapBoundI": {
+          "name": "Ebony-bound Atlas",
+          "status": "done"
+        },
+        "phbStarMapCrysta": {
+          "name": "Engraved Crystal",
+          "status": "done"
+        },
+        "phbStarMapGlassD": {
+          "name": "Etched Glass Disk",
+          "status": "done"
+        },
+        "phbStarMapOwlbea": {
+          "name": "Tooled Owlbear Hide",
+          "status": "done"
+        },
+        "phbStarMapScroll": {
+          "name": "Constellations Scroll",
+          "status": "done"
+        },
+        "phbStarMapStoneT": {
+          "name": "Stone Tablet",
+          "status": "done"
+        },
+        "phbUnarmedStrike": {
+          "name": "Unarmed Strike",
+          "status": "done"
+        },
+        "phbWaterpint0000": {
+          "name": "Water (Pint)",
+          "status": "done"
+        },
+        "phbafcCrystal000": {
+          "name": "Crystal",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbafcOrb0000000": {
+          "name": "Orb",
+          "status": "done"
+        },
+        "phbafcRod0000000": {
+          "name": "Rod",
+          "status": "done"
+        },
+        "phbafcStaffalsoa": {
+          "name": "Staff",
+          "status": "done"
+        },
+        "phbafcWand000000": {
+          "name": "Wand",
+          "status": "done"
+        },
+        "phbagAcid0000000": {
+          "name": "Acid",
+          "status": "done"
+        },
+        "phbagAlchemistsF": {
+          "name": "Alchemist's Fire",
+          "status": "done"
+        },
+        "phbagAmmunitionV": {
+          "name": "Ammunition (Varies)",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagAntitoxin00": {
+          "name": "Antitoxin",
+          "status": "done"
+        },
+        "phbagArcaneFocus": {
+          "name": "Arcane Focus (Varies)",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagBackpack000": {
+          "name": "Backpack",
+          "status": "done"
+        },
+        "phbagBallBearing": {
+          "name": "Ball Bearings",
+          "status": "done"
+        },
+        "phbagBarrel00000": {
+          "name": "Barrel",
+          "status": "done"
+        },
+        "phbagBasket00000": {
+          "name": "Basket",
+          "status": "done"
+        },
+        "phbagBedroll0000": {
+          "name": "Bedroll",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbagBell0000000": {
+          "name": "Bell",
+          "status": "done"
+        },
+        "phbagBlanket0000": {
+          "name": "Blanket",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback"
+          ]
+        },
+        "phbagBlockandTac": {
+          "name": "Block and Tackle",
+          "status": "done"
+        },
+        "phbagBook0000000": {
+          "name": "Book",
+          "status": "done"
+        },
+        "phbagBottleGlass": {
+          "name": "Bottle, Glass",
+          "status": "done"
+        },
+        "phbagBucket00000": {
+          "name": "Bucket",
+          "status": "done"
+        },
+        "phbagBurglarsPac": {
+          "name": "Burglar's Pack",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagCaltrops000": {
+          "name": "Caltrops",
+          "status": "done"
+        },
+        "phbagCandle00000": {
+          "name": "Candle",
+          "status": "done"
+        },
+        "phbagCantripScro": {
+          "name": "Spell Scroll, Cantrip",
+          "status": "done"
+        },
+        "phbagCaseCrossbo": {
+          "name": "Case, Crossbow Bolt",
+          "status": "done"
+        },
+        "phbagCaseMaporSc": {
+          "name": "Case, Map or Scroll",
+          "status": "done"
+        },
+        "phbagChain000000": {
+          "name": "Chain",
+          "status": "done"
+        },
+        "phbagChest000000": {
+          "name": "Chest",
+          "status": "done"
+        },
+        "phbagClimbersKit": {
+          "name": "Climber's Kit",
+          "status": "done"
+        },
+        "phbagClothesFine": {
+          "name": "Clothes, Fine",
+          "status": "done"
+        },
+        "phbagClothesTrav": {
+          "name": "Clothes, Traveler's",
+          "status": "done"
+        },
+        "phbagComponentPo": {
+          "name": "Component Pouch",
+          "status": "done"
+        },
+        "phbagCostume0000": {
+          "name": "Costume",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbagCrowbar0000": {
+          "name": "Crowbar",
+          "status": "done"
+        },
+        "phbagDiplomatsPa": {
+          "name": "Diplomat's Pack",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagDruidicFocu": {
+          "name": "Druidic Focus (Varies)",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagDungeoneers": {
+          "name": "Dungeoneer's Pack",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagEntertainer": {
+          "name": "Entertainer's Pack",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagExplorersPa": {
+          "name": "Explorer's Pack",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbagFlask000000": {
+          "name": "Flask",
+          "status": "done"
+        },
+        "phbagGrapplingHo": {
+          "name": "Grappling Hook",
+          "status": "done"
+        },
+        "phbagHealersKit0": {
+          "name": "Healer's Kit",
+          "status": "done"
+        },
+        "phbagHolySymbolV": {
+          "name": "Holy Symbol (Varies)",
+          "status": "done"
+        },
+        "phbagHolyWater00": {
+          "name": "Holy Water",
+          "status": "done"
+        },
+        "phbagHuntingTrap": {
+          "name": "Hunting Trap",
+          "status": "done"
+        },
+        "phbagInk00000000": {
+          "name": "Ink",
+          "status": "done"
+        },
+        "phbagInkPen00000": {
+          "name": "Ink Pen",
+          "status": "done"
+        },
+        "phbagJug00000000": {
+          "name": "Jug",
+          "status": "done"
+        },
+        "phbagLadder00000": {
+          "name": "Ladder",
+          "status": "done"
+        },
+        "phbagLamp0000000": {
+          "name": "Lamp",
+          "status": "done"
+        },
+        "phbagLanternBull": {
+          "name": "Lantern, Bullseye",
+          "status": "done"
+        },
+        "phbagLanternHood": {
+          "name": "Lantern, Hooded",
+          "status": "done"
+        },
+        "phbagLock0000000": {
+          "name": "Lock",
+          "status": "done"
+        },
+        "phbagMagnifyingG": {
+          "name": "Magnifying Glass",
+          "status": "done"
+        },
+        "phbagManacles000": {
+          "name": "Manacles",
+          "status": "done"
+        },
+        "phbagMap00000000": {
+          "name": "Map",
+          "status": "done"
+        },
+        "phbagMirror00000": {
+          "name": "Mirror",
+          "status": "done"
+        },
+        "phbagNet00000000": {
+          "name": "Net",
+          "status": "done"
+        },
+        "phbagOil00000000": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "phbagPaper000000": {
+          "name": "Paper",
+          "status": "done"
+        },
+        "phbagParchment00": {
+          "name": "Parchment",
+          "status": "done"
+        },
+        "phbagPerfume0000": {
+          "name": "Perfume",
+          "status": "done"
+        },
+        "phbagPoisonBasic": {
+          "name": "Poison, Basic",
+          "status": "done"
+        },
+        "phbagPole0000000": {
+          "name": "Pole",
+          "status": "done"
+        },
+        "phbagPotIron0000": {
+          "name": "Pot, Iron",
+          "status": "done"
+        },
+        "phbagPotionofHea": {
+          "name": "Potion of Healing",
+          "status": "done"
+        },
+        "phbagPouch000000": {
+          "name": "Pouch",
+          "status": "done"
+        },
+        "phbagPriestsPack": {
+          "name": "Priest's Pack",
+          "status": "done"
+        },
+        "phbagQuiver00000": {
+          "name": "Quiver",
+          "status": "done"
+        },
+        "phbagRamPortable": {
+          "name": "Ram, Portable",
+          "status": "done"
+        },
+        "phbagRations0000": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "phbagRobe0000000": {
+          "name": "Robe",
+          "status": "done"
+        },
+        "phbagRope0000000": {
+          "name": "Rope",
+          "status": "done"
+        },
+        "phbagSack0000000": {
+          "name": "Sack",
+          "status": "done"
+        },
+        "phbagScholarsPac": {
+          "name": "Scholar's Pack",
+          "status": "done"
+        },
+        "phbagShovel00000": {
+          "name": "Shovel",
+          "status": "done"
+        },
+        "phbagSignalWhist": {
+          "name": "Signal Whistle",
+          "status": "done"
+        },
+        "phbagSpellScroll": {
+          "name": "Spell Scroll, Level 1",
+          "status": "done"
+        },
+        "phbagSpikesIron0": {
+          "name": "Spikes, Iron",
+          "status": "done"
+        },
+        "phbagSpyglass100": {
+          "name": "Spyglass",
+          "status": "done"
+        },
+        "phbagString00000": {
+          "name": "String",
+          "status": "done"
+        },
+        "phbagTent0000000": {
+          "name": "Tent",
+          "status": "done"
+        },
+        "phbagTinderbox00": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "phbagTorch000000": {
+          "name": "Torch",
+          "status": "done"
+        },
+        "phbagVial0000000": {
+          "name": "Vial",
+          "status": "done"
+        },
+        "phbagWaterskin00": {
+          "name": "Waterskin",
+          "status": "done"
+        },
+        "phbamoArrows0000": {
+          "name": "Arrows",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbamoBolts00000": {
+          "name": "Bolts",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbamoBulletsFir": {
+          "name": "Bullets, Firearm",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbamoBulletsSli": {
+          "name": "Bullets, Sling",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbamoNeedles000": {
+          "name": "Needles",
+          "status": "done"
+        },
+        "phbarmBreastplat": {
+          "name": "Breastplate",
+          "status": "done"
+        },
+        "phbarmChainMail0": {
+          "name": "Chain Mail",
+          "status": "done"
+        },
+        "phbarmChainShirt": {
+          "name": "Chain Shirt",
+          "status": "done"
+        },
+        "phbarmHalfPlateA": {
+          "name": "Half Plate Armor",
+          "status": "done"
+        },
+        "phbarmHideArmor0": {
+          "name": "Hide Armor",
+          "status": "done"
+        },
+        "phbarmLeatherArm": {
+          "name": "Leather Armor",
+          "status": "done"
+        },
+        "phbarmPaddedArmo": {
+          "name": "Padded Armor",
+          "status": "done"
+        },
+        "phbarmPlateArmor": {
+          "name": "Plate Armor",
+          "status": "done"
+        },
+        "phbarmRingMail00": {
+          "name": "Ring Mail",
+          "status": "done"
+        },
+        "phbarmScaleMail0": {
+          "name": "Scale Mail",
+          "status": "done"
+        },
+        "phbarmShield0000": {
+          "name": "Shield",
+          "status": "done"
+        },
+        "phbarmSplintArmo": {
+          "name": "Splint Armor",
+          "status": "done"
+        },
+        "phbarmStuddedLea": {
+          "name": "Studded Leather Armor",
+          "status": "done"
+        },
+        "phbdfcSprigofmis": {
+          "name": "Sprig of mistletoe",
+          "status": "done"
+        },
+        "phbdfcWoodenstaf": {
+          "name": "Wooden staff",
+          "status": "done"
+        },
+        "phbdfcYewwand000": {
+          "name": "Yew wand",
+          "status": "done"
+        },
+        "phbgstDice000000": {
+          "name": "Dice",
+          "status": "done"
+        },
+        "phbgstDragonches": {
+          "name": "Dragonchess",
+          "status": "done"
+        },
+        "phbgstPlayingcar": {
+          "name": "Playing Cards",
+          "status": "done"
+        },
+        "phbgstThreedrago": {
+          "name": "Three-dragon ante",
+          "status": "done"
+        },
+        "phbhsyAmuletworn": {
+          "name": "Amulet",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbhsyEmblemborn": {
+          "name": "Emblem",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbhsyReliquaryh": {
+          "name": "Reliquary",
+          "status": "done"
+        },
+        "phbmusBagpipes00": {
+          "name": "Bagpipes",
+          "status": "done"
+        },
+        "phbmusDrum000000": {
+          "name": "Drum",
+          "status": "done"
+        },
+        "phbmusDulcimer00": {
+          "name": "Dulcimer",
+          "status": "done"
+        },
+        "phbmusFlute00000": {
+          "name": "Flute",
+          "status": "done"
+        },
+        "phbmusHorn000000": {
+          "name": "Horn",
+          "status": "done"
+        },
+        "phbmusLute000000": {
+          "name": "Lute",
+          "status": "done"
+        },
+        "phbmusLyre000000": {
+          "name": "Lyre",
+          "status": "done"
+        },
+        "phbmusPanflute00": {
+          "name": "Pan Flute",
+          "status": "done"
+        },
+        "phbmusShawm00000": {
+          "name": "Shawm",
+          "status": "done"
+        },
+        "phbmusViol000000": {
+          "name": "Viol",
+          "status": "done"
+        },
+        "phbtulAlchemists": {
+          "name": "Alchemist's Supplies",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulBrewersSup": {
+          "name": "Brewer's Supplies",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulCalligraph": {
+          "name": "Calligrapher's Supplies",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulCarpenters": {
+          "name": "Carpenter's Tools",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulCartograph": {
+          "name": "Cartographer's Tools",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulCobblersTo": {
+          "name": "Cobbler's Tools",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulCooksUtens": {
+          "name": "Cook's Utensils",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulDisguiseKi": {
+          "name": "Disguise Kit",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtulForgeryKit": {
+          "name": "Forgery Kit",
+          "status": "done"
+        },
+        "phbtulGlassblowe": {
+          "name": "Glassblower's Tools",
+          "status": "done"
+        },
+        "phbtulHerbalismK": {
+          "name": "Herbalism Kit",
+          "status": "done"
+        },
+        "phbtulJewelersTo": {
+          "name": "Jeweler's Tools",
+          "status": "done"
+        },
+        "phbtulLeatherwor": {
+          "name": "Leatherworker's Tools",
+          "status": "done"
+        },
+        "phbtulMasonsTool": {
+          "name": "Mason's Tools",
+          "status": "done"
+        },
+        "phbtulNavigators": {
+          "name": "Navigator's Tools",
+          "status": "done"
+        },
+        "phbtulPaintersSu": {
+          "name": "Painter's Supplies",
+          "status": "done"
+        },
+        "phbtulPoisonersK": {
+          "name": "Poisoner's Kit",
+          "status": "done"
+        },
+        "phbtulPottersToo": {
+          "name": "Potter's Tools",
+          "status": "done"
+        },
+        "phbtulSmithsTool": {
+          "name": "Smith's Tools",
+          "status": "done"
+        },
+        "phbtulThievesToo": {
+          "name": "Thieves' Tools",
+          "status": "done"
+        },
+        "phbtulTinkersToo": {
+          "name": "Tinker's Tools",
+          "status": "done"
+        },
+        "phbtulWeaversToo": {
+          "name": "Weaver's Tools",
+          "status": "done"
+        },
+        "phbtulWoodcarver": {
+          "name": "Woodcarver's Tools",
+          "status": "done"
+        },
+        "phbwepBattleaxe0": {
+          "name": "Battleaxe",
+          "status": "done"
+        },
+        "phbwepBlowgun000": {
+          "name": "Blowgun",
+          "status": "done"
+        },
+        "phbwepClub000000": {
+          "name": "Club",
+          "status": "done"
+        },
+        "phbwepDagger0000": {
+          "name": "Dagger",
+          "status": "done"
+        },
+        "phbwepDart000000": {
+          "name": "Dart",
+          "status": "done"
+        },
+        "phbwepFlail00000": {
+          "name": "Flail",
+          "status": "done"
+        },
+        "phbwepGlaive0000": {
+          "name": "Glaive",
+          "status": "done"
+        },
+        "phbwepGreataxe00": {
+          "name": "Greataxe",
+          "status": "done"
+        },
+        "phbwepGreatclub0": {
+          "name": "Greatclub",
+          "status": "done"
+        },
+        "phbwepGreatsword": {
+          "name": "Greatsword",
+          "status": "done"
+        },
+        "phbwepHalberd000": {
+          "name": "Halberd",
+          "status": "done"
+        },
+        "phbwepHandCrossb": {
+          "name": "Hand Crossbow",
+          "status": "done"
+        },
+        "phbwepHandaxe000": {
+          "name": "Handaxe",
+          "status": "done"
+        },
+        "phbwepHeavyCross": {
+          "name": "Heavy Crossbow",
+          "status": "done"
+        },
+        "phbwepJavelin000": {
+          "name": "Javelin",
+          "status": "done"
+        },
+        "phbwepLance00000": {
+          "name": "Lance",
+          "status": "done"
+        },
+        "phbwepLightCross": {
+          "name": "Light Crossbow",
+          "status": "done"
+        },
+        "phbwepLightHamme": {
+          "name": "Light Hammer",
+          "status": "done"
+        },
+        "phbwepLongbow000": {
+          "name": "Longbow",
+          "status": "done"
+        },
+        "phbwepLongsword0": {
+          "name": "Longsword",
+          "status": "done"
+        },
+        "phbwepMace000000": {
+          "name": "Mace",
+          "status": "done"
+        },
+        "phbwepMaul000000": {
+          "name": "Maul",
+          "status": "done"
+        },
+        "phbwepMorningsta": {
+          "name": "Morningstar",
+          "status": "done"
+        },
+        "phbwepMusket0000": {
+          "name": "Musket",
+          "status": "done"
+        },
+        "phbwepPike000000": {
+          "name": "Pike",
+          "status": "done"
+        },
+        "phbwepPistol0000": {
+          "name": "Pistol",
+          "status": "done"
+        },
+        "phbwepQuartersta": {
+          "name": "Quarterstaff",
+          "status": "done"
+        },
+        "phbwepRapier0000": {
+          "name": "Rapier",
+          "status": "done"
+        },
+        "phbwepScimitar00": {
+          "name": "Scimitar",
+          "status": "done"
+        },
+        "phbwepShortbow00": {
+          "name": "Shortbow",
+          "status": "done"
+        },
+        "phbwepShortsword": {
+          "name": "Shortsword",
+          "status": "done"
+        },
+        "phbwepSickle0000": {
+          "name": "Sickle",
+          "status": "done"
+        },
+        "phbwepSling00000": {
+          "name": "Sling",
+          "status": "done"
+        },
+        "phbwepSpear00000": {
+          "name": "Spear",
+          "status": "done"
+        },
+        "phbwepTrident000": {
+          "name": "Trident",
+          "status": "done"
+        },
+        "phbwepWarPick000": {
+          "name": "War Pick",
+          "status": "done"
+        },
+        "phbwepWarhammer0": {
+          "name": "Warhammer",
+          "status": "done"
+        },
+        "phbwepWhip000000": {
+          "name": "Whip",
+          "status": "done"
+        },
+        "phiPN9UzkXk3i5xh": {
+          "name": "Book",
+          "status": "done"
+        },
+        "pjxpIVbJEfOvM240": {
+          "name": "Fine Clothes",
+          "status": "done"
+        },
+        "q6nVEb4XnTWxqA81": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "rIuY5ZDJh6ctfUwG": {
+          "name": "Tinderbox",
+          "status": "done"
+        },
+        "rZATMqE6y9uD3uzz": {
+          "name": "Paper",
+          "status": "done"
+        },
+        "rvz6gQc3OcOMgIQz": {
+          "name": "Crowbar",
+          "status": "done"
+        },
+        "rwITntQ6OAy0neX8": {
+          "name": "Oil",
+          "status": "done"
+        },
+        "ts2DfyhdfsR092Td": {
+          "name": "Candle",
+          "status": "done"
+        },
+        "uBvsyY44RP4LJLzp": {
+          "name": "Ink Pen",
+          "status": "done"
+        },
+        "vi0j4PYnO596a2L1": {
+          "name": "Ink",
+          "status": "done"
+        },
+        "x8jC9e00t4cUYiKR": {
+          "name": "Rope",
+          "status": "done"
+        },
+        "x9BzTUcsOj6K6OJE": {
+          "name": "Ink Pen",
+          "status": "done"
+        },
+        "xP6OWuEaxQbDUfJV": {
+          "name": "Rations",
+          "status": "done"
+        },
+        "yoRKNd2QddQp1XuX": {
+          "name": "Perfume",
+          "status": "done"
+        }
+      }
+    },
+    "tables": {
+      "counts": {
+        "done": 27,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "phbChaoticTraits": {
+          "name": "Chaotic Traits",
+          "status": "done"
+        },
+        "phbCharismaDescr": {
+          "name": "Charisma",
+          "status": "done"
+        },
+        "phbConstitutionD": {
+          "name": "Constitution",
+          "status": "done"
+        },
+        "phbDexterityDesc": {
+          "name": "Dexterity",
+          "status": "done"
+        },
+        "phbElvenLineage0": {
+          "name": "Elven Lineage",
+          "status": "done"
+        },
+        "phbEvilTraits000": {
+          "name": "Evil Traits",
+          "status": "done"
+        },
+        "phbFeywildGifts0": {
+          "name": "Feywild Gifts",
+          "status": "done"
+        },
+        "phbFiendishLegac": {
+          "name": "Fiendish Legacy",
+          "status": "done"
+        },
+        "phbGnomishLineag": {
+          "name": "Gnomish Lineage",
+          "status": "done"
+        },
+        "phbGoodTraits000": {
+          "name": "Good Traits",
+          "status": "done"
+        },
+        "phbIntelligenceD": {
+          "name": "Intelligence",
+          "status": "done"
+        },
+        "phbLawfulTraits0": {
+          "name": "Lawful Traits",
+          "status": "done"
+        },
+        "phbManifestation": {
+          "name": "Manifestations of Order",
+          "status": "done"
+        },
+        "phbNeutralTraits": {
+          "name": "Neutral Traits",
+          "status": "done"
+        },
+        "phbPrismaticLaye": {
+          "name": "Prismatic Layers",
+          "status": "done"
+        },
+        "phbPrismaticRays": {
+          "name": "Prismatic Rays",
+          "status": "done"
+        },
+        "phbStandardLangu": {
+          "name": "Standard Languages",
+          "status": "done"
+        },
+        "phbStarMapForms0": {
+          "name": "Star Map Forms",
+          "status": "done"
+        },
+        "phbStartingTrink": {
+          "name": "Trinkets",
+          "status": "done"
+        },
+        "phbStrengthDescr": {
+          "name": "Strength",
+          "status": "done"
+        },
+        "phbSublanguageTa": {
+          "name": "Sub-Languages Table",
+          "status": "done"
+        },
+        "phbWildMagicSurg": {
+          "name": "Wild Magic Surge",
+          "status": "done"
+        },
+        "phbWisdomDescrip": {
+          "name": "Wisdom",
+          "status": "done"
+        },
+        "phbgenCardinalDi": {
+          "name": "Cardinal Directions",
+          "status": "done"
+        },
+        "phbsplConfusionB": {
+          "name": "Confusion Behavior",
+          "status": "done"
+        },
+        "phbsplReincarnat": {
+          "name": "Reincarnated Species",
+          "status": "done"
+        },
+        "phbsplTeleportMi": {
+          "name": "Teleport Mishap",
+          "status": "done"
+        }
+      }
+    },
+    "effects": {
+      "counts": {
+        "done": 24,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "mhpftrAC10000000": {
+          "name": "AC +1",
+          "status": "done"
+        },
+        "mhpftrAC10000002": {
+          "name": "AC +10",
+          "status": "done"
+        },
+        "mhpftrAC11000000": {
+          "name": "AC +11",
+          "status": "done"
+        },
+        "mhpftrAC12000000": {
+          "name": "AC +12",
+          "status": "done"
+        },
+        "mhpftrAC20000000": {
+          "name": "AC +2",
+          "status": "done"
+        },
+        "mhpftrAC30000000": {
+          "name": "AC +3",
+          "status": "done"
+        },
+        "mhpftrAC40000000": {
+          "name": "AC +4",
+          "status": "done"
+        },
+        "mhpftrAC50000000": {
+          "name": "AC +5",
+          "status": "done"
+        },
+        "mhpftrAC60000000": {
+          "name": "AC +6",
+          "status": "done"
+        },
+        "mhpftrAC70000000": {
+          "name": "AC +7",
+          "status": "done"
+        },
+        "mhpftrAC80000000": {
+          "name": "AC +8",
+          "status": "done"
+        },
+        "mhpftrAC90000000": {
+          "name": "AC +9",
+          "status": "done"
+        },
+        "phbeffAuraLife00": {
+          "name": "Aura of Life",
+          "status": "done"
+        },
+        "phbeffAuraPurity": {
+          "name": "Aura of Purity",
+          "status": "done"
+        },
+        "phbeffBreWeapAci": {
+          "name": "Acid Breath Weapon",
+          "status": "done"
+        },
+        "phbeffBreWeapCol": {
+          "name": "Cold Breath Weapon",
+          "status": "done"
+        },
+        "phbeffBreWeapFir": {
+          "name": "Fire Breath Weapon",
+          "status": "done"
+        },
+        "phbeffBreWeapLig": {
+          "name": "Lightning Breath Weapon",
+          "status": "done"
+        },
+        "phbeffBreWeapPoi": {
+          "name": "Poison Breath Weapon",
+          "status": "done"
+        },
+        "phbeffCirclesPow": {
+          "name": "Circle's Power",
+          "status": "done"
+        },
+        "phbeffCrusadersM": {
+          "name": "Crusader’s Mantle",
+          "status": "done"
+        },
+        "phbeffFlyingStee": {
+          "name": "Flying Steed",
+          "status": "done"
+        },
+        "phbeffSensesOver": {
+          "name": "Senses Overwhelmed",
+          "status": "done"
+        },
+        "phbeffSilenced00": {
+          "name": "Silenced",
+          "status": "done"
+        }
+      }
+    },
+    "actors": {
+      "counts": {
+        "total": 146,
+        "done": 146,
+        "reused_exact": 0,
+        "reused_needs_review": 0,
+        "untranslated": 0
+      },
+      "entries": {
+        "VBTtG9kjHNQstG0a": {
+          "name": "Airship",
+          "status": "done"
+        },
+        "phbBeastoftheLan": {
+          "name": "Beast of the Land",
+          "status": "done"
+        },
+        "phbBeastoftheSea": {
+          "name": "Beast of the Sea",
+          "status": "done"
+        },
+        "phbBeastoftheSky": {
+          "name": "Beast of the Sky",
+          "status": "done"
+        },
+        "phbConjuredEarth": {
+          "name": "Conjured Earth Elemental",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbConjuredFireE": {
+          "name": "Conjured Fire Elemental",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbConjuredWater": {
+          "name": "Conjured Water Elemental",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbDuplicate0000": {
+          "name": "Duplicate",
+          "status": "done"
+        },
+        "phbInvisibleSens": {
+          "name": "Invisible Sensor",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbSpectralAnima": {
+          "name": "Conjured Animals",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbabsBeholderki": {
+          "name": "Beholderkin Spirit",
+          "status": "done"
+        },
+        "phbabsMindFlayer": {
+          "name": "Mind Flayer Spirit",
+          "status": "done"
+        },
+        "phbabsSlaadSpiri": {
+          "name": "Slaad Spirit",
+          "status": "done"
+        },
+        "phbbesBestialAir": {
+          "name": "Bestial Air Spirit",
+          "status": "done"
+        },
+        "phbbesBestialLan": {
+          "name": "Bestial Land Spirit",
+          "status": "done"
+        },
+        "phbbesBestialWat": {
+          "name": "Bestial Water Spirit",
+          "status": "done"
+        },
+        "phbcesAngelSpiri": {
+          "name": "Avenger Spirit",
+          "status": "done"
+        },
+        "phbcesDefenderSp": {
+          "name": "Defender Spirit",
+          "status": "done"
+        },
+        "phbcosClayConstr": {
+          "name": "Clay Construct Spirit",
+          "status": "done"
+        },
+        "phbcosMetalConst": {
+          "name": "Metal Construct Spirit",
+          "status": "done"
+        },
+        "phbcosStoneConst": {
+          "name": "Stone Construct Spirit",
+          "status": "done"
+        },
+        "phbelsAirElement": {
+          "name": "Air Elemental Spirit",
+          "status": "done"
+        },
+        "phbelsEarthEleme": {
+          "name": "Earth Elemental Spirit",
+          "status": "done"
+        },
+        "phbelsFireElemen": {
+          "name": "Fire Elemental Spirit",
+          "status": "done"
+        },
+        "phbelsFumingFeyS": {
+          "name": "Fuming Fey Spirit",
+          "status": "done"
+        },
+        "phbelsMirthfulFe": {
+          "name": "Mirthful Fey Spirit",
+          "status": "done"
+        },
+        "phbelsTricksyFey": {
+          "name": "Tricksy Fey Spirit",
+          "status": "done"
+        },
+        "phbelsWaterEleme": {
+          "name": "Water Elemental Spirit",
+          "status": "done"
+        },
+        "phbfisDemonSpiri": {
+          "name": "Demon Spirit",
+          "status": "done"
+        },
+        "phbfisDevilSpiri": {
+          "name": "Devil Spirit",
+          "status": "done"
+        },
+        "phbfisYugolothSp": {
+          "name": "Yugoloth Spirit",
+          "status": "done"
+        },
+        "phbginGiantCenti": {
+          "name": "Giant Centipede",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbginGiantSpide": {
+          "name": "Giant Spider",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbginGiantWasp0": {
+          "name": "Giant Wasp",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbhaoAnimatedOb": {
+          "name": "Huge Animated Object",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbiluCreature00": {
+          "name": "Illusory Creature",
+          "status": "done"
+        },
+        "phbiluObject0000": {
+          "name": "Illusory Object",
+          "status": "done"
+        },
+        "phbiluSensory000": {
+          "name": "Illusory Phenomenon",
+          "status": "done"
+        },
+        "phblaoAnimatedOb": {
+          "name": "Large Animated Object",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbmaoAnimatedOb": {
+          "name": "Medium Animated Object",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbmobAberrantSp": {
+          "name": "Aberrant Spirit",
+          "status": "done"
+        },
+        "phbmobApe0000000": {
+          "name": "Ape",
+          "status": "done"
+        },
+        "phbmobBadger0000": {
+          "name": "Badger",
+          "status": "done"
+        },
+        "phbmobBat0000000": {
+          "name": "Bat",
+          "status": "done"
+        },
+        "phbmobBestialSpi": {
+          "name": "Bestial Spirit",
+          "status": "done"
+        },
+        "phbmobBlackBear0": {
+          "name": "Black Bear",
+          "status": "done"
+        },
+        "phbmobBoar000000": {
+          "name": "Boar",
+          "status": "done"
+        },
+        "phbmobBrownBear0": {
+          "name": "Brown Bear",
+          "status": "done"
+        },
+        "phbmobCamel00000": {
+          "name": "Camel",
+          "status": "done"
+        },
+        "phbmobCat0000000": {
+          "name": "Cat",
+          "status": "done"
+        },
+        "phbmobCelestialS": {
+          "name": "Celestial Spirit",
+          "status": "done"
+        },
+        "phbmobConstricto": {
+          "name": "Constrictor Snake",
+          "status": "done"
+        },
+        "phbmobConstructS": {
+          "name": "Construct Spirit",
+          "status": "done"
+        },
+        "phbmobCrab000000": {
+          "name": "Crab",
+          "status": "done"
+        },
+        "phbmobCrocodile0": {
+          "name": "Crocodile",
+          "status": "done"
+        },
+        "phbmobDireWolf00": {
+          "name": "Dire Wolf",
+          "status": "done"
+        },
+        "phbmobDraconicSp": {
+          "name": "Draconic Spirit",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbmobDraftHorse": {
+          "name": "Draft Horse",
+          "status": "done"
+        },
+        "phbmobElementalS": {
+          "name": "Elemental Spirit",
+          "status": "done"
+        },
+        "phbmobElephant00": {
+          "name": "Elephant",
+          "status": "done"
+        },
+        "phbmobElk0000000": {
+          "name": "Elk",
+          "status": "done"
+        },
+        "phbmobFaithfulHo": {
+          "name": "Faithful Hound",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbmobFeySpirit0": {
+          "name": "Fey Spirit",
+          "status": "done"
+        },
+        "phbmobFiendishSp": {
+          "name": "Fiendish Spirit",
+          "status": "done"
+        },
+        "phbmobFrog000000": {
+          "name": "Frog",
+          "status": "done"
+        },
+        "phbmobGalley0000": {
+          "name": "Galley",
+          "status": "done"
+        },
+        "phbmobGiantBadge": {
+          "name": "Giant Badger",
+          "status": "done"
+        },
+        "phbmobGiantCrab0": {
+          "name": "Giant Crab",
+          "status": "done"
+        },
+        "phbmobGiantGoat0": {
+          "name": "Giant Goat",
+          "status": "done"
+        },
+        "phbmobGiantInsec": {
+          "name": "Giant Insect",
+          "status": "done",
+          "reasons": [
+            "html-or-token-fallback",
+            "uuid-remapped"
+          ]
+        },
+        "phbmobGiantSeaho": {
+          "name": "Giant Seahorse",
+          "status": "done"
+        },
+        "phbmobGiantSpide": {
+          "name": "Giant Spider",
+          "status": "done"
+        },
+        "phbmobGiantWease": {
+          "name": "Giant Weasel",
+          "status": "done"
+        },
+        "phbmobGoat000000": {
+          "name": "Goat",
+          "status": "done"
+        },
+        "phbmobHawk000000": {
+          "name": "Hawk",
+          "status": "done"
+        },
+        "phbmobImp0000000": {
+          "name": "Imp",
+          "status": "done"
+        },
+        "phbmobKeelboat00": {
+          "name": "Keelboat",
+          "status": "done"
+        },
+        "phbmobLion000000": {
+          "name": "Lion",
+          "status": "done"
+        },
+        "phbmobLizard0000": {
+          "name": "Lizard",
+          "status": "done"
+        },
+        "phbmobLongship00": {
+          "name": "Longship",
+          "status": "done"
+        },
+        "phbmobMastiff000": {
+          "name": "Mastiff",
+          "status": "done"
+        },
+        "phbmobMule000000": {
+          "name": "Mule",
+          "status": "done"
+        },
+        "phbmobOctopus000": {
+          "name": "Octopus",
+          "status": "done"
+        },
+        "phbmobOtherworld": {
+          "name": "Otherworldly Steed",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbmobOwl0000000": {
+          "name": "Owl",
+          "status": "done"
+        },
+        "phbmobPanther000": {
+          "name": "Panther",
+          "status": "done"
+        },
+        "phbmobPony000000": {
+          "name": "Pony",
+          "status": "done"
+        },
+        "phbmobPseudodrag": {
+          "name": "Pseudodragon",
+          "status": "done"
+        },
+        "phbmobQuasit0000": {
+          "name": "Quasit",
+          "status": "done"
+        },
+        "phbmobRat0000000": {
+          "name": "Rat",
+          "status": "done"
+        },
+        "phbmobRaven00000": {
+          "name": "Raven",
+          "status": "done"
+        },
+        "phbmobReefShark0": {
+          "name": "Reef Shark",
+          "status": "done"
+        },
+        "phbmobRidingHors": {
+          "name": "Riding Horse",
+          "status": "done"
+        },
+        "phbmobRowboat000": {
+          "name": "Rowboat",
+          "status": "done"
+        },
+        "phbmobSailingShi": {
+          "name": "Sailing Ship",
+          "status": "done"
+        },
+        "phbmobScorpion00": {
+          "name": "Scorpion",
+          "status": "done"
+        },
+        "phbmobSkeleton00": {
+          "name": "Skeleton",
+          "status": "done"
+        },
+        "phbmobSlaadTadpo": {
+          "name": "Slaad Tadpole",
+          "status": "done"
+        },
+        "phbmobSphinxofWo": {
+          "name": "Sphinx of Wonder",
+          "status": "done"
+        },
+        "phbmobSpider0000": {
+          "name": "Spider",
+          "status": "done"
+        },
+        "phbmobSprite0000": {
+          "name": "Sprite",
+          "status": "done"
+        },
+        "phbmobTiger00000": {
+          "name": "Tiger",
+          "status": "done"
+        },
+        "phbmobUndeadSpir": {
+          "name": "Undead Spirit",
+          "status": "done"
+        },
+        "phbmobVenomousSn": {
+          "name": "Venomous Snake",
+          "status": "done"
+        },
+        "phbmobWarhorse00": {
+          "name": "Warhorse",
+          "status": "done"
+        },
+        "phbmobWarship000": {
+          "name": "Warship",
+          "status": "done"
+        },
+        "phbmobWeasel0000": {
+          "name": "Weasel",
+          "status": "done"
+        },
+        "phbmobWolf000000": {
+          "name": "Wolf",
+          "status": "done"
+        },
+        "phbmobZombie0000": {
+          "name": "Zombie",
+          "status": "done"
+        },
+        "phbostCelestial0": {
+          "name": "Celestial Steed",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbostFey0000000": {
+          "name": "Fey Steed",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbostFiend00000": {
+          "name": "Fiend Steed",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbprgBarbarian0": {
+          "name": "Barbarian",
+          "status": "done"
+        },
+        "phbprgBard000000": {
+          "name": "Bard",
+          "status": "done"
+        },
+        "phbprgCleric0000": {
+          "name": "Cleric",
+          "status": "done"
+        },
+        "phbprgDruid00000": {
+          "name": "Druid",
+          "status": "done"
+        },
+        "phbprgFighter000": {
+          "name": "Fighter",
+          "status": "done"
+        },
+        "phbprgMonk000000": {
+          "name": "Monk",
+          "status": "done"
+        },
+        "phbprgPaladin000": {
+          "name": "Paladin",
+          "status": "done"
+        },
+        "phbprgRanger0000": {
+          "name": "Ranger",
+          "status": "done"
+        },
+        "phbprgRogue00000": {
+          "name": "Rogue",
+          "status": "done"
+        },
+        "phbprgSorcerer00": {
+          "name": "Sorcerer",
+          "status": "done"
+        },
+        "phbprgWarlock000": {
+          "name": "Warlock",
+          "status": "done"
+        },
+        "phbprgWizard0000": {
+          "name": "Wizard",
+          "status": "done"
+        },
+        "phbsaoAnimatedOb": {
+          "name": "Small Animated Object",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplArcaneEye0": {
+          "name": "Arcane Eye",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbsplBigbysHand": {
+          "name": "Bigby's Hand",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplConjuredEl": {
+          "name": "Conjured Air Elemental",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplConjuredFe": {
+          "name": "Conjured Fey",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplFlamingSph": {
+          "name": "Flaming Sphere",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplFloatingDi": {
+          "name": "Floating Disk",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplGraspingVi": {
+          "name": "Grasping Vine",
+          "status": "done",
+          "reasons": [
+            "partial-fields"
+          ]
+        },
+        "phbsplGuardianof": {
+          "name": "Guardian of Faith",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplLight00000": {
+          "name": "Light",
+          "status": "done"
+        },
+        "phbsplMageHand00": {
+          "name": "Mage Hand",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplMediumDanc": {
+          "name": "Dancing Light (Medium)",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplMordSword0": {
+          "name": "Mordenkainen’s Sword",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplSecretChes": {
+          "name": "Secret Chest",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplSpiritualW": {
+          "name": "Spiritual Weapon",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplTinyDancin": {
+          "name": "Dancing Light (Tiny)",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbsplUnseenServ": {
+          "name": "Unseen Servant",
+          "status": "done",
+          "reasons": [
+            "partial-fields",
+            "uuid-remapped"
+          ]
+        },
+        "phbsumPhantomSte": {
+          "name": "Phantom Steed",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbtaoAnimatedOb": {
+          "name": "Tiny Animated Object",
+          "status": "done",
+          "reasons": [
+            "uuid-remapped"
+          ]
+        },
+        "phbudsGhostlySpi": {
+          "name": "Ghostly Spirit",
+          "status": "done"
+        },
+        "phbudsPutridSpir": {
+          "name": "Putrid Spirit",
+          "status": "done"
+        },
+        "phbudsSkeletalSp": {
+          "name": "Skeletal Spirit",
+          "status": "done"
+        }
+      }
+    }
+  },
+  "totals": {
+    "done": 490,
+    "reused_exact": 373,
+    "reused_needs_review": 339,
+    "untranslated": 381
+  }
+}

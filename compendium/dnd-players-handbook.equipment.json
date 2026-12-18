@@ -1,0 +1,1645 @@
+{
+  "label": "Equipaggiamento",
+  "mapping": {
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor",
+        "description": {
+          "path": "description",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "value": "value",
+            "chatFlavor": "chatFlavor"
+          }
+        },
+        "roll": {
+          "path": "roll",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "name": "name"
+          }
+        },
+        "profiles": {
+          "path": "profiles",
+          "converter": "structured",
+          "cardinality": "many",
+          "container": "array",
+          "key": "_id",
+          "mapping": {
+            "name": "name"
+          }
+        }
+      }
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    },
+    "unidentified": {
+      "path": "system.unidentified",
+      "converter": "structured",
+      "cardinality": "one",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    }
+  },
+  "folders": {
+    "Adventuring Gear": "Equipaggiamento da Avventura",
+    "Ammunition": "Munizioni",
+    "Arcane Focus": "Focus Arcano",
+    "Armor": "Armature",
+    "Artisan": "Artigiano",
+    "Druidic Focus": "Focus Druidico",
+    "Gaming Set": "Set da Gioco",
+    "Heavy": "Pesanti",
+    "Holy Symbol": "Simbolo Sacro",
+    "Light": "Leggere",
+    "Martial Melee": "Armi da Guerra da Mischia",
+    "Martial Ranged": "Armi da Guerra a Distanza",
+    "Medium": "Medie",
+    "Musical Instrument": "Strumenti Musicali",
+    "Other": "Altro",
+    "Simple Melee": "Armi Semplici da Mischia",
+    "Simple Ranged": "Armi Semplici a Distanza",
+    "Spellcasting Focuses": "Focus da Incantatore",
+    "Star Maps": "Mappe Stellari",
+    "Tools": "Strumenti",
+    "Weapons": "Armi"
+  },
+  "entries": {
+    "1NwTdI5LHEH5WThq": {
+      "name": "Coperta",
+      "description": "<p>Mentre sei avvolto in una coperta, hai Vantaggio ai tiri salvezza contro il freddo estremo (vedi la <em>Guida del</em> <em>Dungeon Master</em>).</p>"
+    },
+    "2nlARB78sJo8Z2W6": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "367bsHMaHI1II4k9": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "5KMKEV07I25SVth0": {
+      "name": "Corda",
+      "description": "<p>Come azione di Utilizzare, puoi annodare una Corda se superi una prova di Destrezza (Rapidità di Mano) con CD 10. La Corda può essere spezzata con una prova riuscita di Forza (Atletica) con CD 20.</p><p>Puoi legare una creatura riluttante con la Corda solo se la creatura ha la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained]. Se le gambe della creatura sono legate, ottiene la condizione Trattenuto finché non si libera. Liberarsi dalla Corda richiede che la creatura superi una prova di Destrezza (Acrobazia) con CD 15 come azione.</p>",
+      "activities": {
+        "Y0LvyxjfVHNbp4CG": {
+          "name": "Legare un Nodo"
+        },
+        "rYGOWDRcT5jBKvzq": {
+          "name": "Spezzare la Corda"
+        },
+        "5q6tX1T7ONDvgJiA": {
+          "name": "Prova per Sfuggire"
+        }
+      }
+    },
+    "5tEPJK0TLcjPvPNF": {
+      "name": "Otre d’acqua",
+      "description": "<p>Un Otre d’acqua contiene fino a 2 litri. Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>"
+    },
+    "67ScUFYRuMU0J2Wt": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "6SKwUOHlYMst7M2z": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "6iF0YQeRdYJMfPd7": {
+      "name": "Astuccio per mappe o pergamene",
+      "description": "<p>Questo astuccio cilindrico in cuoio può contenere fino a dieci fogli di carta arrotolati o cinque fogli di pergamena arrotolati.</p>"
+    },
+    "8dJcpxveaFEzjK5C": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "ABjsMdpDnWlkjbMq": {
+      "name": "Sacco a pelo",
+      "description": "<p>Un Sacco a pelo può ospitare una creatura Piccola o Media. Mentre sei in un Sacco a pelo, superi automaticamente i tiri salvezza contro il freddo estremo (vedi la <em>Guida del</em> <em>Dungeon Master</em>).</p>"
+    },
+    "D0567EygDF0Akvux": {
+      "name": "Pergamena",
+      "description": "<p>Un foglio di Pergamena può contenere circa 250 parole scritte a mano.</p>"
+    },
+    "DKYzehYrMUKiFDxt": {
+      "name": "Lanterna con cappuccio",
+      "description": "<p>Una Lanterna con cappuccio emette luce intensa in un raggio di 9 metri e luce fioca per ulteriori 9 metri. Una volta accesa, brucia per 6 ore con una fiasca (0,5 litri) d’olio. Come azione, puoi abbassare il cappuccio, riducendo l’emissione a luce fioca in un raggio di 1,5 metri.</p>"
+    },
+    "EGuDt2xpscYtalmV": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "Ekz3r0UKJ261oBJj": {
+      "name": "Lampada",
+      "description": "<p>Una Lampada brucia @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} come combustibile ed emette luce intensa in un raggio di 4,5 metri e luce fioca per ulteriori 9 metri.</p>",
+      "activities": {
+        "khBeGXY2PYjIvbvA": {
+          "name": "Luce"
+        }
+      }
+    },
+    "GDF2kmAUO8B5UEEJ": {
+      "name": "Campana",
+      "description": "<p>Quando viene suonata come azione di Utilizzare, una Campana produce un suono udibile fino a 18 metri di distanza.</p>"
+    },
+    "I6wPnS0Z1qcpXjdL": {
+      "name": "Pergamena",
+      "description": "<p>Un foglio di Pergamena può contenere circa 250 parole scritte a mano.</p>"
+    },
+    "It6m0vGGZwCf9E7r": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "JpE7eqjwXw95Sai5": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "KH8g5hD7Q6ZX1YqV": {
+      "name": "Sacco a pelo",
+      "description": "<p>Un Sacco a pelo può ospitare una creatura Piccola o Media. Mentre sei in un Sacco a pelo, superi automaticamente i tiri salvezza contro il freddo estremo (vedi la <em>Guida del</em> <em>Dungeon Master</em>).</p>"
+    },
+    "KUlBAAjJ9KmOCSsC": {
+      "name": "Lampada",
+      "description": "<p>Una Lampada brucia @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} come combustibile ed emette luce intensa in un raggio di 4,5 metri e luce fioca per ulteriori 9 metri.</p>",
+      "activities": {
+        "khBeGXY2PYjIvbvA": {
+          "name": "Luce"
+        }
+      }
+    },
+    "KZUoiZrigDbovEu7": {
+      "name": "Lanterna a occhio di bue",
+      "description": "<p>Una lanterna a occhio di bue emette luce intensa in un cono di 18 metri e luce fioca per ulteriori 18 metri. Una volta accesa, brucia per 6 ore con una fiasca (0,5 litri) d’olio.</p>"
+    },
+    "KbVt56CK4ud3FUk3": {
+      "name": "Biglie",
+      "description": "<p>Come azione di Utilizzare, puoi spargere le Biglie dalla loro sacca. Si distribuiscono a coprire un’area quadrata di 3 metri, in piano, entro 3 metri da te. Una creatura che entra in quest’area per la prima volta in un turno deve superare un tiro salvezza su Destrezza con CD 10 o ottenere la condizione &amp;Reference[Prone]. Recuperare le Biglie richiede 10 minuti.</p><section id=\"secret-bbcC5syRGw0PCZnG\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>L’attività <strong>Recuperare le Biglie</strong> concede un altro uso dell’oggetto.</p></section>",
+      "activities": {
+        "FCoYqKd4jqXjHFNN": {
+          "name": "Spargere le Biglie"
+        },
+        "IKk7iQcYsjxDfnmk": {
+          "name": "Recuperare le Biglie"
+        }
+      },
+      "effects": {
+        "zW4roNKVL8HcoNwV": {
+          "name": "Sbilanciato"
+        }
+      }
+    },
+    "LfDewuKszszreg6i": {
+      "name": "Corda",
+      "description": "<p>Come azione di Utilizzare, puoi annodare una Corda se superi una prova di Destrezza (Rapidità di Mano) con CD 10. La Corda può essere spezzata con una prova riuscita di Forza (Atletica) con CD 20.</p><p>Puoi legare una creatura riluttante con la Corda solo se la creatura ha la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained]. Se le gambe della creatura sono legate, ottiene la condizione Trattenuto finché non si libera. Liberarsi dalla Corda richiede che la creatura superi una prova di Destrezza (Acrobazia) con CD 15 come azione.</p>",
+      "activities": {
+        "Y0LvyxjfVHNbp4CG": {
+          "name": "Legare un Nodo"
+        },
+        "rYGOWDRcT5jBKvzq": {
+          "name": "Spezzare la Corda"
+        },
+        "5q6tX1T7ONDvgJiA": {
+          "name": "Prova per Sfuggire"
+        }
+      }
+    },
+    "LuLBFWwxjbNKU9FF": {
+      "name": "Otre d’acqua",
+      "description": "<p>Un Otre d’acqua contiene fino a 2 litri. Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>"
+    },
+    "NmDigoAOjCENDrea": {
+      "name": "Campana",
+      "description": "<p>Quando viene suonata come azione di Utilizzare, una Campana produce un suono udibile fino a 18 metri di distanza.</p>"
+    },
+    "PKHfz87DirOHUBHn": {
+      "name": "Torcia",
+      "description": "<p>Una Torcia brucia per 1 ora, emettendo luce intensa in un raggio di 6 metri e luce fioca per ulteriori 6 metri. Quando effettui l’azione di Attacco, puoi attaccare con la Torcia, usandola come arma da mischia semplice. Se colpisci, il bersaglio subisce 1 danno da fuoco.</p>"
+    },
+    "Qgekp4euuB5S9tpe": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "QjcMSfmrMwjPoWKn": {
+      "name": "Piede di porco",
+      "description": "<p>Usare un Piede di porco ti conferisce Vantaggio alle prove di Forza in cui è possibile applicare la leva del Piede di porco.</p>"
+    },
+    "RqrWyXa9XkriaxTP": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "SKDkrz7KSUIfOnHE": {
+      "name": "Astuccio per mappe o pergamene",
+      "description": "<p>Questo astuccio cilindrico in cuoio può contenere fino a dieci fogli di carta arrotolati o cinque fogli di pergamena arrotolati.</p>"
+    },
+    "SMj5QHHkDCdvkx35": {
+      "name": "Lampada",
+      "description": "<p>Una Lampada brucia @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} come combustibile ed emette luce intensa in un raggio di 4,5 metri e luce fioca per ulteriori 9 metri.</p>",
+      "activities": {
+        "khBeGXY2PYjIvbvA": {
+          "name": "Luce"
+        }
+      }
+    },
+    "SoNpADeVEx2DDZgB": {
+      "name": "Specchio",
+      "description": "<p>Uno Specchio portatile in acciaio è utile per la cura personale, ma anche per sbirciare dietro gli angoli e riflettere la luce come segnale.</p>"
+    },
+    "UEH4xJlj50S9ztbH": {
+      "name": "Inchiostro",
+      "description": "<p>L’Inchiostro è contenuto in una boccetta da 30 ml, sufficiente per scrivere circa 500 pagine.</p>"
+    },
+    "UOiM3icOTVhR3llN": {
+      "name": "Otre d’acqua",
+      "description": "<p>Un Otre d’acqua contiene fino a 2 litri. Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>"
+    },
+    "UPfmTzNgqi9QblZR": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "Ur2LYFqSdOgeWWF0": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "VczW1tStT5y7No3b": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "X5XgogJLLydoKdrJ": {
+      "name": "Otre d’acqua",
+      "description": "<p>Un Otre d’acqua contiene fino a 2 litri. Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>"
+    },
+    "YAXBQxHMEtJx6OuQ": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "aWEY8Xh0wfn69Q1w": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "etKzfLUMWikSsi3R": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "gHOs5HRZJdnUwfng": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "gYKSyS7STTresmnS": {
+      "name": "Torcia",
+      "description": "<p>Una Torcia brucia per 1 ora, emettendo luce intensa in un raggio di 6 metri e luce fioca per ulteriori 6 metri. Quando effettui l’azione di Attacco, puoi attaccare con la Torcia, usandola come arma da mischia semplice. Se colpisci, il bersaglio subisce 1 danno da fuoco.</p>"
+    },
+    "iYwrPPLmuVD9eqfa": {
+      "name": "Triboli",
+      "description": "<p>Come azione di Utilizzare, puoi spargere i Triboli dalla loro sacca per coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Una creatura che entra in quest’area per la prima volta in un turno deve superare un tiro salvezza su Destrezza con CD 15 o subire 1 danno perforante e avere la Velocità ridotta a 0 fino all’inizio del suo turno successivo. Recuperare i Triboli richiede 10 minuti.</p>",
+      "effects": {
+        "HsbtDDdiWhk4d7WB": {
+          "name": "Rallentato"
+        }
+      }
+    },
+    "jLcAY4Oph8ZEniG2": {
+      "name": "Veste",
+      "description": "<p>Una Veste ha significato professionale o cerimoniale. Alcuni eventi e luoghi ammettono solo persone che indossano una Veste con determinati colori o simboli.</p>"
+    },
+    "llmXULupnKVHUGuE": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "nFFc8hnpFeiIhQWa": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "nshr9PBVyB03T7wB": {
+      "name": "Acqua santa",
+      "description": "<p>Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Acqua santa. Bersaglia una creatura che puoi vedere entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o subire 2d8 danni radiosi se è un Immondo o un Non Morto.</p>",
+      "activities": {
+        "ArV3jMOIvfj5c5y9": {
+          "name": "Lanciare"
+        }
+      }
+    },
+    "oQRUfRQQjsMMXJhD": {
+      "name": "Costume",
+      "description": "<p>Mentre indossi un Costume, hai Vantaggio a qualsiasi prova di caratteristica effettuata per impersonare la persona o il tipo di persona che rappresenta.</p>"
+    },
+    "phbImprovisedWea": {
+      "name": "Arma Improvvisata",
+      "description": "<p>@Embed[Compendium.dnd-players-handbook.content.JournalEntry.phbAppendixCRule.JournalEntryPage.Dyw6b9rQIdbkIIQD inline]</p>"
+    },
+    "phbStarMapBoundI": {
+      "name": "Atlante Rilegato in Ebano",
+      "description": "<p>Una raccolta di mappe rilegata con una copertina d’ebano che può essere usata come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbStarMapCrysta": {
+      "name": "Cristallo Inciso",
+      "description": "<p>Un cristallo inciso con motivi stellari che può essere usato come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbStarMapGlassD": {
+      "name": "Disco di Vetro Inciso",
+      "description": "<p>Un disco di vetro inciso con costellazioni che può essere usato come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbStarMapOwlbea": {
+      "name": "Pelle di Orsogufo Lavorata",
+      "description": "<p>Una pelle di orsogufo lavorata con simboli stellari che può essere usata come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbStarMapScroll": {
+      "name": "Pergamena delle Costellazioni",
+      "description": "<p>Una pergamena recante raffigurazioni di costellazioni che può essere usata come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbStarMapStoneT": {
+      "name": "Tavoletta di Pietra",
+      "description": "<p>Una tavoletta di pietra attraversata da forellini sottili che può essere usata come Focus da incantatore dai Druidi del Circolo delle Stelle. È un oggetto Minuscolo.</p>"
+    },
+    "phbUnarmedStrike": {
+      "name": "Colpo senz’armi",
+      "description": "<p><em>Vedi: &amp;Reference[unarmedstrike]</em></p>",
+      "activities": {
+        "Z288a0QXgaNbdZmP": {
+          "name": "Afferrare o Spingere",
+          "description": {
+            "chatFlavor": "Tentativo di afferrare o spingere"
+          }
+        }
+      },
+      "effects": {
+        "bdG1d6kwc7F8Gbfg": {
+          "name": "Afferrato"
+        },
+        "SfM8X3xktY0PR0Kz": {
+          "name": "Prono"
+        }
+      }
+    },
+    "phbWaterpint0000": {
+      "name": "Acqua (0,5 litri)",
+      "description": "<p>Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>",
+      "activities": {
+        "XlTBFtJ0jyBJ71bh": {
+          "name": "Consumare"
+        }
+      }
+    },
+    "phbafcCrystal000": {
+      "name": "Cristallo",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focus Arcano} è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbafcOrb0000000": {
+      "name": "Sfera",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focus Arcano} è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbafcRod0000000": {
+      "name": "Verga",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focus Arcano} è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbafcStaffalsoa": {
+      "name": "Bastone",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focus Arcano} è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p><p>Questo oggetto funziona anche come @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}.</p><section class=\"secret\" id=\"secret-wJ4SJVg9unbYSBJb\"><p><strong>Nota Foundry</strong></p><p>Questo oggetto è stato configurato con le proprietà aggiuntive di un Bastone ferrato.</p></section>"
+    },
+    "phbafcWand000000": {
+      "name": "Bacchetta",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagArcaneFocus]{Focus Arcano} è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbagAcid0000000": {
+      "name": "Acido",
+      "description": "<p>Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiala di Acido. Bersaglia una creatura o un oggetto che puoi vedere entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o subire 2d6 danni da acido.</p>",
+      "activities": {
+        "PnWlLChqr5JsfCJC": {
+          "name": "Lanciare Acido"
+        }
+      }
+    },
+    "phbagAlchemistsF": {
+      "name": "Fuoco dell'Alchimista",
+      "description": "<p>Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Fuoco dell’Alchimista. Bersaglia una creatura o un oggetto che puoi vedere entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o subire [[/damage 1d4 type=fire]] danni e iniziare a &amp;Reference[burning].</p>",
+      "effects": {
+        "HL12olRyPOCmmMQ5": {
+          "name": "In Fiamme.",
+          "description": "<p>Riferimento alle regole: &amp;Reference[burning].</p>"
+        }
+      }
+    },
+    "phbagAmmunitionV": {
+      "name": "Munizioni (Varie)",
+      "description": "<p>Le munizioni sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p><table><caption>Munizioni</caption><thead><tr><td>Tipo</td><td>Quantità</td><td>Contenitore</td><td>Peso</td><td>Costo</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoArrows0000]{Frecce}</td><td>20</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{Faretra}</td><td>0,5 kg</td><td>1 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBolts00000]{Quadrelli}</td><td>20</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaseCrossbo]{Astuccio}</td><td>0,75 kg</td><td>1 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsFir]{Proiettili, arma da fuoco}</td><td>10</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</td><td>1 kg</td><td>3 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsSli]{Proiettili, fionda}</td><td>20</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</td><td>0,75 kg</td><td>4 MR</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoNeedles000]{Aghi}</td><td>50</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</td><td>0,5 kg</td><td>1 MO</td></tr></tbody></table>"
+    },
+    "phbagAntitoxin00": {
+      "name": "Antitossina",
+      "description": "<p>Come azione Bonus, puoi bere una fiala di Antitossina per ottenere vantaggio ai tiri salvezza per evitare o terminare la condizione Avvelenato per 1 ora.</p>",
+      "effects": {
+        "DzWVacNiq6ggXbU9": {
+          "name": "Antitossina"
+        }
+      }
+    },
+    "phbagArcaneFocus": {
+      "name": "Focus Arcano (Varie Forme)",
+      "description": "<p>Un Focus Arcano assume una delle forme elencate nella tabella dei Focus Arcani ed è decorato con gemme o scolpito per canalizzare la magia arcana. Uno Stregone, un Warlock o un Mago può usare tale oggetto come Focus da incantatore.</p><table><caption>Focus Arcani</caption><thead><tr><td>Focus</td><td>Peso</td><td>Costo</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbafcCrystal000]{Cristallo}</td><td>0,5 kg</td><td>10 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbafcOrb0000000]{Sfera}</td><td>1,5 kg</td><td>20 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbafcRod0000000]{Verga}</td><td>1 kg</td><td>10 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbafcStaffalsoa]{Bastone} (anche @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato})</td><td>2 kg</td><td>5 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbafcWand000000]{Bacchetta}</td><td>0,5 kg</td><td>10 MO</td></tr></tbody></table>"
+    },
+    "phbagBackpack000": {
+      "name": "Zaino",
+      "description": "<p>Uno Zaino contiene fino a 15 kg entro 0,027 metri cubi. Può anche essere usato come bisaccia da sella.</p>"
+    },
+    "phbagBallBearing": {
+      "name": "Biglie",
+      "description": "<p>Come azione di Utilizzare, puoi spargere le Biglie dalla loro sacca. Si distribuiscono a coprire un’area quadrata di 3 metri, in piano, entro 3 metri da te. Una creatura che entra in quest’area per la prima volta in un turno deve superare un tiro salvezza su Destrezza con CD 10 o ottenere la condizione &amp;Reference[Prone]. Recuperare le Biglie richiede 10 minuti.</p><section id=\"secret-bbcC5syRGw0PCZnG\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>L’attività <strong>Recuperare le Biglie</strong> concede un altro uso dell’oggetto.</p></section>",
+      "activities": {
+        "FCoYqKd4jqXjHFNN": {
+          "name": "Spargere le Biglie"
+        },
+        "IKk7iQcYsjxDfnmk": {
+          "name": "Recuperare le Biglie"
+        }
+      },
+      "effects": {
+        "zW4roNKVL8HcoNwV": {
+          "name": "Sbilanciato"
+        }
+      }
+    },
+    "phbagBarrel00000": {
+      "name": "Barile",
+      "description": "<p>Un Barile contiene fino a 151,4 litri di liquido o fino a 0,11 metri cubi di merci secche.</p>"
+    },
+    "phbagBasket00000": {
+      "name": "Cestino",
+      "description": "<p>Un Cestino contiene fino a 20 kg entro 0,057 metri cubi.</p>"
+    },
+    "phbagBedroll0000": {
+      "name": "Sacco a pelo",
+      "description": "<p>Un Sacco a pelo può ospitare una creatura Piccola o Media. Mentre sei in un Sacco a pelo, superi automaticamente i tiri salvezza contro il freddo estremo (vedi la <em>Guida del</em> <em>Dungeon Master</em>).</p>"
+    },
+    "phbagBell0000000": {
+      "name": "Campana",
+      "description": "<p>Quando viene suonata come azione di Utilizzare, una Campana produce un suono udibile fino a 18 metri di distanza.</p>"
+    },
+    "phbagBlanket0000": {
+      "name": "Coperta",
+      "description": "<p>Mentre sei avvolto in una coperta, hai Vantaggio ai tiri salvezza contro il freddo estremo (vedi la <em>Guida del</em> <em>Dungeon Master</em>).</p>"
+    },
+    "phbagBlockandTac": {
+      "name": "Paranco",
+      "description": "<p>Un Paranco ti permette di sollevare fino a quattro volte il peso che normalmente potresti sollevare.</p>"
+    },
+    "phbagBook0000000": {
+      "name": "Libro",
+      "description": "<p>Un Libro contiene narrativa o saggistica. Se consulti un Libro di saggistica accurato sul suo argomento, ottieni un bonus di +5 alle prove di Intelligenza (Arcano, Storia, Natura o Religione) che effettui su quell’argomento.</p>"
+    },
+    "phbagBottleGlass": {
+      "name": "Bottiglia di vetro",
+      "description": "<p>Una bottiglia di vetro contiene fino a 0,75 litri.</p>"
+    },
+    "phbagBucket00000": {
+      "name": "Secchio",
+      "description": "<p>Un Secchio contiene fino a 0,014 metri cubi di materiale.</p>"
+    },
+    "phbagBurglarsPac": {
+      "name": "Dotazione da scassinatore",
+      "description": "<p>Una Dotazione da scassinatore contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{Biglie}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Campana}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCandle00000]{Candele}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{Piede di porco}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{Lanterna con cappuccio}, 7 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{fiasche di Olio}, 5 giorni di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{Otre d’acqua}.</p>"
+    },
+    "phbagCaltrops000": {
+      "name": "Triboli",
+      "description": "<p>Come azione di Utilizzare, puoi spargere i Triboli dalla loro sacca per coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Una creatura che entra in quest’area per la prima volta in un turno deve superare un tiro salvezza su Destrezza con CD 15 o subire 1 danno perforante e avere la Velocità ridotta a 0 fino all’inizio del suo turno successivo. Recuperare i Triboli richiede 10 minuti.</p>",
+      "effects": {
+        "HsbtDDdiWhk4d7WB": {
+          "name": "Rallentato"
+        }
+      }
+    },
+    "phbagCandle00000": {
+      "name": "Candela",
+      "description": "<p>Per 1 ora, una Candela accesa emette luce intensa in un raggio di 1,5 metri e luce fioca per ulteriori 1,5 metri.</p>",
+      "activities": {
+        "8kldn9CuzuAz7dVb": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "phbagCantripScro": {
+      "name": "Pergamena d’incantesimo, trucchetto",
+      "description": "<p>Una <em>Pergamena d’incantesimo</em> (Trucchetto) o una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSpellScroll]{Pergamena d’incantesimo (Livello 1)} è un oggetto magico che contiene le parole di un trucchetto o di un incantesimo di 1° livello, rispettivamente, determinato dal creatore della pergamena. Se l’incantesimo è nella lista degli incantesimi della tua classe, puoi leggere la pergamena e lanciare l’incantesimo usando il suo normale tempo di lancio e senza fornire alcuna componente Materiale.</p><p>Se l’incantesimo richiede un tiro salvezza o un tiro per colpire, la CD del tiro salvezza dell’incantesimo è 13 e il bonus di attacco è +5. La pergamena si disintegra quando il lancio è completato.</p>"
+    },
+    "phbagCaseCrossbo": {
+      "name": "Astuccio per quadrelli",
+      "description": "<p>Un Astuccio per quadrelli contiene fino a 20 quadrelli.</p>"
+    },
+    "phbagCaseMaporSc": {
+      "name": "Astuccio per mappe o pergamene",
+      "description": "<p>Un Astuccio per mappe o pergamene contiene fino a 10 fogli di carta o 5 fogli di pergamena.</p>"
+    },
+    "phbagChain000000": {
+      "name": "Catena",
+      "description": "<p>Come azione di Utilizzare, puoi avvolgere una Catena attorno a una creatura riluttante entro 1,5 metri da te che abbia la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained], se superi una prova di Forza (Atletica) con CD 13. Se le gambe della creatura sono legate, ottiene la condizione Trattenuto finché non si libera. Liberarsi dalla Catena richiede una prova riuscita di Destrezza (Acrobazia) con CD 18 come azione. Spezzare la Catena richiede una prova riuscita di Forza (Atletica) con CD 20 come azione.</p>",
+      "activities": {
+        "nkqvEiPdXCyiJ9ub": {
+          "name": "Prova per Avvolgere la Catena"
+        },
+        "9eioXCinYhuRDmOd": {
+          "name": "Prova per Sfuggire"
+        },
+        "Jg400eyFy9mMETQa": {
+          "name": "Prova per Spezzare la Catena"
+        }
+      }
+    },
+    "phbagChest000000": {
+      "name": "Scrigno",
+      "description": "<p>Uno Scrigno contiene fino a 0,34 metri cubi di materiale.</p>"
+    },
+    "phbagClimbersKit": {
+      "name": "Kit da arrampicata",
+      "description": "<p>Un Kit da arrampicata include punte per stivali, guanti, chiodi da roccia e un’imbracatura. Come azione di Utilizzare, puoi usare il Kit per ancorarti: quando lo fai, non puoi cadere più di 7,5 metri dal punto di ancoraggio e non puoi muoverti oltre 7,5 metri da esso senza disfare l’ancoraggio come azione bonus.</p>"
+    },
+    "phbagClothesFine": {
+      "name": "Abiti eleganti",
+      "description": "<p>Gli Abiti eleganti sono realizzati con tessuti costosi e adornati con dettagli lavorati con maestria. Alcuni eventi e luoghi ammettono solo persone che indossano questi abiti.</p>"
+    },
+    "phbagClothesTrav": {
+      "name": "Abiti da viaggio",
+      "description": "<p>Gli Abiti da viaggio sono indumenti resistenti progettati per affrontare vari ambienti durante gli spostamenti.</p>"
+    },
+    "phbagComponentPo": {
+      "name": "Sacca delle componenti",
+      "description": "<p>Una Sacca delle componenti è impermeabile e suddivisa in scomparti che contengono tutte le componenti Materiali gratuite dei tuoi incantesimi.</p>"
+    },
+    "phbagCostume0000": {
+      "name": "Costume",
+      "description": "<p>Mentre indossi un Costume, hai Vantaggio a qualsiasi prova di caratteristica effettuata per impersonare la persona o il tipo di persona che rappresenta.</p>"
+    },
+    "phbagCrowbar0000": {
+      "name": "Piede di porco",
+      "description": "<p>Usare un Piede di porco ti conferisce Vantaggio alle prove di Forza in cui è possibile applicare la leva del Piede di porco.</p>"
+    },
+    "phbagDiplomatsPa": {
+      "name": "Dotazione da diplomatico",
+      "description": "<p>Una Dotazione da diplomatico contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChest000000]{Scrigno}, @UUID[Compendium.dnd5e.items.Item.FqFmdzIBUSxFKKfi]{Abiti eleganti}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{Inchiostro}, 5 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{Penne d’inchiostro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}, 2 @UUID[Compendium.dnd5e.items.Item.5mIeX824uMklU3xq]{Astucci per mappe o pergamene}, 4 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{fiasche di Olio}, 5 fogli di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPaper000000]{Carta}, 5 fogli di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{Profumo} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}.</p>"
+    },
+    "phbagDruidicFocu": {
+      "name": "Focus Druidico (Varie Forme)",
+      "description": "<p>Un Focus Druidico assume una delle forme elencate nella tabella dei Focus Druidici ed è scolpito, legato con nastri o dipinto per canalizzare la magia primordiale. Un Druido o un Ranger può usare tale oggetto come Focus da incantatore.</p><table><caption>Focus Druidici</caption><thead><tr><td>Focus</td><td>Peso</td><td>Costo</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbdfcSprigofmis]{Ramo di vischio}</td><td>—</td><td>1 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbdfcWoodenstaf]{Bastone di legno} (anche @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato})</td><td>2 kg</td><td>5 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbdfcYewwand000]{Bacchetta di tasso}</td><td>0,5 kg</td><td>10 MO</td></tr></tbody></table>"
+    },
+    "phbagDungeoneers": {
+      "name": "Dotazione da dungeon",
+      "description": "<p>Una Dotazione da dungeon contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Triboli}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{Piede di porco}, 2 fiasche di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio}, 10 giorni di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torce} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{Otre d’acqua}.</p>"
+    },
+    "phbagEntertainer": {
+      "name": "Dotazione da intrattenitore",
+      "description": "<p>Una Dotazione da intrattenitore contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Campana}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{Lanterna a occhio di bue}, 3 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{Costumi}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{Specchio}, 8 fiasche di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio}, 9 giorni di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{Otre d’acqua}.</p>"
+    },
+    "phbagExplorersPa": {
+      "name": "Dotazione da esploratore",
+      "description": "<p>Una Dotazione da esploratore contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, 2 fiasche di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio}, 10 giorni di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}, 10 @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torce} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{Otre d’acqua}.</p>"
+    },
+    "phbagFlask000000": {
+      "name": "Fiasca",
+      "description": "<p>Una Fiasca contiene fino a 0,5 litri.</p>"
+    },
+    "phbagGrapplingHo": {
+      "name": "Rampino",
+      "description": "<p>Come azione di Utilizzare, puoi lanciare il Rampino verso una ringhiera, un cornicione o un altro appiglio entro 15 metri da te; il rampino si aggancia se superi una prova di Destrezza (Acrobazia) con CD 13. Se hai legato una Corda al rampino, puoi arrampicarti su di essa.</p>",
+      "activities": {
+        "X7mlPFWw8g4zsAmB": {
+          "name": "Lanciare"
+        }
+      }
+    },
+    "phbagHealersKit0": {
+      "name": "Kit del guaritore",
+      "description": "<p>Un Kit del guaritore ha dieci utilizzi. Come azione di Utilizzare, puoi consumare uno dei suoi utilizzi per stabilizzare una creatura Priva di Sensi che ha 0 Punti Ferita senza dover effettuare una prova di Saggezza (Medicina).</p>",
+      "activities": {
+        "bsWqOT06BB3Vb2hg": {
+          "name": "Stabilizzare"
+        }
+      }
+    },
+    "phbagHolySymbolV": {
+      "name": "Simbolo Sacro (Varie Forme)",
+      "description": "<p>Un Simbolo Sacro assume una delle forme elencate nella tabella dei Simboli Sacri ed è decorato con gemme o dipinto per canalizzare la magia divina. Un Chierico o un Paladino può usare un Simbolo Sacro come Focus da incantatore.</p><p>La tabella indica se un Simbolo Sacro deve essere tenuto, indossato o portato su stoffa (come un tabarro o uno stendardo) o su uno Scudo.</p><table><caption>Simboli Sacri</caption><thead><tr><td>Simbolo</td><td>Peso</td><td>Costo</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbhsyAmuletworn]{Amuleto} (indossato o tenuto)</td><td>0,5 kg</td><td>5 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbhsyEmblemborn]{Emblema} (portato su stoffa o su uno Scudo)</td><td>—</td><td>5 MO</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbhsyReliquaryh]{Reliquiario} (tenuto)</td><td>1 kg</td><td>5 MO</td></tr></tbody></table>"
+    },
+    "phbagHolyWater00": {
+      "name": "Acqua santa",
+      "description": "<p>Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Acqua santa. Bersaglia una creatura che puoi vedere entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o subire 2d8 danni radiosi se è un Immondo o un Non Morto.</p>",
+      "activities": {
+        "ArV3jMOIvfj5c5y9": {
+          "name": "Lanciare"
+        }
+      }
+    },
+    "phbagHuntingTrap": {
+      "name": "Trappola da caccia",
+      "description": "<p>Come azione di Utilizzare, puoi piazzare una Trappola da caccia, un anello d’acciaio dentato che scatta quando una creatura calpesta la piastra di pressione al centro. La trappola è fissata tramite una catena pesante a un oggetto immobile, come un albero o un picchetto nel terreno. Una creatura che calpesta la piastra deve superare un tiro salvezza su Destrezza con CD 13 o subire 1d4 danni perforanti e avere la Velocità ridotta a 0 fino all’inizio del suo turno successivo. Finché non si libera, il movimento della creatura è limitato dalla lunghezza della catena (tipicamente 0,9 metri). Una creatura può usare la propria azione per effettuare una prova di Forza (Atletica) con CD 13, liberando sé stessa o un’altra creatura entro la sua portata con un successo. Ogni prova fallita infligge [[/damage 1 type=piercing]] danno alla creatura intrappolata.</p>",
+      "activities": {
+        "JjJCLmn9qZmCzlxX": {
+          "name": "Fuggire"
+        }
+      },
+      "effects": {
+        "9jl46RZ5GOjs9QlJ": {
+          "name": "Intrappolato"
+        }
+      }
+    },
+    "phbagInk00000000": {
+      "name": "Inchiostro",
+      "description": "<p>L’Inchiostro è contenuto in una boccetta da 30 ml, sufficiente per scrivere circa 500 pagine.</p>"
+    },
+    "phbagInkPen00000": {
+      "name": "Penna d’inchiostro",
+      "description": "<p>Usando l’Inchiostro, una Penna d’inchiostro serve per scrivere o disegnare.</p>"
+    },
+    "phbagJug00000000": {
+      "name": "Boccale",
+      "description": "<p>Un Boccale contiene fino a 3,79 litri.</p>"
+    },
+    "phbagLadder00000": {
+      "name": "Scala",
+      "description": "<p>Una Scala è alta 3 metri. Devi arrampicarti per salire o scendere.</p>"
+    },
+    "phbagLamp0000000": {
+      "name": "Lampada",
+      "description": "<p>Una Lampada brucia @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio} come combustibile ed emette luce intensa in un raggio di 4,5 metri e luce fioca per ulteriori 9 metri.</p>",
+      "activities": {
+        "khBeGXY2PYjIvbvA": {
+          "name": "Luce"
+        }
+      }
+    },
+    "phbagLanternBull": {
+      "name": "Lanterna a occhio di bue",
+      "description": "<p>Una Lanterna a occhio di bue brucia Olio come combustibile ed emette luce intensa in un Cono di 18 metri e luce fioca per ulteriori 18 metri.</p>",
+      "activities": {
+        "YuK3Zl78vcfJq0Gd": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "phbagLanternHood": {
+      "name": "Lanterna con cappuccio",
+      "description": "<p>Una Lanterna con cappuccio brucia Olio come combustibile ed emette luce intensa in un raggio di 9 metri e luce fioca per ulteriori 9 metri. Come azione Bonus, puoi abbassare il cappuccio, riducendo la luce a luce fioca in un raggio di 1,5 metri, oppure rialzarlo.</p>",
+      "activities": {
+        "IU6trhDShBQzMABE": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "phbagLock0000000": {
+      "name": "Lucchetto",
+      "description": "<p>Un Lucchetto viene fornito con una chiave. Senza la chiave, una creatura può usare gli @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulThievesToo]{Strumenti da scasso} per scassinare questo Lucchetto superando una prova di [[/check slt 15]].</p>"
+    },
+    "phbagMagnifyingG": {
+      "name": "Lente d’ingrandimento",
+      "description": "<p>Una Lente d’ingrandimento conferisce vantaggio a qualsiasi prova di caratteristica effettuata per valutare o ispezionare un oggetto molto dettagliato. Accendere un fuoco con una Lente d’ingrandimento richiede luce intensa come quella solare, esca da incendiare e circa 5 minuti affinché il fuoco si accenda.</p>"
+    },
+    "phbagManacles000": {
+      "name": "Manette",
+      "description": "<p>Come azione di Utilizzare, puoi usare le Manette per legare una creatura Piccola o Media riluttante entro 1,5 metri da te che abbia la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained], se superi una prova di Destrezza (Rapidità di Mano) con CD 13. Mentre è ammanettata, la creatura ha Svantaggio ai tiri per colpire, e ottiene la condizione Trattenuto se le Manette sono fissate a una catena o gancio ancorato. Liberarsi richiede una prova riuscita di Destrezza (Rapidità di Mano) con CD 20 come azione. Spezzare le Manette richiede una prova riuscita di Forza (Atletica) con CD 25 come azione.</p><p>Ogni paio di Manette è fornito di chiave. Senza la chiave, una creatura può usare Strumenti da scasso per aprire la serratura con una prova riuscita di [[/tool thief dex 15]].</p>",
+      "activities": {
+        "LPW3NsIFCn3pYMjY": {
+          "name": "Legare"
+        },
+        "IpcLYRMUOUk7dKpE": {
+          "name": "Prova per Sfuggire"
+        },
+        "HStudlka63uekHM2": {
+          "name": "Prova per Spezzare"
+        }
+      },
+      "effects": {
+        "hKJK8c3uwhFNdn5m": {
+          "name": "In Manette"
+        }
+      }
+    },
+    "phbagMap00000000": {
+      "name": "Mappa",
+      "description": "<p>Se consulti una Mappa accurata, ottieni un bonus di +5 alle prove di Saggezza (Sopravvivenza) effettuate per orientarti nel luogo rappresentato.</p>"
+    },
+    "phbagMirror00000": {
+      "name": "Specchio",
+      "description": "<p>Uno Specchio portatile in acciaio è utile per la cura personale, ma anche per sbirciare dietro gli angoli e riflettere la luce come segnale.</p>"
+    },
+    "phbagNet00000000": {
+      "name": "Rete",
+      "description": "<p>Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una Rete. Bersaglia una creatura che puoi vedere entro 4,5 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o ottenere la condizione &amp;Reference[Restrained] finché non si libera. Il bersaglio riesce automaticamente se è di taglia Enorme o superiore.</p><p>Per liberarsi, il bersaglio o una creatura entro 1,5 metri da esso deve effettuare un’azione per fare una prova di [[/skill ath 10]], liberando la creatura Trattenuta in caso di successo. Distruggere la Rete (CA 10; 5 PF; Immunità ai danni contundenti, da veleno e psichici) libera il bersaglio e termina l’effetto.</p>",
+      "effects": {
+        "67ofG0FVqrrkAHKa": {
+          "name": "Intrappolato nella Rete"
+        }
+      }
+    },
+    "phbagOil00000000": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "phbagPaper000000": {
+      "name": "Carta",
+      "description": "<p>Un foglio di Carta può contenere circa 250 parole scritte a mano.</p>"
+    },
+    "phbagParchment00": {
+      "name": "Pergamena",
+      "description": "<p>Un foglio di Pergamena può contenere circa 250 parole scritte a mano.</p>"
+    },
+    "phbagPerfume0000": {
+      "name": "Profumo",
+      "description": "<p>Il Profumo è contenuto in una fiala da 120 ml. Per 1 ora dopo aver applicato il Profumo su di te, hai Vantaggio alle prove di Carisma (Persuasione) effettuate per influenzare un Umanoide Indifferente entro 1,5 metri da te.</p>"
+    },
+    "phbagPoisonBasic": {
+      "name": "Veleno base",
+      "description": "<p>Come azione bonus, puoi usare una fiala di Veleno base per ricoprire un’arma o fino a tre munizioni. Una creatura che subisce danni perforanti o taglienti dall’arma o munizione avvelenata subisce 1d4 danni da veleno aggiuntivi. Una volta applicato, il veleno mantiene la sua efficacia per 1 minuto o finché infligge danno, a seconda di quale evento avvenga per primo.</p><section id=\"secret-YwO5GX35V4XweNWL\" class=\"secret\"><p><strong>Nota Foundry</strong></p><p>Questa funzione include un tiro per i danni da veleno.</p></section>"
+    },
+    "phbagPole0000000": {
+      "name": "Asta",
+      "description": "<p>Un’Asta è lunga 3 metri. Puoi usarla per toccare qualcosa fino a 3 metri di distanza. Se devi effettuare una prova di Forza (Atletica) come parte di un salto in alto o in lungo, puoi usare l’Asta per fare leva, ottenendo vantaggio alla prova.</p>"
+    },
+    "phbagPotIron0000": {
+      "name": "Pentola di ferro",
+      "description": "<p>Una Pentola di ferro contiene fino a 3,79 litri.</p>"
+    },
+    "phbagPotionofHea": {
+      "name": "Pozione di guarigione",
+      "description": "<p>Questa pozione è un oggetto magico. Come azione Bonus, puoi berla o somministrarla a un’altra creatura entro 1,5 metri da te. La creatura che beve il fluido rosso magico nella fiala recupera 2d4 + 2 Punti Ferita.</p>"
+    },
+    "phbagPouch000000": {
+      "name": "Sacca",
+      "description": "<p>Una Sacca contiene fino a 3 kg entro 0,0057 metri cubi.</p>"
+    },
+    "phbagPriestsPack": {
+      "name": "Dotazione da sacerdote",
+      "description": "<p>Una Dotazione da sacerdote contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlanket0000]{Coperta}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolyWater00]{Acqua santa}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}, 7 giorni di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{Veste} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}.</p>"
+    },
+    "phbagQuiver00000": {
+      "name": "Faretra",
+      "description": "<p>Una Faretra contiene fino a 20 Frecce.</p>"
+    },
+    "phbagRamPortable": {
+      "name": "Ariete portatile",
+      "description": "<p>Puoi usare un Ariete portatile per sfondare porte. Quando lo fai, ottieni un bonus di +4 alla prova di Forza. Un altro personaggio può aiutarti a usare l’ariete, conferendoti vantaggio alla prova.</p>"
+    },
+    "phbagRations0000": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "phbagRobe0000000": {
+      "name": "Veste",
+      "description": "<p>Una Veste ha significato professionale o cerimoniale. Alcuni eventi e luoghi ammettono solo persone che indossano una Veste con determinati colori o simboli.</p>"
+    },
+    "phbagRope0000000": {
+      "name": "Corda",
+      "description": "<p>Come azione di Utilizzare, puoi annodare una Corda se superi una prova di Destrezza (Rapidità di Mano) con CD 10. La Corda può essere spezzata con una prova riuscita di Forza (Atletica) con CD 20.</p><p>Puoi legare una creatura riluttante con la Corda solo se la creatura ha la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained]. Se le gambe della creatura sono legate, ottiene la condizione Trattenuto finché non si libera. Liberarsi dalla Corda richiede che la creatura superi una prova di Destrezza (Acrobazia) con CD 15 come azione.</p>",
+      "activities": {
+        "Y0LvyxjfVHNbp4CG": {
+          "name": "Legare un Nodo"
+        },
+        "rYGOWDRcT5jBKvzq": {
+          "name": "Spezzare la Corda"
+        },
+        "5q6tX1T7ONDvgJiA": {
+          "name": "Prova per Sfuggire"
+        }
+      }
+    },
+    "phbagSack0000000": {
+      "name": "Sacco",
+      "description": "<p>Un Sacco contiene fino a 15 kg entro 0,027 metri cubi.</p>"
+    },
+    "phbagScholarsPac": {
+      "name": "Dotazione da studioso",
+      "description": "<p>Una Dotazione da studioso contiene i seguenti oggetti: @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBook0000000]{Libro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{Inchiostro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{Penna d’inchiostro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}, 10 fiasche di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio}, 10 fogli di @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena} e @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}.</p>"
+    },
+    "phbagShovel00000": {
+      "name": "Pala",
+      "description": "<p>Lavorando per 1 ora, puoi usare una Pala per scavare una buca di 1,5 metri per lato nel terreno o materiale simile.</p>"
+    },
+    "phbagSignalWhist": {
+      "name": "Fischietto da segnalazione",
+      "description": "<p>Quando viene suonato come azione di Utilizzare, un Fischietto da segnalazione produce un suono udibile fino a 180 metri di distanza.</p>",
+      "activities": {
+        "xBb5IRSNGtnimaeF": {
+          "name": "Fischiare"
+        }
+      }
+    },
+    "phbagSpellScroll": {
+      "name": "Pergamena d’incantesimo, livello 1",
+      "description": "<p>Una @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCantripScro]{Pergamena d’incantesimo (Trucchetto)} o una <em>Pergamena d’incantesimo</em> (Livello 1) è un oggetto magico che contiene le parole di un trucchetto o di un incantesimo di 1° livello, rispettivamente, determinato dal creatore della pergamena. Se l’incantesimo è nella lista degli incantesimi della tua classe, puoi leggere la pergamena e lanciare l’incantesimo usando il suo normale tempo di lancio e senza fornire alcuna componente Materiale.</p><p>Se l’incantesimo richiede un tiro salvezza o un tiro per colpire, la CD del tiro salvezza dell’incantesimo è 13 e il bonus di attacco è +5. La pergamena si disintegra quando il lancio è completato.</p>"
+    },
+    "phbagSpikesIron0": {
+      "name": "Picchetti di ferro",
+      "description": "<p>I Picchetti di ferro sono venduti in fasci da dieci. Come azione di Utilizzare, puoi usare un oggetto contundente, come un Martello leggero, per piantare un picchetto nel legno, nella terra o in materiale simile. Puoi usarli per bloccare una porta o per legare una Corda o una Catena al picchetto.</p>"
+    },
+    "phbagSpyglass100": {
+      "name": "Cannocchiale",
+      "description": "<p>Gli oggetti osservati attraverso un Cannocchiale sono ingranditi fino al doppio della loro dimensione.</p>"
+    },
+    "phbagString00000": {
+      "name": "Spago",
+      "description": "<p>Lo Spago è lungo 3 metri. Puoi annodarlo come azione di Utilizzare.</p>"
+    },
+    "phbagTent0000000": {
+      "name": "Tenda",
+      "description": "<p>Una Tenda ospita fino a due creature Piccole o Medie.</p>"
+    },
+    "phbagTinderbox00": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "phbagTorch000000": {
+      "name": "Torcia",
+      "description": "<p>Una Torcia brucia per 1 ora, emettendo luce intensa in un raggio di 6 metri e luce fioca per ulteriori 6 metri. Quando effettui l’azione di Attacco, puoi attaccare con la Torcia, usandola come arma da mischia semplice. Se colpisci, il bersaglio subisce 1 danno da fuoco.</p>"
+    },
+    "phbagVial0000000": {
+      "name": "Fiala",
+      "description": "<p>Una Fiala contiene fino a 120 ml.</p>"
+    },
+    "phbagWaterskin00": {
+      "name": "Otre d’acqua",
+      "description": "<p>Un Otre d’acqua contiene fino a 2 litri. Se non bevi acqua a sufficienza, rischi la &amp;Reference[dehydration].</p>"
+    },
+    "phbamoArrows0000": {
+      "name": "Frecce",
+      "description": "<p><em><strong>Contenitore:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{Faretra}</em></p><p>Le @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAmmunitionV]{Munizioni} sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p>"
+    },
+    "phbamoBolts00000": {
+      "name": "Quadrelli",
+      "description": "<p><em><strong>Contenitore:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaseCrossbo]{Astuccio}</em></p><p>Le @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAmmunitionV]{Munizioni} sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p>"
+    },
+    "phbamoBulletsFir": {
+      "name": "Proiettili, arma da fuoco",
+      "description": "<p><em><strong>Contenitore:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</em></p><p>Le @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAmmunitionV]{Munizioni} sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p>"
+    },
+    "phbamoBulletsSli": {
+      "name": "Proiettili, fionda",
+      "description": "<p><em><strong>Contenitore:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</em></p><p>Le @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAmmunitionV]{Munizioni} sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p>"
+    },
+    "phbamoNeedles000": {
+      "name": "Aghi",
+      "description": "<p><em><strong>Contenitore:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</em></p><p>Le @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAmmunitionV]{Munizioni} sono richieste da un’arma che possiede la proprietà Munizioni. La descrizione dell’arma specifica il tipo di munizioni utilizzate. La tabella delle Munizioni elenca i vari tipi e la quantità ottenuta con l’acquisto. La tabella elenca anche l’oggetto tipicamente usato per conservarle; il contenitore deve essere acquistato separatamente.</p>"
+    },
+    "phbarmBreastplat": {
+      "name": "Corazza di piastre"
+    },
+    "phbarmChainMail0": {
+      "name": "Cotta di maglia"
+    },
+    "phbarmChainShirt": {
+      "name": "Giaco di maglia"
+    },
+    "phbarmHalfPlateA": {
+      "name": "Mezza armatura"
+    },
+    "phbarmHideArmor0": {
+      "name": "Armatura di pelle"
+    },
+    "phbarmLeatherArm": {
+      "name": "Armatura di cuoio"
+    },
+    "phbarmPaddedArmo": {
+      "name": "Armatura imbottita"
+    },
+    "phbarmPlateArmor": {
+      "name": "Armatura completa"
+    },
+    "phbarmRingMail00": {
+      "name": "Corazza ad anelli"
+    },
+    "phbarmScaleMail0": {
+      "name": "Corazza a scaglie"
+    },
+    "phbarmShield0000": {
+      "name": "Scudo",
+      "description": "<p>Ottieni il beneficio alla Classe Armatura di uno Scudo solo se hai addestramento nel suo uso.</p>"
+    },
+    "phbarmSplintArmo": {
+      "name": "Corazza a strisce"
+    },
+    "phbarmStuddedLea": {
+      "name": "Armatura di cuoio borchiato"
+    },
+    "phbdfcSprigofmis": {
+      "name": "Ramo di vischio",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagDruidicFocu]{Focus Druidico} assume una delle forme elencate nella tabella dei Focus Druidici ed è scolpito, legato con nastri o dipinto per canalizzare la magia primordiale. Un Druido o un Ranger può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbdfcWoodenstaf": {
+      "name": "Bastone di legno",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagDruidicFocu]{Focus Druidico} assume una delle forme elencate nella tabella dei Focus Druidici ed è scolpito, legato con nastri o dipinto per canalizzare la magia primordiale. Un Druido o un Ranger può usare tale oggetto come Focus da incantatore.</p><p>Questo oggetto funziona anche come @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}.</p><section class=\"secret\" id=\"secret-XEbhgCaozZsnw6QT\"><p><strong>Nota Foundry</strong></p><p>Questo oggetto è stato configurato con le proprietà aggiuntive di un Bastone ferrato.</p></section>"
+    },
+    "phbdfcYewwand000": {
+      "name": "Bacchetta di tasso",
+      "description": "<p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagDruidicFocu]{Focus Druidico} assume una delle forme elencate nella tabella dei Focus Druidici ed è scolpito, legato con nastri o dipinto per canalizzare la magia primordiale. Un Druido o un Ranger può usare tale oggetto come Focus da incantatore.</p>"
+    },
+    "phbgstDice000000": {
+      "name": "Dadi",
+      "description": "<p><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Capire se qualcuno sta barando (CD 10) oppure vincere la partita (CD 20)</p>",
+      "activities": {
+        "snf3qwCBELlFasdZ": {
+          "name": "Scoprire un Imbroglio"
+        },
+        "Xa5CnT6vqjbhgSpN": {
+          "name": "Giocare per Vincere"
+        }
+      }
+    },
+    "phbgstDragonches": {
+      "name": "Scacchi del drago",
+      "description": "<p><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Capire se qualcuno sta barando (CD 10) oppure vincere la partita (CD 20)</p>",
+      "activities": {
+        "NDaV33ElahCIeFGJ": {
+          "name": "Scoprire un Imbroglio"
+        },
+        "HVVXAdVmahZwMWmn": {
+          "name": "Giocare per Vincere"
+        }
+      }
+    },
+    "phbgstPlayingcar": {
+      "name": "Carte da gioco",
+      "description": "<p><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Capire se qualcuno sta barando (CD 10) oppure vincere la partita (CD 20)</p>",
+      "activities": {
+        "X7yHLXqHjM0kC0Jw": {
+          "name": "Scoprire un Imbroglio"
+        },
+        "el0b7gglRR0etmB0": {
+          "name": "Giocare per Vincere"
+        }
+      }
+    },
+    "phbgstThreedrago": {
+      "name": "Tre Draghi al Buio",
+      "description": "<p><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Capire se qualcuno sta barando (CD 10) oppure vincere la partita (CD 20)</p>",
+      "activities": {
+        "EbM17Ylyo84xBjwb": {
+          "name": "Scoprire un Imbroglio"
+        },
+        "gUPVf8vkBC1YlPN0": {
+          "name": "Giocare per Vincere"
+        }
+      }
+    },
+    "phbhsyAmuletworn": {
+      "name": "Amuleto",
+      "description": "<p><em><strong>Requisito d’uso: </strong>Indossato o tenuto</em></p><p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolySymbolV]{Simbolo Sacro} assume una delle forme elencate nella tabella dei Simboli Sacri ed è decorato con gemme o dipinto per canalizzare la magia divina. Un Chierico o un Paladino può usare un Simbolo Sacro come Focus da incantatore.</p>"
+    },
+    "phbhsyEmblemborn": {
+      "name": "Emblema",
+      "description": "<p><em><strong>Requisito d’uso: </strong>Portato su stoffa o su uno Scudo</em></p><p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolySymbolV]{Simbolo Sacro} assume una delle forme elencate nella tabella dei Simboli Sacri ed è decorato con gemme o dipinto per canalizzare la magia divina. Un Chierico o un Paladino può usare un Simbolo Sacro come Focus da incantatore.</p>"
+    },
+    "phbhsyReliquaryh": {
+      "name": "Reliquiario",
+      "description": "<p><em><strong>Requisito d’uso: </strong>Tenuto</em></p><p>Un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHolySymbolV]{Simbolo Sacro} assume una delle forme elencate nella tabella dei Simboli Sacri ed è decorato con gemme o dipinto per canalizzare la magia divina. Un Chierico o un Paladino può usare un Simbolo Sacro come Focus da incantatore.</p>"
+    },
+    "phbmusBagpipes00": {
+      "name": "Cornamusa",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "CC7piQjkR6p4CI1N": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "CJszIKH8JldMrgx8": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusDrum000000": {
+      "name": "Tamburo",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "LqgwTSdc7UQxSuRf": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "Gp0oZApy9ygRjom3": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusDulcimer00": {
+      "name": "Salterio",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "Kb811duGqW9XeVfD": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "4Kdc4kFSmsrhoBiB": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusFlute00000": {
+      "name": "Flauto",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "uOwGcYrrpv2U4tNt": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "BJ2uJJ9CHUFOLnei": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusHorn000000": {
+      "name": "Corno",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "8k3LD7TVIH6vvzi7": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "ijMZxlEipxTbukhT": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusLute000000": {
+      "name": "Liuto",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "zlDJ7Llgwkqp2J9N": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "SDxZp9JVBHGgAQUU": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusLyre000000": {
+      "name": "Lira",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "d6eRHAV6fceuC5FN": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "cSIpON2kKXcoCe1T": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusPanflute00": {
+      "name": "Flauto di Pan",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "geguSdrqAMj6NlWb": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "7p2XS89osRnThY69": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusShawm00000": {
+      "name": "Piffero",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "ZWWjpnZKCCyH9e6P": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "3snlGseDtpUO13gU": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbmusViol000000": {
+      "name": "Viola",
+      "description": "<p><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Suonare un motivo conosciuto (CD 10) oppure improvvisare un brano (CD 15)</p>",
+      "activities": {
+        "75CpViXTZBViOpNm": {
+          "name": "Suonare una Melodia Conosciuta"
+        },
+        "Js5Arad9LXLyzU4s": {
+          "name": "Improvvisare una Canzone"
+        }
+      }
+    },
+    "phbtulAlchemists": {
+      "name": "Strumenti da alchimista",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Identificare una sostanza (CD 15) oppure accendere un fuoco (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAcid0000000]{Acido}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAlchemistsF]{Fuoco dell’Alchimista}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagComponentPo]{Sacca delle componenti}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagOil00000000]{Olio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPaper000000]{Carta}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPerfume0000]{Profumo}</p>"
+    },
+    "phbtulBrewersSup": {
+      "name": "Strumenti da birraio",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Rilevare una bevanda avvelenata (CD 15) oppure identificare un tipo di alcol (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAntitoxin00]{Antitossina}</p>",
+      "activities": {
+        "3OFmxXtcOkeG70rl": {
+          "name": "Individuare Bevanda Avvelenata"
+        },
+        "0jzVWvMqR981vABJ": {
+          "name": "Identificare Alcolici"
+        }
+      }
+    },
+    "phbtulCalligraph": {
+      "name": "Strumenti da calligrafo",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Scrivere un testo con abbellimenti notevoli che proteggono dalla falsificazione (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInk00000000]{Inchiostro}, <em>Pergamena d’incantesimo</em></p>"
+    },
+    "phbtulCarpenters": {
+      "name": "Strumenti da carpentiere",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Forza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Sigillare o forzare una porta o un contenitore (CD 20)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{Randello}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{Randello pesante}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBarrel00000]{Barile}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChest000000]{Scrigno}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLadder00000]{Scala}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPole0000000]{Asta}, @UUID[Compendium.dnd5e.items.Item.srTRzwTfWKO5opOo]{Ariete portatile}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torcia}</p>",
+      "activities": {
+        "FA1LisaMRSw353K6": {
+          "name": "Sigillare o Forzare"
+        }
+      }
+    },
+    "phbtulCartograph": {
+      "name": "Strumenti da cartografo",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Redigere una mappa di una piccola area (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMap00000000]{Mappa}</p>",
+      "activities": {
+        "Q3W6zdSkQt4HEpX8": {
+          "name": "Disegnare una Mappa"
+        }
+      }
+    },
+    "phbtulCobblersTo": {
+      "name": "Strumenti da calzolaio",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Modificare calzature per conferire Vantaggio alla successiva prova di Destrezza (Acrobazia) di chi le indossa (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClimbersKit]{Kit da arrampicata}</p>",
+      "activities": {
+        "dnvBdyoNniSVN9Ky": {
+          "name": "Modificare Calzature"
+        }
+      }
+    },
+    "phbtulCooksUtens": {
+      "name": "Utensili da cucina",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Migliorare il sapore del cibo (CD 10) oppure rilevare cibo avariato o avvelenato (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRations0000]{Razioni}</p>",
+      "activities": {
+        "CxQN6WZyRt5IGrNj": {
+          "name": "Migliorare il Sapore"
+        },
+        "XpIVwyE6VhHNBoae": {
+          "name": "Individuare Cibo Avariato o Avvelenato"
+        }
+      }
+    },
+    "phbtulDisguiseKi": {
+      "name": "Kit da travestimento",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Carisma</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Applicare trucco (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCostume0000]{Costume}</p>",
+      "activities": {
+        "SgFQStIx3w0ADo05": {
+          "name": "Applicare il Trucco"
+        }
+      }
+    },
+    "phbtulForgeryKit": {
+      "name": "Kit da falsario",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Imitare fino a 10 parole della grafia di qualcun altro (CD 15) oppure duplicare un sigillo in cera (CD 20)</p>",
+      "activities": {
+        "rIanv5IgN2QhpKSK": {
+          "name": "Imitare la Grafia"
+        },
+        "HcOxYMy4gmRHLJiF": {
+          "name": "Duplicare un Sigillo di Cera"
+        }
+      }
+    },
+    "phbtulGlassblowe": {
+      "name": "Strumenti da vetraio",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Determinare cosa ha contenuto un oggetto di vetro nelle ultime 24 ore (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd5e.items.Item.HZp69hhyNZUUCipF]{Bottiglia di vetro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMagnifyingG]{Lente d’ingrandimento}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSpyglass100]{Cannocchiale}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagVial0000000]{Fiala}</p>",
+      "activities": {
+        "Ah1G0WFrQCrH8Ct4": {
+          "name": "Determinare il Contenuto Precedente"
+        }
+      }
+    },
+    "phbtulHerbalismK": {
+      "name": "Kit da erborista",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Identificare una pianta (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagAntitoxin00]{Antitossina}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCandle00000]{Candela}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHealersKit0]{Kit del guaritore}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPotionofHea]{Pozione di guarigione}</p>",
+      "activities": {
+        "EEn8IAiinlOlAluN": {
+          "name": "Identificare una Pianta"
+        }
+      }
+    },
+    "phbtulJewelersTo": {
+      "name": "Strumenti da gioielliere",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Determinare il valore di una gemma (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> Focus arcano, Simbolo sacro</p>",
+      "activities": {
+        "ghdkI4seBn7XykXx": {
+          "name": "Stimare il Valore"
+        }
+      }
+    },
+    "phbtulLeatherwor": {
+      "name": "Strumenti da conciatore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Aggiungere un motivo decorativo a un oggetto di cuoio (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepSling00000]{Fionda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepWhip000000]{Frusta}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmHideArmor0]{Armatura di pelle}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmLeatherArm]{Armatura di cuoio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmStuddedLea]{Armatura di cuoio borchiato}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBackpack000]{Zaino}, @UUID[Compendium.dnd5e.items.Item.eJtPBiZtr2pp6ynt]{Astuccio per quadrelli}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaseMaporSc]{Astuccio per mappe o pergamene}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagParchment00]{Pergamena}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagQuiver00000]{Faretra}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagWaterskin00]{Otre d’acqua}</p>",
+      "activities": {
+        "9GMvXIRK14ghlLel": {
+          "name": "Aggiungere un Motivo"
+        }
+      }
+    },
+    "phbtulMasonsTool": {
+      "name": "Strumenti da muratore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Forza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Scalpellare un simbolo o un foro nella pietra (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlockandTac]{Paranco}</p>",
+      "activities": {
+        "fEjYUIHLH9OahqE8": {
+          "name": "Scalpellare un Simbolo o un Foro"
+        }
+      }
+    },
+    "phbtulNavigators": {
+      "name": "Strumenti da navigatore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Tracciare una rotta (CD 10) oppure determinare la posizione osservando le stelle (CD 15)</p>",
+      "activities": {
+        "tbXPqxy6Ukm9WnSs": {
+          "name": "Tracciare una Rotta"
+        },
+        "TPOgnShxoZdAsFXc": {
+          "name": "Determinare la Posizione Osservando le Stelle"
+        }
+      }
+    },
+    "phbtulPaintersSu": {
+      "name": "Strumenti da pittore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Saggezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Dipingere un’immagine riconoscibile di qualcosa che hai visto (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> Focus druidico, Simbolo sacro</p>",
+      "activities": {
+        "Zy0IXp9aMcAicN4l": {
+          "name": "Dipingere un’Immagine Riconoscibile"
+        }
+      }
+    },
+    "phbtulPoisonersK": {
+      "name": "Kit da avvelenatore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Rilevare un oggetto avvelenato (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPoisonBasic]{Veleno base}</p>",
+      "activities": {
+        "LLPutFBLFtMUNR0H": {
+          "name": "Rilevare un Oggetto Avvelenato"
+        }
+      }
+    },
+    "phbtulPottersToo": {
+      "name": "Strumenti da vasaio",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Intelligenza <strong>Peso:</strong> 1,5 kg</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Determinare cosa ha contenuto un oggetto di ceramica nelle ultime 24 ore (CD 15)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagJug00000000]{Boccale}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}</p>",
+      "activities": {
+        "Wf4qq2yDYECwuUBG": {
+          "name": "Determinare il Contenuto Precedente"
+        }
+      }
+    },
+    "phbtulSmithsTool": {
+      "name": "Strumenti da fabbro",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Forza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Forzare una porta o un contenitore (CD 20)</p><p class=\"phb-meta\"><strong>Creare:</strong> Qualsiasi arma da mischia (eccetto Randello, Randello pesante, Bastone ferrato e Frusta), armature medie (eccetto Armatura di pelle), armature pesanti, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{Biglie}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBucket00000]{Secchio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Triboli}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagChain000000]{Catena}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCrowbar0000]{Piede di porco}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsFir]{Proiettili per arma da fuoco}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagGrapplingHo]{Rampino}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{Pentola di ferro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSpikesIron0]{Picchetti di ferro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBulletsSli]{Proiettili per fionda}</p>",
+      "activities": {
+        "NkpANzY0LKUz2Vm0": {
+          "name": "Forzare"
+        }
+      }
+    },
+    "phbtulThievesToo": {
+      "name": "Strumenti da scasso",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Scassinare una serratura (CD 15) oppure disattivare una trappola (CD 15)</p>",
+      "activities": {
+        "4pIHxWxCdaF3Ieok": {
+          "name": "Scassinare una Serratura o Disattivare una Trappola"
+        }
+      }
+    },
+    "phbtulTinkersToo": {
+      "name": "Strumenti da artigiano",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Assemblare un oggetto Minuscolo composto da rottami, che si disfa dopo 1 minuto (CD 20)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepMusket0000]{Moschetto}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepPistol0000]{Pistola}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Campana}, @UUID[Compendium.dnd5e.items.Item.UkWdyJYQTfVX2cJW]{Lanterna a occhio di bue}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagFlask000000]{Fiasca}, @UUID[Compendium.dnd5e.items.Item.wjHtGnd05SPdURqE]{Lanterna con cappuccio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHuntingTrap]{Trappola da caccia}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLock0000000]{Lucchetto}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagManacles000]{Manette}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagMirror00000]{Specchio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{Pala}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSignalWhist]{Fischietto da segnalazione}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}</p>",
+      "activities": {
+        "JSVBIHDQAhgJf1jV": {
+          "name": "Assemblare un Oggetto Minuscolo"
+        }
+      }
+    },
+    "phbtulWeaversToo": {
+      "name": "Strumenti da tessitore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Rammendare uno strappo in un indumento (CD 10) oppure cucire un motivo Minuscolo (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbarmPaddedArmo]{Armatura imbottita}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBasket00000]{Cestino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBedroll0000]{Sacco a pelo}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlanket0000]{Coperta}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesFine]{Abiti eleganti}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagNet00000000]{Rete}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRobe0000000]{Veste}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagSack0000000]{Sacco}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagString00000]{Spago}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{Tenda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagClothesTrav]{Abiti da viaggio}</p>",
+      "activities": {
+        "UccmCl9KzcTB4zGS": {
+          "name": "Rammendare o Cucire"
+        }
+      }
+    },
+    "phbtulWoodcarver": {
+      "name": "Strumenti da intagliatore",
+      "description": "<p class=\"phb-meta\"><strong>Caratteristica:</strong> Destrezza</p><p class=\"phb-meta\"><strong>Utilizzare:</strong> Intagliare un motivo nel legno (CD 10)</p><p class=\"phb-meta\"><strong>Creare:</strong> @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{Randello}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{Randello pesante}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}, Armi a distanza (eccetto Pistola, Moschetto e Fionda), Focus Arcano, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoArrows0000]{Frecce}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoBolts00000]{Quadrelli}, Focus Druidico, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagInkPen00000]{Penna d’inchiostro}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbamoNeedles000]{Aghi}</p>",
+      "activities": {
+        "BUtZN2MAxVTxHX0S": {
+          "name": "Intagliare un Motivo"
+        }
+      }
+    },
+    "phbwepBattleaxe0": {
+      "name": "Ascia da battaglia"
+    },
+    "phbwepBlowgun000": {
+      "name": "Cerbottana"
+    },
+    "phbwepClub000000": {
+      "name": "Randello"
+    },
+    "phbwepDagger0000": {
+      "name": "Pugnale"
+    },
+    "phbwepDart000000": {
+      "name": "Dardo"
+    },
+    "phbwepFlail00000": {
+      "name": "Mazzafrusto"
+    },
+    "phbwepGlaive0000": {
+      "name": "Falcione"
+    },
+    "phbwepGreataxe00": {
+      "name": "Ascia bipenne"
+    },
+    "phbwepGreatclub0": {
+      "name": "Randello pesante"
+    },
+    "phbwepGreatsword": {
+      "name": "Spadone"
+    },
+    "phbwepHalberd000": {
+      "name": "Alabarda"
+    },
+    "phbwepHandCrossb": {
+      "name": "Balestra a mano"
+    },
+    "phbwepHandaxe000": {
+      "name": "Ascia"
+    },
+    "phbwepHeavyCross": {
+      "name": "Balestra pesante"
+    },
+    "phbwepJavelin000": {
+      "name": "Giavellotto"
+    },
+    "phbwepLance00000": {
+      "name": "Lancia da cavaliere"
+    },
+    "phbwepLightCross": {
+      "name": "Balestra leggera"
+    },
+    "phbwepLightHamme": {
+      "name": "Martello leggero"
+    },
+    "phbwepLongbow000": {
+      "name": "Arco lungo"
+    },
+    "phbwepLongsword0": {
+      "name": "Spada lunga"
+    },
+    "phbwepMace000000": {
+      "name": "Mazza"
+    },
+    "phbwepMaul000000": {
+      "name": "Maglio"
+    },
+    "phbwepMorningsta": {
+      "name": "Mazza chiodata"
+    },
+    "phbwepMusket0000": {
+      "name": "Moschetto"
+    },
+    "phbwepPike000000": {
+      "name": "Picca"
+    },
+    "phbwepPistol0000": {
+      "name": "Pistola"
+    },
+    "phbwepQuartersta": {
+      "name": "Bastone ferrato"
+    },
+    "phbwepRapier0000": {
+      "name": "Stocco"
+    },
+    "phbwepScimitar00": {
+      "name": "Scimitarra"
+    },
+    "phbwepShortbow00": {
+      "name": "Arco corto"
+    },
+    "phbwepShortsword": {
+      "name": "Spada corta"
+    },
+    "phbwepSickle0000": {
+      "name": "Falcetto"
+    },
+    "phbwepSling00000": {
+      "name": "Fionda"
+    },
+    "phbwepSpear00000": {
+      "name": "Lancia"
+    },
+    "phbwepTrident000": {
+      "name": "Tridente"
+    },
+    "phbwepWarPick000": {
+      "name": "Piccone da guerra"
+    },
+    "phbwepWarhammer0": {
+      "name": "Martello da guerra"
+    },
+    "phbwepWhip000000": {
+      "name": "Frusta"
+    },
+    "phiPN9UzkXk3i5xh": {
+      "name": "Libro",
+      "description": "<p>Un Libro contiene narrativa o saggistica. Se consulti un Libro di saggistica accurato sul suo argomento, ottieni un bonus di +5 alle prove di Intelligenza (Arcano, Storia, Natura o Religione) che effettui su quell’argomento.</p>"
+    },
+    "pjxpIVbJEfOvM240": {
+      "name": "Abiti eleganti",
+      "description": "<p>Completo di abiti progettati specificamente per essere costosi e mostrarlo.</p>"
+    },
+    "q6nVEb4XnTWxqA81": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "rIuY5ZDJh6ctfUwG": {
+      "name": "Acciarino",
+      "description": "<p>Un Acciarino è un piccolo contenitore che racchiude selce, ferro battifuoco ed esca (di solito stoffa secca imbevuta di olio leggero) usati per accendere un fuoco. Usarlo per accendere una Candela, una Lampada, una Lanterna o una Torcia — o qualsiasi altra cosa con combustibile esposto — richiede un’azione bonus. Accendere qualsiasi altro tipo di fuoco richiede 1 minuto.</p>",
+      "activities": {
+        "lshQ6ZeI69B0aRpu": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "rZATMqE6y9uD3uzz": {
+      "name": "Carta",
+      "description": "<p>Un foglio di Carta può contenere circa 250 parole scritte a mano.</p>"
+    },
+    "rvz6gQc3OcOMgIQz": {
+      "name": "Piede di porco",
+      "description": "<p>Usare un Piede di porco ti conferisce Vantaggio alle prove di Forza in cui è possibile applicare la leva del Piede di porco.</p>"
+    },
+    "rwITntQ6OAy0neX8": {
+      "name": "Olio",
+      "description": "<p>Puoi cospargere una creatura, un oggetto o uno spazio con l’Olio oppure usarlo come combustibile, come descritto di seguito.</p><p><strong>Cospargere una creatura o un oggetto.</strong> Quando effettui l’azione di Attacco, puoi sostituire uno dei tuoi attacchi lanciando una fiasca di Olio. Bersaglia una creatura o un oggetto entro 6 metri da te. Il bersaglio deve superare un tiro salvezza su Destrezza (CD 8 + il tuo modificatore di Destrezza + il tuo Bonus di Competenza) o rimanere ricoperto d’olio. Se il bersaglio subisce danni da fuoco prima che l’olio si asciughi (dopo 1 minuto), subisce ulteriori [[/damage 5 type=fire]] danni da fuoco dall’olio che brucia.</p><p><strong>Cospargere uno spazio.</strong> Puoi effettuare l’azione di Utilizzare per versare una fiasca di Olio su terreno piano e coprire un’area quadrata di 1,5 metri entro 1,5 metri da te. Se acceso, l’olio brucia fino alla fine del turno 2 round dopo l’accensione (o 12 secondi) e infligge 5 danni da fuoco a qualsiasi creatura che entri nell’area o vi termini il proprio turno. Una creatura può subire questo danno solo una volta per turno.</p><p><strong>Combustibile.</strong> L’Olio funge da combustibile per Lampade e Lanterne. Una volta accesa, una fiasca di Olio brucia per 6 ore in una Lampada o Lanterna. Questa durata non deve essere consecutiva: puoi spegnere l’Olio che brucia (come azione di Utilizzare) e riaccenderlo finché non ha bruciato per un totale di 6 ore.</p>",
+      "activities": {
+        "FoeoumkYcnAsGCRo": {
+          "name": "Lanciare"
+        },
+        "mDj3jtAY6ICmi1ZL": {
+          "name": "Cospargere uno Spazio"
+        }
+      }
+    },
+    "ts2DfyhdfsR092Td": {
+      "name": "Candela",
+      "description": "<p>Per 1 ora, una Candela accesa emette luce intensa in un raggio di 1,5 metri e luce fioca per ulteriori 1,5 metri.</p>",
+      "activities": {
+        "8kldn9CuzuAz7dVb": {
+          "name": "Accendere"
+        }
+      }
+    },
+    "uBvsyY44RP4LJLzp": {
+      "name": "Penna d’inchiostro",
+      "description": "<p>Usando l’Inchiostro, una Penna d’inchiostro serve per scrivere o disegnare.</p>"
+    },
+    "vi0j4PYnO596a2L1": {
+      "name": "Inchiostro",
+      "description": "<p>L’Inchiostro è contenuto in una boccetta da 30 ml, sufficiente per scrivere circa 500 pagine.</p>"
+    },
+    "x8jC9e00t4cUYiKR": {
+      "name": "Corda",
+      "description": "<p>Come azione di Utilizzare, puoi annodare una Corda se superi una prova di Destrezza (Rapidità di Mano) con CD 10. La Corda può essere spezzata con una prova riuscita di Forza (Atletica) con CD 20.</p><p>Puoi legare una creatura riluttante con la Corda solo se la creatura ha la condizione &amp;Reference[Grappled], &amp;Reference[Incapacitated] o &amp;Reference[Restrained]. Se le gambe della creatura sono legate, ottiene la condizione Trattenuto finché non si libera. Liberarsi dalla Corda richiede che la creatura superi una prova di Destrezza (Acrobazia) con CD 15 come azione.</p>",
+      "activities": {
+        "Y0LvyxjfVHNbp4CG": {
+          "name": "Legare un Nodo"
+        },
+        "rYGOWDRcT5jBKvzq": {
+          "name": "Spezzare la Corda"
+        },
+        "5q6tX1T7ONDvgJiA": {
+          "name": "Prova per Sfuggire"
+        }
+      }
+    },
+    "x9BzTUcsOj6K6OJE": {
+      "name": "Penna d’inchiostro",
+      "description": "<p>Usando l’Inchiostro, una Penna d’inchiostro serve per scrivere o disegnare.</p>"
+    },
+    "xP6OWuEaxQbDUfJV": {
+      "name": "Razioni",
+      "description": "<p>Le Razioni consistono in cibo pronto per il viaggio, tra cui carne essiccata, frutta secca, gallette e noci. Vedi &amp;Reference[Malnutrition] nel glossario delle regole per i rischi del non mangiare.</p>"
+    },
+    "yoRKNd2QddQp1XuX": {
+      "name": "Profumo",
+      "description": "<p>Il Profumo è contenuto in una fiala da 120 ml. Per 1 ora dopo aver applicato il Profumo su di te, hai Vantaggio alle prove di Carisma (Persuasione) effettuate per influenzare un Umanoide Indifferente entro 1,5 metri da te.</p>"
+    }
+  }
+}

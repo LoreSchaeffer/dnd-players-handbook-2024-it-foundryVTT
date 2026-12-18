@@ -1,0 +1,905 @@
+{
+  "label": "Talenti",
+  "mapping": {
+    "description": "system.description.value",
+    "activities": {
+      "path": "system.activities",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "keyed",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "chatFlavor": "description.chatFlavor",
+        "description": {
+          "path": "description",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "value": "value",
+            "chatFlavor": "chatFlavor"
+          }
+        },
+        "roll": {
+          "path": "roll",
+          "converter": "structured",
+          "cardinality": "one",
+          "mapping": {
+            "name": "name"
+          }
+        },
+        "profiles": {
+          "path": "profiles",
+          "converter": "structured",
+          "cardinality": "many",
+          "container": "array",
+          "key": "_id",
+          "mapping": {
+            "name": "name"
+          }
+        }
+      }
+    },
+    "effects": {
+      "path": "effects",
+      "converter": "structured",
+      "cardinality": "many",
+      "container": "array",
+      "key": "_id",
+      "mapping": {
+        "name": "name",
+        "description": "description"
+      }
+    },
+    "requirements": "system.requirements",
+    "advancement": {
+      "path": "system.advancement",
+      "converter": "phbItAdvancement"
+    }
+  },
+  "folders": {
+    "Epic Boon Feats": "Talenti di Dono Epico",
+    "Fighting Style Feats": "Talenti di Stile di Combattimento",
+    "General Feats": "Talenti Generali",
+    "Origin Feats": "Talenti di Origine"
+  },
+  "entries": {
+    "phbBoonofCombatP": {
+      "name": "Dono della Prodezza in Combattimento",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Mira Impareggiabile.</strong> Quando manchi con un tiro per colpire, puoi invece colpire. Una volta usato questo beneficio, non puoi usarlo di nuovo fino all'inizio del tuo turno successivo.</p>",
+      "requirements": "Livello 19"
+    },
+    "phbBoonofDimensi": {
+      "name": "Dono del Viaggio Dimensionale",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Passi Fulminei.</strong> Subito dopo aver effettuato l'azione di Attacco o l'azione di Magia, puoi teletrasportarti fino a 9 metri in uno spazio libero che puoi vedere.</p>",
+      "requirements": "Livello 19",
+      "activities": {
+        "2nds7MCSvJOeZ3Ar": {
+          "name": "Teletrasporto"
+        }
+      }
+    },
+    "phbBoonofEnergyR": {
+      "name": "Dono della Resistenza Energetica",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Resistenze Energetiche.</strong> Ottieni Resistenza a due dei seguenti tipi di danno a tua scelta: acido, freddo, fuoco, fulmine, necrotico, veleno, psichico, radioso o tuono. Ogni volta che completi un Riposo Lungo, puoi cambiare le tue scelte.</p><p><strong>Deviazione Energetica.</strong> Quando subisci danni di uno dei tipi scelti per il beneficio Resistenze Energetiche, puoi usare una reazione per indirizzare danni dello stesso tipo verso un'altra creatura che puoi vedere entro 18 metri da te e che non si trovi dietro una &amp;Reference[Total Cover]{Copertura totale}. Se lo fai, quella creatura deve superare un tiro salvezza su Destrezza (CD 8 più il tuo modificatore di Costituzione e il tuo Bonus di Competenza) o subire danni pari a 2d12 più il tuo modificatore di Costituzione.</p><section class=\"secret\" id=\"secret-YvvZOk14Rk8qwLgW\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Scegli Resistenze</strong> include un Effetto Attivo per ciascuna Resistenza che puoi applicare a te stesso. Quando scegli nuove Resistenze, assicurati di eliminare o disattivare gli Effetti Attivi selezionati in precedenza nella scheda \"Effetti\" del tuo personaggio.</p><p>L'attività di reazione <strong>Deviazione Energetica</strong> include un tiro salvezza e puoi scegliere il tipo di danno nella finestra di dialogo del tiro per i danni.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "vjZUyHXkFxNgcvoS": {
+          "name": "Scegli Resistenze"
+        },
+        "gAfgFNKzMbpNdfae": {
+          "name": "Deviazione Energetica"
+        }
+      },
+      "effects": {
+        "07g1g9xccdFmBwyg": {
+          "name": "Acido: Dono della Resistenza Energetica"
+        },
+        "6qXA1gcGkOc1uBXD": {
+          "name": "Freddo: Dono della Resistenza Energetica"
+        },
+        "UCKEyBs27AFWpWkQ": {
+          "name": "Fuoco: Dono della Resistenza Energetica"
+        },
+        "Jd6Qr8AHwIZHXCb3": {
+          "name": "Fulmine: Dono della Resistenza Energetica"
+        },
+        "Tzk4OKX0U6eYeX9i": {
+          "name": "Necrotico: Dono della Resistenza Energetica"
+        },
+        "yK1Ian5Wj9x8zWHf": {
+          "name": "Veleno: Dono della Resistenza Energetica"
+        },
+        "vJvQbFUgIehWQ82j": {
+          "name": "Psichico: Dono della Resistenza Energetica"
+        },
+        "eDF4I0i2xCfhtZY4": {
+          "name": "Radioso: Dono della Resistenza Energetica"
+        },
+        "kG9rwau6X3DOyyk3": {
+          "name": "Tuono: Dono della Resistenza Energetica"
+        }
+      }
+    },
+    "phbBoonofFate000": {
+      "name": "Dono del Fato",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Migliorare il Fato.</strong> Quando tu o un'altra creatura entro 18 metri da te superate o fallite un Test del d20, puoi tirare 2d4 e applicare il totale ottenuto come bonus o penalità al tiro del d20. Una volta usato questo beneficio, non puoi usarlo di nuovo finché non tiri l'Iniziativa o completi un Riposo Breve o un Riposo Lungo.</p><section id=\"secret-zl5SPZXJtl1mEKOl\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Migliorare il Fato</strong> include un tiro e ripristina automaticamente un utilizzo dopo un Riposo Breve o un Riposo Lungo. Tuttavia, non si ripristina automaticamente quando tiri l'Iniziativa.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "BSFYZ98EvNknWsaE": {
+          "name": "Migliorare il Fato",
+          "roll": {
+            "name": "Bonus/Penalità"
+          }
+        }
+      }
+    },
+    "phbBoonofFortitu": {
+      "name": "Dono della Tempra",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Salute Fortificata.</strong> Il tuo massimo dei Punti Ferita aumenta di 40. Inoltre, ogni volta che recuperi Punti Ferita, puoi recuperare Punti Ferita aggiuntivi pari al tuo modificatore di Costituzione (attualmente [[lookup @abilities.con.mod]]). Una volta recuperati questi Punti Ferita aggiuntivi, non puoi farlo di nuovo fino all'inizio del tuo turno successivo.</p><section id=\"secret-JgTurTuyg5ikUyQq\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo talento include un Effetto Attivo che applica automaticamente il bonus al tuo massimo dei PF.</p><p>L'attività <strong>Fortificare la Salute</strong> include la guarigione aggiuntiva.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "MoDJcgbHc7p7fm8w": {
+          "name": "Fortificare la Salute"
+        }
+      },
+      "effects": {
+        "OxnWwtmQir236NxM": {
+          "name": "Dono della Tempra"
+        }
+      }
+    },
+    "phbBoonofIrresis": {
+      "name": "Dono dell'Offensiva Irresistibile",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o di Destrezza, fino a un massimo di 30.</p><p><strong>Superare le Difese.</strong> I danni contundenti, perforanti e taglienti che infliggi ignorano sempre la Resistenza.</p><p><strong>Colpo Travolgente.</strong> Quando ottieni un 20 sul d20 di un tiro per colpire, puoi infliggere al bersaglio danni extra pari al punteggio di caratteristica aumentato da questo talento. Il tipo dei danni extra è lo stesso dell'attacco.</p><section id=\"secret-B9D2nT6vBjWr9JMV\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Gli effetti di questo talento non sono automatizzati. I danni aggiuntivi possono essere inseriti nel campo Bonus Situazionale della finestra di dialogo del tiro per i danni.</p></section>",
+      "requirements": "Livello 19"
+    },
+    "phbBoonofRecover": {
+      "name": "Dono del Recupero",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Ultima Resistenza.</strong> Quando staresti per scendere a 0 Punti Ferita, puoi invece scendere a 1 Punto Ferita e recuperare un ammontare di Punti Ferita pari alla metà del tuo massimo dei Punti Ferita. Una volta usato questo beneficio, non puoi usarlo di nuovo finché non completi un Riposo Lungo.</p><p><strong>Recuperare Vitalità.</strong> Disponi di una riserva di dieci d10. Come azione bonus, puoi spendere dadi dalla riserva, tirarli e recuperare un ammontare di Punti Ferita pari al totale del tiro. Recuperi tutti i dadi spesi quando completi un Riposo Lungo.</p><section class=\"secret\" id=\"secret-I5DVfVmEgr5OF82Q\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Ultima Resistenza</strong> ha un utilizzo gratuito per Riposo Lungo e conferisce una guarigione pari alla metà del tuo massimo dei Punti Ferita.</p><p>L'attività <strong>Recuperare Vitalità</strong> ha 10 utilizzi gratuiti per Riposo Lungo che rappresentano la tua riserva di d10. Puoi selezionare il numero che desideri usare e la formula di guarigione si aggiornerà automaticamente.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "Ir62HahPS9t1dkkL": {
+          "name": "Ultima Resistenza"
+        },
+        "Cc6ikGHpI2HshR5w": {
+          "name": "Recuperare Vitalità"
+        }
+      }
+    },
+    "phbBoonofSkill00": {
+      "name": "Dono della Competenza",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Esperto Universale.</strong> Ottieni competenza in tutte le abilità.</p><p><strong>Maestria.</strong> Scegli un'abilità in cui non possiedi Maestria. Ottieni Maestria in quell'abilità.</p>",
+      "requirements": "Livello 19",
+      "advancement": {
+        "LYGJGBlup1cdu94X": {
+          "title": "Esperto Universale"
+        },
+        "kPctelXOZvdHkoMv": {
+          "title": "Maestria"
+        }
+      }
+    },
+    "phbBoonofSpeed00": {
+      "name": "Dono della Velocità",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Artista della Fuga.</strong> Come azione bonus, puoi effettuare l'azione di &amp;Reference[Disengage]{Disimpegno}, che pone anche fine alla condizione Afferrato su di te.</p><p><strong>Rapidità.</strong> La tua Velocità aumenta di 9 metri.</p>",
+      "requirements": "Livello 19",
+      "activities": {
+        "MD9GSkARB6OaFYhq": {
+          "name": "Artista della Fuga",
+          "description": {
+            "chatFlavor": "Disimpegno e termina Afferrato"
+          }
+        }
+      },
+      "effects": {
+        "0NnhKk6NqkYKbRTJ": {
+          "name": "Dono della Velocità"
+        }
+      }
+    },
+    "phbBoonofSpellRe": {
+      "name": "Dono del Richiamo degli Incantesimi",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 30.</p><p><strong>Lancio Gratuito.</strong> Ogni volta che lanci un incantesimo usando uno slot incantesimo di livello 1–4, tira [[/r 1d4]]. Se il numero ottenuto è uguale al livello dello slot, lo slot non viene speso.</p><section id=\"secret-KMAFFZCOzi6Cuemh\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Se il numero è uguale, deseleziona l'opzione di consumo quando usi l'incantesimo.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "mN72GMXgdNXQJhJN": {
+          "name": "Tiro Lancio Gratuito",
+          "roll": {
+            "name": "Tiro"
+          }
+        }
+      }
+    },
+    "phbBoonofTruesig": {
+      "name": "Dono della Visione del Vero",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Visione del Vero.</strong> Possiedi Visione del Vero con una portata di 18 metri.</p><section id=\"secret-MmPASAH8hA8METnP\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che ti conferisce Visione del Vero con una portata di 18 metri.</p></section>",
+      "requirements": "Livello 19",
+      "effects": {
+        "IY36CpEENqnz03c5": {
+          "name": "Dono della Visione del Vero"
+        }
+      }
+    },
+    "phbBoonoftheNigh": {
+      "name": "Dono dello Spirito Notturno",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 30.</p><p><strong>Fondersi con le Ombre.</strong> Mentre ti trovi in Luce fioca o Oscurità, puoi conferirti la condizione &amp;Reference[Invisible]{Invisibile} come azione bonus. La condizione termina su di te subito dopo che effettui un'azione, un'azione bonus o una reazione.</p><p><strong>Forma d'Ombra.</strong> Mentre ti trovi in Luce fioca o Oscurità, hai Resistenza a tutti i danni eccetto i danni psichici e radiosi.</p><section id=\"secret-fpWHPSTNYUeGtg0w\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>L'Effetto Attivo <strong>Dono dello Spirito Notturno</strong> di questo privilegio include le Resistenze, ma deve essere attivato o disattivato manualmente nella scheda Effetti del tuo personaggio.</p><p>L'attività <strong>Fondersi con le Ombre</strong> include un Effetto Attivo che applica la condizione Invisibile.</p></section>",
+      "requirements": "Livello 19",
+      "activities": {
+        "z2BNb47xtdCmqViA": {
+          "name": "Fondersi con le Ombre"
+        }
+      },
+      "effects": {
+        "f6JofmGpxquX9bqb": {
+          "name": "Dono dello Spirito Notturno"
+        },
+        "Zusz9sywPycPxb1N": {
+          "name": "Fuso con le Ombre"
+        }
+      }
+    },
+    "phbfstArchery000": {
+      "name": "Tiro",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Ottieni un bonus di +2 ai tiri per colpire che effettui con Armi a Distanza.</p><section id=\"secret-n13Z6zR2u0CiIA7D\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che aggiunge il bonus ai tiri per colpire con Armi a Distanza.</p></section>",
+      "effects": {
+        "kigkIjyf2OGWqdVU": {
+          "name": "Stile Tiro"
+        }
+      }
+    },
+    "phbfstBlindFight": {
+      "name": "Combattere alla Cieca",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Possiedi Vista Cieca con una portata di 3 metri.</p><section id=\"secret-eG5EudF8gmfHBBul\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che conferisce la Vista Cieca.</p></section>",
+      "effects": {
+        "TpieD3nmNeoTdhTj": {
+          "name": "Combattere alla Cieca"
+        }
+      }
+    },
+    "phbfstDefense000": {
+      "name": "Difesa",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Mentre indossi un'Armatura Leggera, Media o Pesante, ottieni un bonus di +1 alla Classe Armatura.</p><section id=\"secret-y8skH0HHunT4I5NR\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che fornisce il bonus alla Classe Armatura. Disattivalo quando non indossi un'armatura.</p></section>",
+      "effects": {
+        "W0ObItz7sS8ZJ09Y": {
+          "name": "Difesa"
+        }
+      }
+    },
+    "phbfstDueling000": {
+      "name": "Duellare",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando impugni un'Arma da Mischia con una mano e nessun'altra arma, ottieni un bonus di +2 ai tiri per i danni con quell'arma.</p><section id=\"secret-WIcgVLYQvq2Sj87q\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che fornisce il bonus. Disattivalo quando impugni più armi.</p></section>",
+      "effects": {
+        "VEodDUQvYPHhl0Ya": {
+          "name": "Duellare"
+        }
+      }
+    },
+    "phbfstGreatWeapo": {
+      "name": "Combattere con Armi Possenti",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando tiri i danni per un attacco che effettui con un'Arma da Mischia che stai impugnando a due mani, puoi considerare qualsiasi 1 o 2 su un dado per i danni come un 3. L'arma deve avere la proprietà A due mani o Versatile per ottenere questo beneficio.</p><section id=\"secret-jkbP75uR9eNGIRN0\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo effetto non è automatizzato.</p></section>"
+    },
+    "phbfstIntercepti": {
+      "name": "Intercettazione",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando una creatura che puoi vedere colpisce un'altra creatura entro 1,5 metri da te con un tiro per colpire, puoi usare una reazione per ridurre i danni inflitti al bersaglio di 1d10 più il tuo Bonus di Competenza. Devi impugnare uno Scudo oppure un'Arma Semplice o da Guerra per usare questa reazione.</p><section class=\"secret\" id=\"secret-bOebMMgCjlpqzRnG\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Intercetta</strong> può essere usata per guarire la quantità corretta di danni.</p></section>",
+      "activities": {
+        "Hjm3PZRt6NdVXiFa": {
+          "name": "Intercetta"
+        }
+      }
+    },
+    "phbfstProtection": {
+      "name": "Protezione",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando una creatura che puoi vedere attacca un bersaglio diverso da te che si trova entro 1,5 metri da te, puoi usare una reazione per interporre il tuo Scudo, se ne impugni uno. Imponi Svantaggio al tiro per colpire innescante e a tutti gli altri tiri per colpire contro il bersaglio fino all'inizio del tuo turno successivo, finché rimani entro 1,5 metri dal bersaglio.</p><section id=\"secret-omzqnTg5Wlirj4sK\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo per tenere traccia della creatura protetta, ma non automatizza lo Svantaggio.</p></section>",
+      "activities": {
+        "8RRNln3LeSbeDlnn": {
+          "name": "Proteggi"
+        }
+      },
+      "effects": {
+        "oSby0tJpvySxGrjY": {
+          "name": "Protetto",
+          "description": "<p>Imponi Svantaggio al tiro per colpire innescante e a tutti gli altri tiri per colpire contro il bersaglio fino all'inizio del tuo turno successivo, finché rimani entro 1,5 metri dal bersaglio.</p>"
+        }
+      }
+    },
+    "phbfstThrownWeap": {
+      "name": "Combattere con Armi da Lancio",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando colpisci con un tiro per colpire a distanza usando un'arma dotata della proprietà Da lancio, ottieni un bonus di +2 al tiro per i danni.</p><section class=\"secret\" id=\"secret-bEw60cBL96wx9JH4\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio non è automatizzato. Puoi aggiungere +2 nel campo Bonus Situazionale del tiro per i danni.</p></section>"
+    },
+    "phbfstTwoWeaponF": {
+      "name": "Combattere con Due Armi",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando effettui un attacco extra grazie all'uso di un'arma dotata della proprietà Leggera, puoi aggiungere il tuo modificatore di caratteristica ai danni di quell'attacco, se non lo stai già aggiungendo.</p><section class=\"secret\" id=\"secret-hYptyfGCa0gLDQRT\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio non è automatizzato. Puoi aggiungere il tuo modificatore nel campo Bonus Situazionale del tiro per i danni.</p></section>"
+    },
+    "phbfstUnarmedFig": {
+      "name": "Combattere Senz'Armi",
+      "description": "<p><em>(Prerequisito: Privilegio Stile di Combattimento)</em></p><p>Quando colpisci con il tuo Colpo senz'armi e infliggi danni, puoi infliggere danni contundenti pari a 1d6 più il tuo modificatore di Forza invece dei danni normali di un Colpo senz'armi. Se non impugni alcuna arma né uno Scudo quando effettui il tiro per colpire, il d6 diventa un d8.</p><p>All'inizio di ogni tuo turno, puoi infliggere 1d4 danni contundenti a una creatura &amp;Reference[Grappled]{Afferrata} da te.</p><section id=\"secret-Nv8dMOvrI9GVk4P5\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Colpo Senz'Armi (Arma in Mano)</strong> può essere usata al posto del tuo normale Colpo senz'armi.</p><p>L'attività <strong>Colpo Senz'Armi (Mani Libere)</strong> include i danni aumentati.</p><p>L'attività <strong>Danni da Creatura Afferrata</strong> include il tiro per i danni.</p></section>",
+      "activities": {
+        "9OfiElwS6wv2boO1": {
+          "name": "Colpo Senz'Armi (Arma in Mano)"
+        },
+        "ADX36TDHbDPKj9i1": {
+          "name": "Colpo Senz'Armi (Mani Libere)"
+        },
+        "q8pY6NPJFdU3lsUf": {
+          "name": "Danni da Creatura Afferrata"
+        }
+      }
+    },
+    "phbftAbilityScor": {
+      "name": "Incremento dei Punteggi di Caratteristica",
+      "description": "<p><em>Talento Generale (Prerequisito: 4º Livello o Superiore)</em></p><p>Aumenta di 2 un punteggio di caratteristica a tua scelta, oppure aumenta di 1 due punteggi di caratteristica a tua scelta. Questo talento non può aumentare un punteggio di caratteristica oltre il 20.</p><p><strong>Ripetibile.</strong> Puoi acquisire questo talento più di una volta.</p>"
+    },
+    "phbftActor000000": {
+      "name": "Attore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Carisma, fino a un massimo di 20.</p><p><strong>Impersonificazione. </strong>Mentre sei travestito da una persona reale o immaginaria, hai Vantaggio alle prove di Carisma (Inganno o Intrattenere) per convincere gli altri di essere quella persona.</p><p><strong>Imitazione.</strong> Puoi imitare i suoni di altre creature, incluso il parlato. Una creatura che ode l'imitazione deve superare una prova di Saggezza (Intuizione) per capire che l'effetto è simulato (CD 8 più il tuo modificatore di Carisma e il tuo Bonus di Competenza).</p><section class=\"secret\" id=\"secret-tOhwF8l7gqyVJOOB\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Imitazione</strong> include una prova con la CD corretta.</p><p>Questo talento non automatizza il Vantaggio alle prove.</p></section>",
+      "requirements": "Carisma 13+",
+      "activities": {
+        "TY7kp1SK5fH0D1dl": {
+          "name": "Imitazione"
+        }
+      }
+    },
+    "phbftAlert000000": {
+      "name": "Allerta",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Competenza nell'Iniziativa.</strong> Quando tiri l'Iniziativa, puoi aggiungere il tuo Bonus di Competenza al tiro.</p><p><strong>Scambio d'Iniziativa.</strong> Subito dopo aver tirato l'Iniziativa, puoi scambiare la tua Iniziativa con quella di un alleato consenziente nello stesso combattimento. Non puoi effettuare questo scambio se tu o l'alleato avete la condizione &amp;Reference[Incapacitated]{Incapacitato}.</p><section id=\"secret-yzfXk3D5M1jv9ixH\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include automaticamente il bonus alla tua Iniziativa.</p></section>",
+      "effects": {
+        "uvZy4Zzi0oPd54qs": {
+          "name": "Allerta"
+        }
+      }
+    },
+    "phbftAthlete0000": {
+      "name": "Atleta",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Velocità di Scalata.</strong> Ottieni una Velocità di scalata pari alla tua Velocità.</p><p><strong>Balzo in Piedi.</strong> Quando hai la condizione &amp;Reference[Prone]{Prono}, puoi rimetterti in piedi spendendo solo 1,5 metri di movimento.</p><p><strong>Saltare.</strong> Puoi effettuare un &amp;Reference[Long Jump]{Salto in Lungo} o un &amp;Reference[High Jump]{Salto in Alto} con rincorsa dopo esserti mosso di soli 1,5 metri.</p><section id=\"secret-HwMnjjLPfn97FUqL\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo talento non automatizza gli effetti. Puoi aggiungere la tua Velocità di scalata attivando la modalità \"Modifica\" della tua scheda e cliccando sull'icona \"Ingranaggio\" sopra \"Camminare\" (appena sopra la barra dei Punti Ferita).</p></section>",
+      "requirements": "Forza o Destrezza 13+"
+    },
+    "phbftCharger0000": {
+      "name": "Carica",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Scatto Migliorato.</strong> Quando effettui l'azione di &amp;Reference[Dash]{Scatto}, la tua Velocità aumenta di 3 metri per quell'azione.</p><p><strong>Attacco in Carica.</strong> Se ti muovi di almeno 3 metri in linea retta verso un bersaglio subito prima di colpirlo con un tiro per colpire in mischia come parte dell'azione di Attacco, scegli uno dei seguenti effetti: ottieni un bonus di 1d8 al tiro per i danni dell'attacco, oppure spingi il bersaglio fino a 3 metri di distanza se è di non più di una taglia superiore alla tua. Puoi usare questo beneficio solo una volta in ciascuno dei tuoi turni.</p><section class=\"secret\" id=\"secret-OP6Qbxc6GyD1OFcH\"><p><strong>Nota di Foundry</strong></p><p>Puoi aggiungere 1d8 nella finestra di dialogo del tiro per i danni del tuo attacco come Bonus Situazionale oppure usare l'attività <strong>Attacco in Carica</strong> e selezionare il tipo di danno nella finestra di dialogo del tiro.</p></section>",
+      "requirements": "Forza o Destrezza 13+",
+      "activities": {
+        "54afnEMKfBkQaByQ": {
+          "name": "Attacco in Carica"
+        }
+      }
+    },
+    "phbftChef0000000": {
+      "name": "Cuoco",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Costituzione o Saggezza, fino a un massimo di 20.</p><p><strong>Utensili da Cucina.</strong> Ottieni competenza negli @UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCooksUtens]{Utensili da cucina} se non la possiedi già.</p><p><strong>Pasto Ristoratore.</strong> Come parte di un Riposo Breve, puoi cucinare del cibo speciale se hai ingredienti e Utensili da cucina a portata di mano. Puoi preparare abbastanza cibo per un numero di creature pari a 4 più il tuo Bonus di Competenza (attualmente [[4 + @prof]]). Alla fine del Riposo Breve, ogni creatura che mangia il cibo e spende uno o più Dadi Vita per recuperare Punti Ferita recupera 1d8 Punti Ferita extra.</p><p><strong>Spuntini Rinvigorenti.</strong> Con 1 ora di lavoro o quando termini un Riposo Lungo, puoi cucinare un numero di spuntini pari al tuo Bonus di Competenza se hai ingredienti e Utensili da cucina a portata di mano. Questi spuntini speciali durano 8 ore dopo essere stati preparati. Una creatura può usare un'azione bonus per mangiare uno di questi spuntini e ottenere un numero di Punti Ferita Temporanei pari al tuo Bonus di Competenza.</p><section class=\"secret\" id=\"secret-onsn880Y02uWVh6N\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Pasto Ristoratore</strong> include la guarigione.</p><p>L'attività <strong>Spuntini Rinvigorenti</strong> ripristina un numero di utilizzi pari al tuo Bonus di Competenza. Man mano che le creature li mangiano puoi usare l'attività <strong>Mangia Spuntino</strong> per ridurre il conteggio oppure gestirlo manualmente.</p><p>Questo talento non aggiunge automaticamente la competenza negli Utensili da cucina. Per aggiungerla, attiva la modalità \"Modifica\" della tua scheda e, sotto le Abilità, clicca sull'icona Ingranaggio per aggiungere questa competenza.</p></section>",
+      "activities": {
+        "6vsKRFLzGqufmuFZ": {
+          "name": "Pasto Ristoratore"
+        },
+        "4fUdWPepjMI82Bji": {
+          "name": "Spuntini Rinvigorenti"
+        },
+        "Dc7C0zjXO0g31CJ1": {
+          "name": "Mangia Spuntino"
+        }
+      }
+    },
+    "phbftCrafter0000": {
+      "name": "Artigiano Esperto",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Competenza negli Strumenti.</strong> Ottieni competenza in tre diversi Strumenti da Artigiano a tua scelta dalla tabella Creazione Rapida.</p><p><strong>Sconto.</strong> Ogni volta che acquisti un oggetto non magico, ricevi uno sconto del 20 percento.</p><p><strong>Creazione Rapida.</strong> Quando completi un Riposo Lungo, puoi fabbricare un oggetto di equipaggiamento dalla tabella Creazione Rapida, purché tu possieda gli Strumenti da Artigiano associati a quell'oggetto e abbia competenza in quegli strumenti. L'oggetto dura finché non completi un altro Riposo Lungo, momento in cui va in pezzi.</p><table><caption>Creazione Rapida</caption><thead><tr><td>Strumenti da Artigiano</td><td>Equipaggiamento Creato</td></tr></thead><tbody><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulCarpenters]{Strumenti da carpentiere}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLadder00000]{Scala}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTorch000000]{Torcia}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulLeatherwor]{Strumenti da conciatore}</td><td>Astuccio, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagPouch000000]{Sacca}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulMasonsTool]{Strumenti da muratore}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBlockandTac]{Paranco}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulPottersToo]{Strumenti da vasaio}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagJug00000000]{Boccale}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagLamp0000000]{Lampada}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulSmithsTool]{Strumenti da fabbro}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBallBearing]{Biglie}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBucket00000]{Secchio}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagCaltrops000]{Triboli}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagGrapplingHo]{Rampino}, @UUID[Compendium.dnd5e.items.Item.M8xM8BLK4tpUayEE]{Pentola di ferro}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulTinkersToo]{Strumenti da artigiano}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBell0000000]{Campana}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagShovel00000]{Pala}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTinderbox00]{Acciarino}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWeaversToo]{Strumenti da tessitore}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbagBasket00000]{Cestino}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagRope0000000]{Corda}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagNet00000000]{Rete}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagTent0000000]{Tenda}</td></tr><tr><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbtulWoodcarver]{Strumenti da intagliatore}</td><td>@UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepClub000000]{Randello}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepGreatclub0]{Randello pesante}, @UUID[Compendium.dnd-players-handbook.equipment.Item.phbwepQuartersta]{Bastone ferrato}</td></tr></tbody></table>",
+      "advancement": {
+        "8pm3HRuP68mTqdYt": {
+          "title": "Competenza negli Strumenti",
+          "hint": "Ottieni competenza in tre diversi Strumenti da Artigiano a tua scelta dalla tabella Creazione Rapida."
+        }
+      }
+    },
+    "phbftCrossbowExp": {
+      "name": "Esperto di Balestre",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza, fino a un massimo di 20.</p><p><strong>Ignorare Ricarica.</strong> Ignori la proprietà Ricarica della Balestra a mano, della Balestra pesante e della Balestra leggera (tutte chiamate balestre altrove in questo talento). Se stai impugnando una di esse, puoi caricarvi una munizione anche se non hai una mano libera.</p><p><strong>Tirare in Mischia.</strong> Trovarti entro 1,5 metri da un nemico non impone Svantaggio ai tuoi tiri per colpire con le balestre.</p><p><strong>Combattere con Due Armi.</strong> Quando effettui l'attacco extra della proprietà Leggera, puoi sommare il tuo modificatore di caratteristica ai danni dell'attacco extra se quell'attacco viene effettuato con una balestra dotata della proprietà Leggera e non stai già sommando quel modificatore ai danni.</p><section class=\"secret\" id=\"secret-JbCLp7Ez3Fn6zaVJ\"><p><strong>Nota di Foundry</strong></p><p>I danni aggiuntivi per Combattere con Due Armi non sono implementati automaticamente, ma possono essere aggiunti al Bonus Situazionale nella finestra di dialogo del normale tiro per i danni.</p></section>",
+      "requirements": "Destrezza 13+"
+    },
+    "phbftCrusher0000": {
+      "name": "Frantumatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Costituzione, fino a un massimo di 20.</p><p><strong>Spinta.</strong> Una volta per turno, quando colpisci una creatura con un attacco che infligge danni contundenti, puoi spostarla di 1,5 metri in uno spazio libero se il bersaglio è di non più di una taglia superiore alla tua.</p><p><strong>Critico Potenziato.</strong> Quando metti a segno un Colpo Critico che infligge danni contundenti a una creatura, i tiri per colpire contro quella creatura hanno Vantaggio fino all'inizio del tuo turno successivo.</p><section id=\"secret-Jx3RkyhIRZ7QLlyM\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che può essere usato per tenere traccia del Vantaggio, sebbene non lo automatizzi.</p></section>",
+      "effects": {
+        "CTjreObHWTe57h75": {
+          "name": "Frantumato"
+        }
+      }
+    },
+    "phbftDefensiveDu": {
+      "name": "Duellante Difensivo",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza, fino a un massimo di 20.</p><p><strong>Parata.</strong> Se stai impugnando un'arma Accurata e un'altra creatura ti colpisce con un attacco in mischia, puoi usare una reazione per sommare il tuo Bonus di Competenza (attualmente, [[lookup @prof]]) alla tua Classe Armatura, facendo potenzialmente mancare l'attacco. Ottieni questo bonus alla tua CA contro gli attacchi in mischia fino all'inizio del tuo turno successivo.</p><section id=\"secret-En8YXJoQaVQXOweT\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che aumenta la tua Classe Armatura.</p></section>",
+      "requirements": "Destrezza 13+",
+      "activities": {
+        "PTNsSgiAfLVoBcXV": {
+          "name": "Parata"
+        }
+      },
+      "effects": {
+        "v0DJP66nvRVtxUos": {
+          "name": "Duellante Difensivo"
+        }
+      }
+    },
+    "phbftDualWielder": {
+      "name": "Combattente a Due Armi",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Combattere con Due Armi Potenziato.</strong> Quando effettui l'azione di Attacco nel tuo turno e attacchi con un'arma dotata della proprietà Leggera, puoi effettuare un attacco extra come azione bonus più tardi nello stesso turno con un'arma diversa, che deve essere un'Arma da Mischia priva della proprietà A due mani. Non sommi il tuo modificatore di caratteristica ai danni dell'attacco extra a meno che quel modificatore non sia negativo.</p><p><strong>Estrazione Rapida.</strong> Puoi estrarre o riporre due armi prive della proprietà A due mani quando normalmente potresti estrarne o riporne solo una.</p>",
+      "requirements": "Forza o Destrezza 13+",
+      "effects": {
+        "hT5OGdASpY1SSkSo": {
+          "name": "Combattere con Due Armi Potenziato"
+        }
+      }
+    },
+    "phbftDurable0000": {
+      "name": "Resistente",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Costituzione, fino a un massimo di 20.</p><p><strong>Sfidare la Morte.</strong> Hai Vantaggio ai tiri salvezza contro morte.</p><p><strong>Recupero Rapido.</strong> Come azione bonus, puoi spendere uno dei tuoi Dadi Vita, tirare il dado e recuperare un numero di Punti Ferita pari al risultato del tiro.</p><section class=\"secret\" id=\"secret-2mnen4ekEgf4G7tw\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Recupero Rapido (Dado Più Grande)</strong> spende il tuo Dado Vita disponibile più grande e l'attività <strong>(Dado Più Piccolo)</strong> spende il tuo Dado Vita disponibile più piccolo (importante solo in caso di multiclasse, altrimenti i risultati sono identici).</p></section>",
+      "activities": {
+        "U8nRUSd5opCGBd7H": {
+          "name": "Recupero Rapido (Dado Più Grande)"
+        },
+        "Lp4c670Nn6hCPJZk": {
+          "name": "Recupero Rapido (Dado Più Piccolo)"
+        }
+      },
+      "effects": {
+        "uOQMhHnfnkPmBmTt": {
+          "name": "Resistente",
+          "description": "<p>Hai Vantaggio ai tiri salvezza contro morte.</p>"
+        }
+      }
+    },
+    "phbftElementalAd": {
+      "name": "Adepto Elementale",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Padronanza dell'Energia.</strong> Scegli uno dei seguenti tipi di danno: Acido, Freddo, Fuoco, Fulmine o Tuono. Gli incantesimi che lanci ignorano la Resistenza ai danni del tipo scelto. Inoltre, quando tiri i danni per un incantesimo che lanci e che infligge danni di quel tipo, puoi considerare qualsiasi 1 su un dado di danno come un 2.</p><p><strong>Ripetibile.</strong> Puoi acquisire questo talento più di una volta, ma devi scegliere un tipo di danno diverso ogni volta per Padronanza dell'Energia.</p><section id=\"secret-9zhg6kpDIUc84DCG\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Gli effetti di questo talento non sono automatizzati.</p></section>",
+      "requirements": "Incantesimi o Magia del Patto"
+    },
+    "phbftFeyTouched0": {
+      "name": "Toccato dai Folletti",
+      "description": "<p>La tua esposizione alla magia della Selva Fatata ti conferisce i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Magia Fatata.</strong> Scegli un @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.dWVioXxEGjcPsI9Y]{incantesimo} di 1º livello della scuola di magia di Divinazione o Ammaliamento. Hai sempre quell'incantesimo e l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMistyStep0]{Passo velato} preparati. Puoi lanciare ciascuno di questi incantesimi senza spendere uno slot incantesimo. Una volta lanciato uno di questi incantesimi in questo modo, non puoi lanciarlo di nuovo in questo modo finché non termini un Riposo Lungo. Puoi anche lanciare questi incantesimi usando eventuali slot incantesimo di livello appropriato di cui disponi. La caratteristica da incantatore per questi incantesimi è la caratteristica aumentata da questo talento.</p>",
+      "advancement": {
+        "zNWhwvlkJN4NAGL1": {
+          "title": "Magia Fatata",
+          "hint": "<p>Scegli un incantesimo di 1º livello della scuola di magia di <strong>Divinazione</strong> o <strong>Ammaliamento</strong>.</p><p>Nota: seleziona la stessa caratteristica da incantatore aumentata da questo talento.</p>"
+        },
+        "ZRKPkQ5ax9etQ1rH": {
+          "title": "Magia Fatata",
+          "hint": "<p>Nota: seleziona la stessa caratteristica da incantatore aumentata da questo talento.</p>"
+        }
+      }
+    },
+    "phbftGrappler000": {
+      "name": "Lottatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Colpisci e Afferra.</strong> Quando colpisci una creatura con un Colpo senz'armi come parte dell'azione di Attacco nel tuo turno, puoi usare sia l'opzione Danni sia l'opzione Afferrare. Puoi usare questo beneficio solo una volta per turno.</p><p><strong>Attacco con Vantaggio.</strong> Hai Vantaggio ai tiri per colpire contro una creatura &amp;Reference[Grappled]{Afferrata} da te.</p><p><strong>Lottatore Rapido.</strong> Non devi spendere movimento extra per spostare una creatura da te afferrata se la creatura è della tua taglia o inferiore.</p><section class=\"secret\" id=\"secret-LAjjGo55LPacAy8v\"><p><strong>Nota di Foundry</strong></p><p>Il Vantaggio non è automatizzato.</p></section>",
+      "requirements": "Forza o Destrezza 13+"
+    },
+    "phbftGreatWeapon": {
+      "name": "Maestro d'Armi Possenti",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza, fino a un massimo di 20.</p><p><strong>Padronanza delle Armi Pesanti.</strong> Quando colpisci una creatura con un'arma dotata della proprietà Pesante come parte dell'azione di Attacco nel tuo turno, puoi far sì che l'arma infligga danni extra al bersaglio. I danni extra sono pari al tuo Bonus di Competenza.</p><p><strong>Fendere.</strong> Subito dopo aver messo a segno un Colpo Critico con un'Arma da Mischia o aver ridotto una creatura a 0 Punti Ferita con una di esse, puoi effettuare un attacco con la stessa arma come azione bonus.</p><section id=\"secret-Mp12ak60ZuPnUCLB\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Danni di Arma Pesante</strong> include i danni aggiuntivi.</p></section>",
+      "requirements": "Forza 13+",
+      "activities": {
+        "nmwSlK1gwZ1nfxKa": {
+          "name": "Danni di Arma Pesante"
+        }
+      }
+    },
+    "phbftHealer00000": {
+      "name": "Guaritore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Medico da Battaglia.</strong> Se possiedi un @UUID[Compendium.dnd-players-handbook.equipment.Item.phbagHealersKit0]{Kit del guaritore}, puoi spenderne un utilizzo per curare una creatura entro 1,5 metri da te come azione di Utilizzare. Quella creatura può spendere uno dei suoi Dadi Vita, che tu poi tiri. La creatura recupera un ammontare di Punti Ferita pari al risultato del tiro più il tuo Bonus di Competenza.</p><p><strong>Ripetere i Tiri di Guarigione.</strong> Ogni volta che tiri un dado per determinare il numero di Punti Ferita che ripristini con un incantesimo o con il beneficio Medico da Battaglia di questo talento, puoi ritirare il dado se ottieni un 1, e devi usare il nuovo risultato.</p><section class=\"secret\" id=\"secret-srSK4HzKeG6v6Fzn\"><p><strong>Nota di Foundry</strong></p><p>Il personaggio che spende il proprio Dado Vita può ridurlo sulla sua scheda e comunicarti il tipo di dado. Puoi quindi usare l'attività <strong>Cura d6, d8, d10 o d12</strong> per guarirlo. Le attività ritirano automaticamente gli 1.</p></section>",
+      "activities": {
+        "Ve0sZaru8292b8DT": {
+          "name": "Cura d6"
+        },
+        "biooHB5KK88KeR8B": {
+          "name": "Cura d8"
+        },
+        "BOkJ0gihwprbqH7R": {
+          "name": "Cura d10"
+        },
+        "Nf50AqSuPdNQyto9": {
+          "name": "Cura d12"
+        }
+      }
+    },
+    "phbftHeavilyArmo": {
+      "name": "Corazzato Pesante",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Costituzione o Forza, fino a un massimo di 20.</p><p><strong>Addestramento nelle Armature.</strong> Ottieni addestramento nelle Armature Pesanti.</p>",
+      "requirements": "Addestramento nelle Armature Medie",
+      "advancement": {
+        "PNtCnnxBtuwtyBgw": {
+          "title": "Addestramento nelle Armature"
+        }
+      }
+    },
+    "phbftHeavyArmorM": {
+      "name": "Maestro delle Armature Pesanti",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Costituzione o Forza, fino a un massimo di 20.</p><p><strong>Riduzione dei Danni.</strong> Quando vieni colpito da un attacco mentre indossi un'Armatura Pesante, qualsiasi danno contundente, perforante o tagliente inflitto a te da quell'attacco viene ridotto di un ammontare pari al tuo Bonus di Competenza.</p><section class=\"secret\" id=\"secret-BoU0ql21IXdiGxDw\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che riduce automaticamente quei tipi di danno del tuo Bonus di Competenza. Disattivalo quando non indossi un'Armatura Pesante.</p></section>",
+      "requirements": "Addestramento nelle Armature Pesanti",
+      "effects": {
+        "bADQON2o52cOL6WI": {
+          "name": "Maestro delle Armature Pesanti"
+        }
+      }
+    },
+    "phbftInspiringLe": {
+      "name": "Condottiero Ispiratore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Esibizione Rinvigorente.</strong> Quando termini un Riposo Breve o un Riposo Lungo, puoi tenere un'esibizione ispiratrice: un discorso, una canzone o una danza. Quando lo fai, scegli fino a sei alleati (puoi includere te stesso) entro 9 metri da te che assistono all'esibizione. Le creature scelte ottengono ciascuna Punti Ferita Temporanei pari al tuo livello del personaggio più il modificatore della caratteristica aumentata con questo talento.</p><section class=\"secret\" id=\"secret-QFS7wQGuYgNoa0uR\"><p><strong>Nota di Foundry</strong></p><p>Le attività di guarigione <strong>Ispirare con …</strong> sono fornite separatamente in modo che l'attività corrispondente al punteggio di caratteristica <em>non interessato</em> possa essere eliminata in sicurezza.</p></section>",
+      "requirements": "Saggezza o Carisma 13+",
+      "activities": {
+        "DST39MwqoyULejQy": {
+          "name": "Ispirare con Saggezza"
+        },
+        "wL4wi4NYy6PXnIbY": {
+          "name": "Ispirare con Carisma"
+        }
+      }
+    },
+    "phbftKeenMind000": {
+      "name": "Mente Acuta",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, fino a un massimo di 20.</p><p><strong>Conoscenza Erudita.</strong> Scegli una delle seguenti abilità: Arcano, Storia, Indagare, Natura o Religione. Se non hai competenza nell'abilità scelta, ottieni competenza in essa, e se hai già competenza in essa, ottieni Maestria in essa.</p><p><strong>Studio Rapido.</strong> Puoi effettuare l'azione di Studiare come azione bonus.</p>",
+      "requirements": "Intelligenza 13+",
+      "advancement": {
+        "iGGq91v7jfRK9k2M": {
+          "title": "Conoscenza Erudita",
+          "hint": "Scegli una delle seguenti abilità: Arcano, Storia, Indagare, Natura o Religione. Se non hai competenza nell'abilità scelta, ottieni competenza in essa, e se hai già competenza in essa, ottieni Maestria in essa."
+        }
+      }
+    },
+    "phbftLightlyArmo": {
+      "name": "Corazzato Leggero",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Addestramento nelle Armature.</strong> Ottieni addestramento nelle Armature Leggere e negli Scudi.</p>",
+      "advancement": {
+        "pm3lYpFaUavxpPD7": {
+          "title": "Addestramento nelle Armature"
+        }
+      }
+    },
+    "phbftLucky000000": {
+      "name": "Fortunato",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Punti Fortuna.</strong> Possiedi un numero di Punti Fortuna pari al tuo Bonus di Competenza e puoi spenderli per i benefici seguenti. Recuperi i Punti Fortuna spesi quando completi un Riposo Lungo.</p><p><strong>Vantaggio.</strong> Quando tiri un d20 per un Test del d20, puoi spendere 1 Punto Fortuna per conferirti Vantaggio al tiro.</p><p><strong>Svantaggio.</strong> Quando una creatura tira un d20 per un tiro per colpire contro di te, puoi spendere 1 Punto Fortuna per imporre Svantaggio a quel tiro.</p><section id=\"secret-6TFD3CUAlQhYUp4d\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include il numero appropriato di utilizzi e scala man mano che sali di livello.</p><p>Le attività <strong>Vantaggio</strong> e <strong>Svantaggio</strong> consumano un utilizzo, ma non applicano automaticamente il Vantaggio o lo Svantaggio.</p></section>",
+      "activities": {
+        "DEX2YgxfqdMse2bT": {
+          "name": "Vantaggio"
+        },
+        "jBTnM51FdGwjlBuK": {
+          "name": "Svantaggio"
+        }
+      }
+    },
+    "phbftMageSlayer0": {
+      "name": "Uccisore di Maghi",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Spezzare la Concentrazione.</strong> Quando infliggi danni a una creatura che si sta concentrando, essa ha Svantaggio al tiro salvezza che effettua per mantenere la Concentrazione.</p><p><strong>Mente Protetta.</strong> Se fallisci un tiro salvezza su Intelligenza, Saggezza o Carisma, puoi invece scegliere di superarlo. Una volta usato questo beneficio, non puoi usarlo di nuovo finché non termini un Riposo Breve o un Riposo Lungo.</p><section class=\"secret\" id=\"secret-eqfhO3l6IgAsZKo4\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Proteggere la Mente</strong> spende l'utilizzo gratuito di questo privilegio, che viene recuperato dopo un Riposo Breve o un Riposo Lungo.</p></section>",
+      "activities": {
+        "hPeMN85cO9DEPDCI": {
+          "name": "Proteggere la Mente"
+        }
+      }
+    },
+    "phbftMagicInitia": {
+      "name": "Iniziato alla Magia",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Due Trucchetti.</strong> Impari due trucchetti a tua scelta dalla lista degli incantesimi da @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.SkHptN2PTzFGDaEj]{Chierico}, @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.LhvuDQEyrCdg5EfU]{Druido} o @UUID[Compendium.dnd-players-handbook.content.JournalEntry.phbSpells0000000.JournalEntryPage.6AnqLUowgdsqMFvz]{Mago}. Intelligenza, Saggezza o Carisma è la tua caratteristica da incantatore per gli incantesimi di questo talento (scegli quando selezioni questo talento).</p><p><strong>Incantesimo di 1° Livello.</strong> Scegli un incantesimo di 1° livello dalla stessa lista che hai selezionato per i trucchetti di questo talento. Hai sempre quell'incantesimo preparato. Puoi lanciarlo una volta senza spendere uno slot incantesimo e recuperi la capacità di lanciarlo in questo modo quando completi un Riposo Lungo. Puoi anche lanciare l'incantesimo usando qualsiasi slot incantesimo a tua disposizione.</p><p><strong>Cambio Incantesimo.</strong> Ogni volta che ottieni un nuovo livello, puoi sostituire uno degli incantesimi che hai scelto per questo talento con un altro incantesimo dello stesso livello dalla lista di incantesimi scelta.</p><p><strong>Ripetibile.</strong> Puoi acquisire questo talento più di una volta, ma devi scegliere una lista di incantesimi diversa ogni volta.</p>",
+      "advancement": {
+        "OlzvoIg9FZ3KOXF8": {
+          "title": "Impara Due Trucchetti"
+        },
+        "Nr0uCb3NpIDgYdAj": {
+          "title": "Incantesimo di 1° Livello",
+          "hint": "<p>Scegli un incantesimo di 1° livello dalla stessa lista di incantesimi dei trucchetti scelti e seleziona la stessa caratteristica da incantatore.</p>"
+        }
+      }
+    },
+    "phbftMartialWeap": {
+      "name": "Addestramento nelle Armi da Guerra",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Competenza nelle Armi.</strong> Ottieni competenza nelle Armi da Guerra.</p>",
+      "advancement": {
+        "2WbhyYkqyaAoXNR8": {
+          "title": "Competenza nelle Armi"
+        }
+      }
+    },
+    "phbftMediumArmor": {
+      "name": "Maestro delle Armature Medie",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Portatore Agile.</strong> Mentre indossi un'Armatura Media, puoi sommare 3, anziché 2, alla tua CA se hai un punteggio di Destrezza pari o superiore a 16.</p><section class=\"secret\" id=\"secret-6pnyGDNgbSDB7FtT\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che conferisce un +1 alla Classe Armatura. Disattivalo se la tua Destrezza è pari o inferiore a 15.</p></section>",
+      "requirements": "Addestramento nelle Armature Medie",
+      "effects": {
+        "r6D3Ach1DcRanNcj": {
+          "name": "Maestro delle Armature Medie"
+        }
+      }
+    },
+    "phbftModeratelyA": {
+      "name": "Corazzato Medio",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Addestramento nelle Armature.</strong> Ottieni addestramento nelle Armature Medie.</p>",
+      "requirements": "Addestramento nelle Armature Leggere",
+      "advancement": {
+        "8fX3ZiTsFBRoa9Np": {
+          "title": "Addestramento nelle Armature"
+        }
+      }
+    },
+    "phbftMountedComb": {
+      "name": "Combattente in Sella",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza, Destrezza o Saggezza, fino a un massimo di 20.</p><p><strong>Colpo in Sella.</strong> Mentre sei in sella, hai Vantaggio ai tiri per colpire contro qualsiasi creatura non in sella entro 1,5 metri dalla tua cavalcatura che sia almeno di una taglia inferiore alla cavalcatura.</p><p><strong>Balzo Laterale.</strong> Se la tua cavalcatura è soggetta a un effetto che le consente di effettuare un tiro salvezza su Destrezza per subire solo la metà dei danni, invece non subisce alcun danno se supera il tiro salvezza e subisce solo la metà dei danni se lo fallisce. Affinché la tua cavalcatura ottenga questo beneficio, devi essere in sella a essa e nessuno dei due deve avere la condizione &amp;Reference[Incapacitated]{Incapacitato}.</p><p><strong>Deviare.</strong> Mentre sei in sella, puoi costringere un attacco che colpisce la tua cavalcatura a colpire invece te, se non hai la condizione Incapacitato.</p>"
+    },
+    "phbftMusician000": {
+      "name": "Musicista",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Addestramento negli Strumenti.</strong> Ottieni competenza in tre Strumenti Musicali a tua scelta.</p><p><strong>Canto Incoraggiante.</strong> Mentre completi un Riposo Breve o un Riposo Lungo, puoi suonare un brano con uno Strumento Musicale in cui hai competenza e conferire Ispirazione Eroica agli alleati che ascoltano il brano. Il numero di alleati che puoi influenzare in questo modo è pari al tuo Bonus di Competenza (attualmente [[lookup @prof]]).</p>",
+      "advancement": {
+        "vqXV4AFAJErhI7NA": {
+          "title": "Addestramento negli Strumenti",
+          "hint": "Ottieni competenza in tre Strumenti Musicali a tua scelta."
+        }
+      }
+    },
+    "phbftObservant00": {
+      "name": "Osservatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza o Saggezza, fino a un massimo di 20.</p><p><strong>Osservatore Acuto.</strong> Scegli una delle seguenti abilità: Intuizione, Indagare o Percezione. Se non hai competenza nell'abilità scelta, ottieni competenza in essa, e se hai già competenza in essa, ottieni Maestria in essa.</p><p><strong>Ricerca Rapida.</strong> Puoi effettuare l'azione di Cercare come azione bonus.</p>",
+      "requirements": "Intelligenza o Saggezza 13+",
+      "advancement": {
+        "tCmFY1GiDJFwi0GH": {
+          "title": "Osservatore Acuto",
+          "hint": "Scegli una delle seguenti abilità: Intuizione, Indagare o Percezione. Se non hai competenza nell'abilità scelta, ottieni competenza in essa, e se hai già competenza in essa, ottieni Maestria in essa."
+        }
+      }
+    },
+    "phbftPiercer0000": {
+      "name": "Perforatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Trafiggere.</strong> Una volta per turno, quando colpisci una creatura con un attacco che infligge danni perforanti, puoi ritirare uno dei dadi di danno dell'attacco e devi usare il nuovo risultato.</p><p><strong>Critico Potenziato.</strong> Quando metti a segno un Colpo Critico che infligge danni perforanti a una creatura, puoi tirare un dado di danno aggiuntivo quando determini i danni perforanti extra subiti dal bersaglio.</p><section id=\"secret-5tfbQNYlnPoUJ6u0\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Gli effetti di questo privilegio non sono automatizzati.</p></section>"
+    },
+    "phbftPoisoner000": {
+      "name": "Avvelenatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza o Intelligenza, fino a un massimo di 20.</p><p><strong>Veleno Potente.</strong> Quando effettui un tiro per i danni che infligge danni da veleno, questo ignora la Resistenza ai danni da veleno.</p><p><strong>Preparare Veleno.</strong> Ottieni competenza nel Kit da avvelenatore. Con 1 ora di lavoro usando tale kit e spendendo materiali del valore di 50 MO, puoi creare un numero di dosi di veleno pari al tuo Bonus di Competenza. Come azione bonus, puoi applicare una dose di veleno a un'arma o a una munizione. Una volta applicato, il veleno mantiene la sua efficacia per 1 minuto o finché non infliggi danni con l'oggetto avvelenato, a seconda di quale evento si verifichi prima. Quando una creatura subisce danni dall'oggetto avvelenato, deve superare un tiro salvezza su Costituzione (CD 8 più il modificatore della caratteristica aumentata da questo talento e il tuo Bonus di Competenza) o subire 2d8 danni da veleno e avere la condizione Avvelenato fino alla fine del tuo turno successivo.</p><section class=\"secret\" id=\"secret-Z0hagCaxOGvVtkkm\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Crea Dosi di Veleno</strong> ripristina un numero di utilizzi di questo oggetto pari al tuo Bonus di Competenza.</p><p>L'attività di incantamento <strong>Applica Veleno</strong> fornisce l'opzione per un'attività di tiro salvezza basata su Destrezza o Intelligenza per l'oggetto bersaglio, da selezionare in base al punteggio di caratteristica aumentato quando è stato scelto questo talento.</p><p>Puoi eliminare l'attività <strong>Tiro Salvezza sul Veleno</strong> associata al punteggio di caratteristica <em>non</em> scelto per questo talento.</p><p>Infine, la CD del tiro salvezza per le attività di incantamento si basa sui punteggi di caratteristica di chi usa l'arma, ma dovrebbe sempre essere confrontata con la CD del tiro salvezza del possessore di questo privilegio.</p></section>",
+      "activities": {
+        "zZfiqhSCd7CH01FE": {
+          "name": "Crea Dosi di Veleno"
+        },
+        "0y3VjNHshK9cH725": {
+          "name": "Applica Veleno"
+        },
+        "1LxGBXRwkTWITv4U": {
+          "name": "Tiro Salvezza sul Veleno (Destrezza)",
+          "description": {
+            "chatFlavor": "&Reference[poisoned]{Avvelenato} in caso di fallimento"
+          }
+        },
+        "iaJzudcnWJzOyPU4": {
+          "name": "Tiro Salvezza sul Veleno (Intelligenza)",
+          "description": {
+            "chatFlavor": "&Reference[poisoned]{Avvelenato} in caso di fallimento"
+          }
+        }
+      },
+      "effects": {
+        "wa9lV5GjGSo4Z2QR": {
+          "name": "Avvelenato (Des)",
+          "description": "<p>Quando una creatura subisce danni dall'oggetto avvelenato, deve superare un tiro salvezza su [[/save ability=con]] (CD 8 più il modificatore della caratteristica aumentata da questo talento e il tuo Bonus di Competenza) o subire 2d8 danni da veleno e avere la condizione &amp;Reference[Poisoned]{Avvelenato} fino alla fine del tuo turno successivo.</p>"
+        },
+        "GlmRAYe77KR5E58J": {
+          "name": "Avvelenato (Int)",
+          "description": "<p>Quando una creatura subisce danni dall'oggetto avvelenato, deve superare un tiro salvezza su [[/save ability=con]] (CD 8 più il modificatore della caratteristica aumentata da questo talento e il tuo Bonus di Competenza) o subire 2d8 danni da veleno e avere la condizione &amp;Reference[Poisoned]{Avvelenato} fino alla fine del tuo turno successivo.</p>"
+        }
+      }
+    },
+    "phbftPolearmMast": {
+      "name": "Maestro delle Armi su Asta",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza o Forza, fino a un massimo di 20.</p><p><strong>Colpo con l'Asta.</strong> Immediatamente dopo aver effettuato l'azione di Attacco e aver attaccato con un Bastone ferrato, una Lancia o un'arma con le proprietà Pesante e Portata, puoi usare un'azione bonus per effettuare un attacco in mischia con l'estremità opposta dell'arma. L'arma infligge danni contundenti e il dado di danno dell'arma per questo attacco è un d4.</p><p><strong>Colpo Reattivo.</strong> Mentre impugni un Bastone ferrato, una Lancia o un'arma con le proprietà Pesante e Portata, puoi usare una reazione per effettuare un attacco in mischia contro una creatura che entra nella portata che hai con quell'arma.</p><section id=\"secret-sXGBEjProoBKCuAz\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Colpo con l'Asta</strong> può essere usata per l'attacco con azione bonus e i relativi danni.</p><p>L'attività <strong>Colpo Reattivo</strong> può essere usata se stai tenendo traccia dell'utilizzo della reazione.</p></section>",
+      "requirements": "Forza o Destrezza 13+",
+      "activities": {
+        "umIaWozmDA5alO5f": {
+          "name": "Colpo con l'Asta"
+        },
+        "2PsSHuTco37h4K5Y": {
+          "name": "Colpo Reattivo"
+        }
+      }
+    },
+    "phbftResilient00": {
+      "name": "Resiliente",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Scegli una caratteristica in cui non hai competenza nei tiri salvezza. Aumenta di 1 il punteggio della caratteristica scelta, fino a un massimo di 20.</p><p><strong>Competenza nei Tiri Salvezza.</strong> Ottieni competenza nei tiri salvezza con la caratteristica scelta.</p>",
+      "advancement": {
+        "3HD4zhXVzWoIF8Wh": {
+          "hint": "Scegli una caratteristica in cui non hai competenza nei tiri salvezza. Aumenta di 1 il punteggio della caratteristica scelta, fino a un massimo di 20."
+        },
+        "vzjCGOEDyv6xQPbm": {
+          "title": "Competenza nei Tiri Salvezza",
+          "hint": "Ottieni competenza nei tiri salvezza con la caratteristica che hai scelto di aumentare."
+        }
+      }
+    },
+    "phbftRitualCaste": {
+      "name": "Incantatore Rituale",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Incantesimi Rituali.</strong> Scegli un numero di incantesimi di 1º livello pari al tuo Bonus di Competenza (attualmente [[lookup @prof]]) che abbiano il contrassegno Rituale. Hai sempre quegli incantesimi preparati e puoi lanciarli usando eventuali slot incantesimo di cui disponi. La caratteristica da incantatore per questi incantesimi è la caratteristica aumentata da questo talento. Ogni volta che il tuo Bonus di Competenza aumenta successivamente, puoi aggiungere un ulteriore incantesimo di 1º livello con il contrassegno Rituale agli incantesimi sempre preparati con questo privilegio.</p><p><strong>Rituale Rapido.</strong> Con questo beneficio, puoi lanciare un incantesimo Rituale che hai preparato usando il suo normale tempo di lancio anziché il tempo esteso di un Rituale. Farlo non richiede uno slot incantesimo. Una volta lanciato l'incantesimo in questo modo, non puoi usare di nuovo questo beneficio finché non termini un Riposo Lungo.</p><section class=\"secret\" id=\"secret-k6S1sYFzUtw0k3RK\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Rituale Rapido</strong> può essere usata per tenere traccia dell'utilizzo limitato tra un Riposo Lungo e l'altro.</p></section>",
+      "requirements": "Intelligenza, Saggezza o Carisma 13+",
+      "activities": {
+        "URPSwHv3YKgdRd5q": {
+          "name": "Lancio Rituale Rapido"
+        }
+      },
+      "advancement": {
+        "7Zmp6HRm9RVEaY0l": {
+          "title": "Incantesimi Rituali"
+        }
+      }
+    },
+    "phbftSavageAttac": {
+      "name": "Aggressore Selvaggio",
+      "description": "<p>Ti sei addestrato per infliggere colpi particolarmente devastanti. Una volta per turno, quando colpisci un bersaglio con un'arma, puoi tirare due volte i dadi per i danni dell'arma e usare uno dei due risultati contro il bersaglio.</p>"
+    },
+    "phbftSentinel000": {
+      "name": "Sentinella",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Guardiano.</strong> Immediatamente dopo che una creatura entro 1,5 metri da te effettua l'azione di Disimpegno o colpisce un bersaglio diverso da te con un attacco, puoi effettuare un Attacco di Opportunità contro quella creatura.</p><p><strong>Fermare.</strong> Quando colpisci una creatura con un Attacco di Opportunità, la Velocità della creatura diventa 0 per il resto del turno attuale.</p><section id=\"secret-KBMBiIjYcMO6SlX6\" class=\"secret\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che può essere usato per ridurre a 0 la Velocità della creatura. </p></section>",
+      "requirements": "Forza o Destrezza 13+",
+      "effects": {
+        "B0d2x2p98X9D3vRh": {
+          "name": "Fermato"
+        }
+      }
+    },
+    "phbftShadowTouch": {
+      "name": "Toccato dalle Ombre",
+      "description": "<p>La tua esposizione alla magia della Coltre Oscura ti conferisce i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Magia dell'Ombra.</strong> Scegli un incantesimo di 1º livello della scuola di magia di Illusione o Necromanzia. Hai sempre quell'incantesimo e l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplInvisibili]{Invisibilità} preparati. Puoi lanciare ciascuno di questi incantesimi senza spendere uno slot incantesimo. Una volta lanciato uno di questi incantesimi in questo modo, non puoi lanciarlo di nuovo in questo modo finché non termini un Riposo Lungo. Puoi anche lanciare questi incantesimi usando eventuali slot incantesimo di livello appropriato di cui disponi. La caratteristica da incantatore per questi incantesimi è la caratteristica aumentata da questo talento.</p><section class=\"secret\" id=\"secret-MHCfb0RA6g4rzo6K\"><p><strong>Nota di Foundry</strong></p><p>Gli incantesimi dovranno essere aggiunti manualmente alla tua scheda con queste modifiche.</p><p>Le attività <strong>Spendi Utilizzo Incantesimo Scelto</strong> e <strong>Spendi Utilizzo Invisibilità</strong> possono essere usate per tenere traccia dei tuoi utilizzi gratuiti.</p></section>",
+      "advancement": {
+        "Jen9skf5V5lHl9EE": {
+          "title": "Magia dell'Ombra",
+          "hint": "<p>Nota: seleziona la stessa caratteristica da incantatore aumentata da questo talento.</p>"
+        },
+        "zNWhwvlkJN4NAGL1": {
+          "title": "Magia dell'Ombra",
+          "hint": "<p>Scegli un incantesimo di 1º livello della scuola di magia di <strong>Illusione</strong> o <strong>Necromanzia</strong>.</p><p>Nota: seleziona la stessa caratteristica da incantatore aumentata da questo talento.</p>"
+        }
+      }
+    },
+    "phbftSharpshoote": {
+      "name": "Tiratore Scelto",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza, fino a un massimo di 20.</p><p><strong>Aggirare la Copertura.</strong> I tuoi attacchi a distanza con le armi ignorano la Copertura a metà e la Copertura tre quarti.</p><p><strong>Tirare in Mischia.</strong> Trovarti entro 1,5 metri da un nemico non impone Svantaggio ai tuoi tiri per colpire con le Armi a Distanza.</p><p><strong>Tiri Lunghi.</strong> Attaccare a gittata lunga non impone Svantaggio ai tuoi tiri per colpire con le Armi a Distanza.</p>",
+      "requirements": "Destrezza 13+"
+    },
+    "phbftShieldMaste": {
+      "name": "Maestro degli Scudi",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza, fino a un massimo di 20.</p><p><strong>Colpo di Scudo.</strong> Se attacchi una creatura entro 1,5 metri da te come parte dell'azione di Attacco e la colpisci con un'Arma da Mischia, puoi immediatamente colpire il bersaglio con il tuo Scudo se è equipaggiato, costringendo il bersaglio a effettuare un tiro salvezza su Forza (CD 8 più il tuo modificatore di Forza e il tuo Bonus di Competenza). Se fallisce il tiro salvezza, puoi spingere il bersaglio di 1,5 metri lontano da te oppure fargli subire la condizione &amp;Reference[Prone]{Prono} (a tua scelta). Puoi usare questo beneficio solo una volta per ciascuno dei tuoi turni.</p><p><strong>Frapporre lo Scudo.</strong> Se sei soggetto a un effetto che ti consente di effettuare un tiro salvezza su Destrezza per subire solo la metà dei danni, puoi usare una reazione per non subire alcun danno se superi il tiro salvezza e stai impugnando uno Scudo.</p><section class=\"secret\" id=\"secret-u778KRzbKiVH0Qos\"><p><strong>Nota di Foundry</strong></p><p>L'attività <strong>Colpo di Scudo</strong> include il tiro salvezza e un Effetto Attivo che può applicare la condizione Prono.</p><p>L'attività <strong>Frapporre lo Scudo</strong> può essere usata se stai tenendo traccia dell'utilizzo della reazione.</p></section>",
+      "requirements": "Addestramento negli Scudi",
+      "activities": {
+        "VjSe0vA0dmGhNDAA": {
+          "name": "Colpo di Scudo"
+        }
+      },
+      "effects": {
+        "m64AIEGFby1NYtQb": {
+          "name": "Colpito con lo Scudo"
+        }
+      }
+    },
+    "phbftSkillExpert": {
+      "name": "Esperto di Abilità",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 un punteggio di caratteristica a tua scelta, fino a un massimo di 20.</p><p><strong>Competenza nelle Abilità.</strong> Ottieni competenza in un'abilità a tua scelta.</p><p><strong>Maestria.</strong> Scegli un'abilità in cui hai competenza ma non hai Maestria. Ottieni Maestria in quell'abilità.</p>",
+      "advancement": {
+        "PRilUMngmSawxh2x": {
+          "title": "Competenza nelle Abilità",
+          "hint": "Ottieni competenza in un'abilità a tua scelta."
+        },
+        "RSwt2t9FgSR5pcCM": {
+          "title": "Maestria",
+          "hint": "Scegli un'abilità in cui hai competenza ma non hai Maestria. Ottieni Maestria in quell'abilità."
+        }
+      }
+    },
+    "phbftSkilled0000": {
+      "name": "Abile",
+      "description": "<p>Ottieni competenza in qualsiasi combinazione di tre abilità o strumenti a tua scelta.</p><p><strong>Ripetibile.</strong> Puoi acquisire questo talento più di una volta.</p>",
+      "advancement": {
+        "d7pNpBEsULuYwKBL": {
+          "title": "Abile",
+          "hint": "Ottieni competenza in qualsiasi combinazione di tre abilità o strumenti a tua scelta."
+        }
+      }
+    },
+    "phbftSkulker0000": {
+      "name": "Appostato",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza, fino a un massimo di 20.</p><p><strong>Vista Cieca.</strong> Possiedi Vista Cieca fino a una distanza di 3 metri.</p><p><strong>Nebbia di Guerra.</strong> Sfrutti le distrazioni della battaglia, ottenendo Vantaggio a qualsiasi prova di Destrezza (Furtività) che effettui come parte dell'azione di Nascondersi durante il combattimento.</p><p><strong>Cecchino.</strong> Se effettui un tiro per colpire mentre sei nascosto e il tiro manca, effettuare il tiro per colpire non rivela la tua posizione.</p><section class=\"secret\" id=\"secret-uYEwLh81hYSCN3nb\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio concede automaticamente la distanza di Vista Cieca.</p><p>L'Effetto Attivo <strong>Nebbia di Guerra</strong> automatizza il Vantaggio alle prove di Furtività. Può essere disattivato fuori dal combattimento.</p></section>",
+      "requirements": "Destrezza 13+",
+      "effects": {
+        "UISGaeQxKRgJJuG0": {
+          "name": "Appostato"
+        },
+        "6moNnOl0izLMgVNl": {
+          "name": "Nebbia di Guerra",
+          "description": "<p><strong>Nebbia di Guerra.</strong> Sfrutti le distrazioni della battaglia, ottenendo Vantaggio a qualsiasi prova di Destrezza (Furtività) che effettui come parte dell'azione di Nascondersi durante il combattimento.</p>"
+        }
+      }
+    },
+    "phbftSlasher0000": {
+      "name": "Squarciatore",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Recidere i Tendini.</strong> Una volta per turno, quando colpisci una creatura con un attacco che infligge danni taglienti, puoi ridurre la Velocità di quella creatura di 3 metri fino all'inizio del tuo turno successivo.</p><p><strong>Critico Potenziato.</strong> Quando metti a segno un Colpo Critico che infligge danni taglienti a una creatura, questa subisce Svantaggio ai tiri per colpire fino all'inizio del tuo turno successivo.</p><section class=\"secret\" id=\"secret-PMVAtAZfo61ryOmO\"><p><strong>Nota di Foundry</strong></p><p>Questo privilegio include un Effetto Attivo che può essere usato per tenere traccia degli effetti di Recidere i Tendini e Critico Potenziato. Riduce automaticamente la velocità della creatura di 3 metri.</p></section>",
+      "effects": {
+        "JX3Krr0wbWihJ1RP": {
+          "name": "Squarciato"
+        }
+      }
+    },
+    "phbftSpeedy00000": {
+      "name": "Veloce",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Destrezza o Costituzione, fino a un massimo di 20.</p><p><strong>Incremento di Velocità.</strong> La tua &amp;Reference[Speed]{Velocità} aumenta di 3 metri.</p><p><strong>Scatto su Terreno Difficile.</strong> Quando effettui l'azione di Scatto nel tuo turno, il terreno difficile non ti costa movimento extra per il resto di quel turno.</p><p><strong>Movimento Agile.</strong> Gli Attacchi di Opportunità contro di te hanno Svantaggio.</p>",
+      "requirements": "Destrezza o Costituzione 13+",
+      "effects": {
+        "WYPFLhnW9s8fCt1r": {
+          "name": "Veloce"
+        }
+      }
+    },
+    "phbftSpellSniper": {
+      "name": "Cecchino Magico",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Aggirare la Copertura.</strong> I tuoi tiri per colpire per gli incantesimi ignorano la &amp;Reference[Half Cover]{Copertura a metà} e la &amp;Reference[Three-Quarters Cover]{Copertura tre quarti}.</p><p><strong>Lanciare in Mischia.</strong> Trovarti entro 1,5 metri da un nemico non impone Svantaggio ai tuoi tiri per colpire con gli incantesimi.</p><p><strong>Gittata Aumentata.</strong> Quando lanci un incantesimo che ha una gittata di almeno 3 metri e ti richiede di effettuare un tiro per colpire, puoi aumentare la gittata dell'incantesimo di 18 metri.</p>",
+      "requirements": "Incantesimi o Magia del Patto"
+    },
+    "phbftTavernBrawl": {
+      "name": "Lottatore da Taverna",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Colpo Senz'Armi Potenziato.</strong> Quando colpisci con il tuo Colpo senz'armi e infliggi danni, puoi infliggere danni contundenti pari a 1d4 più il tuo modificatore di Forza invece dei danni normali di un Colpo senz'armi.</p><p><strong>Ripetere i Tiri per i Danni.</strong> Ogni volta che tiri un dado per i danni per il tuo Colpo senz'armi, puoi ritirare il dado se ottieni un 1, e devi usare il nuovo risultato.</p><p><strong>Armi Improvvisate.</strong> Hai competenza nelle armi improvvisate.</p><p><strong>Spinta.</strong> Quando colpisci una creatura con un Colpo senz'armi come parte dell'azione di Attacco nel tuo turno, puoi infliggere danni al bersaglio e inoltre spingerlo di 1,5 metri lontano da te. Puoi usare questo beneficio solo una volta per turno<strong>.</strong></p><section class=\"secret\" id=\"secret-XllUmSpInybNueav\"><p><strong>Nota di Foundry</strong></p><p>La competenza viene conferita automaticamente da questo privilegio.</p><p>L'attività <strong>Colpo Senz'Armi Potenziato</strong> include la modifica ai danni.</p></section>",
+      "activities": {
+        "aO76iIZ67GrBQ3bG": {
+          "name": "Colpo Senz'Armi Potenziato"
+        }
+      },
+      "effects": {
+        "mgi62SkDMKDd0wFf": {
+          "name": "Lottatore da Taverna"
+        }
+      }
+    },
+    "phbftTelekinetic": {
+      "name": "Telecinetico",
+      "description": "<p></p><p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Telecinesi Minore.</strong> Impari l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplMageHand00]{Mano magica}. Puoi lanciarlo senza componenti Verbali o Somatiche, puoi rendere la mano spettrale Invisibile e sia la sua gittata sia la distanza che può raggiungere da te aumentano di 9 metri quando lo lanci. La caratteristica da incantatore dell'incantesimo è la caratteristica aumentata da questo talento.</p><p><strong>Spinta Telecinetica.</strong> Come azione bonus, puoi spingere telecineticamente una creatura che puoi vedere entro 9 metri da te. Quando lo fai, il bersaglio deve superare un tiro salvezza su Forza (CD 8 più il modificatore della caratteristica aumentata da questo talento e il tuo Bonus di Competenza) oppure essere spostato di 1,5 metri verso di te o lontano da te.</p><section id=\"secret-FXWRcCRBdJVUHls9\" class=\"secret hide-in-embed\"><p><strong>Nota di Foundry</strong></p><p>Mano magica viene concessa automaticamente. Modifica l'incantesimo concesso per rimuoverne le componenti Verbali e Somatiche. Usa l'attività Spinta Telecinetica corrispondente al punteggio di caratteristica aumentato da questo talento.</p></section>",
+      "activities": {
+        "fRiTsQ2k0pnpD8zE": {
+          "name": "Spinta Telecinetica: Intelligenza"
+        },
+        "Iv9n7kKwgumygkg1": {
+          "name": "Spinta Telecinetica: Saggezza"
+        },
+        "1oLYl9lh4sX6sPaH": {
+          "name": "Spinta Telecinetica: Carisma"
+        }
+      }
+    },
+    "phbftTelepathic0": {
+      "name": "Telepatico",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Espressione Telepatica.</strong> Puoi parlare telepaticamente con qualsiasi creatura che puoi vedere entro 18 metri da te. Le tue comunicazioni telepatiche avvengono in un linguaggio che conosci e la creatura ti comprende solo se conosce quel linguaggio. La tua comunicazione non conferisce alla creatura la capacità di risponderti telepaticamente.</p><p><strong>Individuazione dei Pensieri.</strong> Hai sempre preparato l'incantesimo @UUID[Compendium.dnd-players-handbook.spells.Item.phbsplDetectThou]{Individuazione dei pensieri}. Puoi lanciarlo senza spendere uno slot incantesimo o componenti di incantesimo e devi terminare un Riposo Lungo prima di poterlo lanciare di nuovo in questo modo. Puoi anche lanciarlo usando eventuali slot incantesimo di livello appropriato di cui disponi. La tua caratteristica da incantatore per l'incantesimo è la caratteristica aumentata da questo talento.</p><section class=\"secret\" id=\"secret-unoZ1rgJPaBmd1Dn\"><p><strong>Nota di Foundry</strong></p><p>L'incantesimo concesso consente un lancio gratuito per Riposo Lungo, ma non rimuove le componenti dell'incantesimo.</p></section>",
+      "advancement": {
+        "0JELcTXEz4pdcYVh": {
+          "title": "Individuazione dei Pensieri",
+          "hint": "<p>La tua caratteristica da incantatore per l'incantesimo è la caratteristica aumentata da questo talento.</p>"
+        }
+      },
+      "effects": {
+        "R1OCSzNOHQYrLBUP": {
+          "name": "Espressione Telepatica"
+        }
+      }
+    },
+    "phbftTough000000": {
+      "name": "Robusto",
+      "description": "<p>Il tuo massimo dei Punti Ferita aumenta di un ammontare pari al doppio del tuo livello del personaggio quando acquisisci questo talento. Ogni volta che ottieni un livello del personaggio in seguito, il tuo massimo dei Punti Ferita aumenta di ulteriori 2 Punti Ferita.</p><section class=\"secret\" id=\"secret-DNpQNBPOozLkTF8R\"><p><strong>Nota di Foundry</strong></p><p>L'aumento del massimo dei Punti Ferita viene gestito automaticamente quando acquisisci questo talento e quando sali di livello.</p></section>",
+      "effects": {
+        "CjombUT8lnLUfySB": {
+          "name": "Robusto"
+        }
+      }
+    },
+    "phbftWarCaster00": {
+      "name": "Incantatore da Guerra",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Intelligenza, Saggezza o Carisma, fino a un massimo di 20.</p><p><strong>Concentrazione.</strong> Hai Vantaggio ai tiri salvezza su Costituzione che effettui per mantenere la Concentrazione.</p><p><strong>Incantesimo Reattivo.</strong> Quando una creatura provoca un Attacco di Opportunità da te uscendo dalla tua portata, puoi usare una reazione per lanciare un incantesimo contro la creatura anziché effettuare un Attacco di Opportunità. L'incantesimo deve avere un tempo di lancio di un'azione e deve bersagliare solo quella creatura.</p><p><strong>Componenti Somatiche.</strong> Puoi eseguire le componenti Somatiche degli incantesimi anche quando impugni armi o uno Scudo in una o entrambe le mani.</p>",
+      "requirements": "Incantesimi o Magia del Patto",
+      "effects": {
+        "gKKDiaGFwszZNCHr": {
+          "name": "Incantatore da Guerra"
+        }
+      }
+    },
+    "phbftWeaponMaste": {
+      "name": "Maestro d'Armi",
+      "description": "<p>Ottieni i seguenti benefici.</p><p><strong>Incremento dei Punteggi di Caratteristica.</strong> Aumenta di 1 il tuo punteggio di Forza o Destrezza, fino a un massimo di 20.</p><p><strong>Proprietà di Padronanza.</strong> Il tuo addestramento con le armi ti consente di usare la proprietà di Padronanza di un tipo di Arma Semplice o Arma da Guerra a tua scelta, purché tu abbia competenza in essa. Ogni volta che termini un Riposo Lungo, puoi cambiare il tipo di arma con un altro tipo idoneo.</p>",
+      "advancement": {
+        "TirOIp4TTPWJyIpg": {
+          "title": "Proprietà di Padronanza",
+          "hint": "Il tuo addestramento con le armi ti consente di usare la proprietà di Padronanza di un tipo di Arma Semplice o Arma da Guerra a tua scelta, purché tu abbia competenza in essa. Ogni volta che termini un Riposo Lungo, puoi cambiare il tipo di arma con un altro tipo idoneo."
+        }
+      }
+    }
+  }
+}

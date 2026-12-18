@@ -1,0 +1,94 @@
+{
+  "label": "Effetti",
+  "folders": {
+    "Classes": "Classi",
+    "Dragonborn": "Dragonide",
+    "Fighter": "Guerriero",
+    "Species": "Specie",
+    "Spells": "Incantesimi"
+  },
+  "entries": {
+    "mhpftrAC10000000": {
+      "name": "CA +1"
+    },
+    "mhpftrAC10000002": {
+      "name": "CA +10"
+    },
+    "mhpftrAC11000000": {
+      "name": "CA +11"
+    },
+    "mhpftrAC12000000": {
+      "name": "CA +12"
+    },
+    "mhpftrAC20000000": {
+      "name": "CA +2"
+    },
+    "mhpftrAC30000000": {
+      "name": "CA +3"
+    },
+    "mhpftrAC40000000": {
+      "name": "CA +4"
+    },
+    "mhpftrAC50000000": {
+      "name": "CA +5"
+    },
+    "mhpftrAC60000000": {
+      "name": "CA +6"
+    },
+    "mhpftrAC70000000": {
+      "name": "CA +7"
+    },
+    "mhpftrAC80000000": {
+      "name": "CA +8"
+    },
+    "mhpftrAC90000000": {
+      "name": "CA +9"
+    },
+    "phbeffAuraLife00": {
+      "name": "Aura di Vita",
+      "description": "<p>Finché ti trovi nell'aura, tu e i tuoi alleati al suo interno avete Resistenza ai danni necrotici e il massimo dei Punti Ferita non può essere ridotto. Se un alleato con 0 Punti Ferita inizia il proprio turno nell'aura, recupera [[/healing 1 type=healing]]{1 Punto Ferita}.</p>"
+    },
+    "phbeffAuraPurity": {
+      "name": "Aura di Purezza",
+      "description": "<p>Finché ti trovi nell'aura, tu e i tuoi alleati al suo interno avete Resistenza ai danni da veleno e Vantaggio ai tiri salvezza per evitare o porre fine agli effetti che includono la condizione &amp;Reference[Blinded apply=false], &amp;Reference[Charmed apply=false], &amp;Reference[Deafened apply=false], &amp;Reference[Frightened apply=false], &amp;Reference[Paralyzed apply=false], &amp;Reference[Poisoned apply=false] o &amp;Reference[Stunned apply=false].</p>"
+    },
+    "phbeffBreWeapAci": {
+      "name": "Soffio di Acido",
+      "description": "<p>Il tuo Soffio infligge danni da acido.</p>"
+    },
+    "phbeffBreWeapCol": {
+      "name": "Soffio di Freddo",
+      "description": "<p>Il tuo Soffio infligge danni da freddo.</p>"
+    },
+    "phbeffBreWeapFir": {
+      "name": "Soffio di Fuoco",
+      "description": "<p>Il tuo Soffio infligge danni da fuoco.</p>"
+    },
+    "phbeffBreWeapLig": {
+      "name": "Soffio di Fulmine",
+      "description": "<p>Il tuo Soffio infligge danni da fulmine.</p>"
+    },
+    "phbeffBreWeapPoi": {
+      "name": "Soffio di Veleno",
+      "description": "<p>Il tuo Soffio infligge danni da veleno.</p>"
+    },
+    "phbeffCirclesPow": {
+      "name": "Potere del Cerchio"
+    },
+    "phbeffCrusadersM": {
+      "name": "Manto del Crociato"
+    },
+    "phbeffFlyingStee": {
+      "name": "Destriero Volante",
+      "description": "<p>Il destriero ha una velocità di volo di 18 metri quando viene evocato con un incantesimo di 4° livello o superiore.</p>"
+    },
+    "phbeffSensesOver": {
+      "name": "Sensi Sopraffatti",
+      "description": "<p>Finché si trovano in quest'area, le creature subiscono le condizioni &amp;Reference[Blinded apply=false] e &amp;Reference[Deafened apply=false] e non possono lanciare incantesimi che richiedono una componente Verbale.</p>"
+    },
+    "phbeffSilenced00": {
+      "name": "Silenziato",
+      "description": "<p>Qualsiasi creatura o oggetto interamente all'interno della Sfera ha Immunità ai danni da tuono e le creature interamente al suo interno subiscono la condizione Assordato. In quell'area è impossibile lanciare un incantesimo che includa una componente Verbale.</p>"
+    }
+  }
+}
